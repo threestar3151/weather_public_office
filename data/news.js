@@ -1,39 +1,57 @@
 window.NEWS = {
- "updated": "2026-11-28T20:28:16+09:00",
+ "updated": "2026-11-29T10:47:14+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
-     "title": "일한만큼 받는 당연한 권리, 왜 대구 청년들에겐 예외인가",
-     "source": "https://www.didimkorea.net/",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DcnRoc1BHOTVURjBxODFoUFFwZ3AxcHRaVmR1VlIxTkFfVHk1X3FKeEdnVXFiWG1yWmVmb1RSTG1icFBSM2RHcV9ndV9XTms?oc=5",
-     "published": "2026-11-28T09:00:59+09:00"
+     "title": "세븐일레븐 35만 원 샴페인 판다…구매자 42%는 40대",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CLVhhaFdib0IyNTY3QUxjNHZGM0tCdXVoTFZzZWJjU1htSWhXYW5kWVZRYk43MUFfd0lOOUMxNVBtUzkxUjd3dmZKUVAxLWtyWEtfNDNmWDEyTm1IdVYtbXpNX042UGM?oc=5",
+     "published": "2026-11-29T09:58:09+09:00"
     },
     {
-     "title": "위반과 무관한 상품까지 과징금? 유통업계 “한 건 위반에도 과징금 엄청나”",
-     "source": "법률신문",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aTkFGc1F5N216UHhRTm9xUzU1aWYtSzF2Mk5GNEMxU05mdk92R3FDQkw3UlRyZE5VR2Z1NE95N2t5Nk5lTlh6S19PVkdwTklpUGxGWmdxaWFkRU9LdHlwQ3VzYkkyUDUzdDZ2WERR0gFyQVVfeXFMTm1zMWtDcmV4Nk9CMnkxaHdRZU5vU0pjMkZya2UtMUYyaTNZSHZJQzZDaVFtTGRaTDJ2TzlNTV9aemwybHZvbjl0YllDaGM2NmROVDNWQnkxY21aWmVKM1RIakM3el9kOHo1MktlLVpUTFFn?oc=5",
-     "published": "2026-11-28T05:00:00+09:00"
+     "title": "현장 일당 17만원, 편의점 알바보다 낫다는 말이 틀린 이유",
+     "source": "얼리어답터뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JOG9iS2xISFJPQ0p5Z0poaXM1R0FDODBYdVpNMVBvSEZ4NGhjSThpZWVseEZST3ZwQUNRVUZvdS1tdTlZbU5yVFZn?oc=5",
+     "published": "2026-11-29T09:09:36+09:00"
     },
     {
-     "title": "롯데마트 이마트 홈플러스 대형마트 휴무일 다섯 번째 일요일은?",
-     "source": "뉴스클레임",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jby1Ob25NZ3huYXZqcG1uN0dhMldMSFZLbklhTlQ2REZ5RmRqenF1V2Ftem9EbzNEWGZxNWVxT0RLbXNrWkxMejExQlBOdVRBbzBBaHFEOUFiM3RHcFl3OXhUM3pVQ05oNm94N1lvdTNnLXRY0gF0QVVfeXFMTWNvLU5vbk1neG5hdmpwbW43R2EyV0xIVktuSWFOVDZERnlGZGp6cXVXYW16b0RvM0RYZnE1ZXFPREttc2taTEx6MTFCUE51VEFvMEFocUQ5QWIzdEdwWXc5eFQzelVDTmg2b3g3WW91M2ctdFg?oc=5",
-     "published": "2026-11-28T00:12:57+09:00"
+     "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(29일) 문 여나",
+     "source": "싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxWHdQdzRiSzVWX1JlYmJObjBhcGlGSnViUUFFcGVlQ2d2UlN4Z3pXN1RYVkZwaXkzUnpMblo2YlZ0WVBuQTZnUEVVMjJJQzh5S0ZoM0xEYVpLbjJiVVdqWmRZZWdKdw?oc=5",
+     "published": "2026-11-29T07:07:54+09:00"
     },
     {
-     "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '할인전 가볼까'",
+     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 11월 29일(일) 대형마트 영업하나?",
+     "source": "한국강사신문",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcHdDZXZYRkNXSWVsYS1LcWEwTUxHVjcteFhHREVDQVYzNDdPZ3BzTkpVOFBrQUpYa2s1Z0s4ZmFWSmRMdkpnc1FPWm1nZi1IWkcxWk1WaU80R1JEcW5xd0xTeUF1NVNGd2phRDExenY?oc=5",
+     "published": "2026-11-29T06:00:00+09:00"
+    },
+    {
+     "title": "[비즈토크] \"106일 만에 또 셔터 내렸다\"…위기의 홈플러스, M&A로 쏠리는 눈",
+     "source": "더팩트",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WVVpSR3plazYtbHdLRm1jVlhtSlA3T3N5aGs0Qk00a2ExRjhFd0hzMklLbUx3TVd1eU9qMVpHbWw2N2xBeExreFhIbkc2LWZ6UURXXw?oc=5",
+     "published": "2026-11-29T00:03:00+09:00"
+    },
+    {
+     "title": "오늘(11/29) 코스트코 휴무 일정 총정리... 카트에 담으면 후회 없는 쇼핑템",
+     "source": "센트럴경제",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85VnBPaTRydlA5dVdBb3Y2d0Fnb3NFSVRfclJqeFNIajUza3FvM0VmdDE3aS11aTNJQ0FVaUVKb3hwX0c2Vmp1dkxuZGhlNEppWF9rRmJUM0hvNXJ2N3BZTGt0ckVpd9IBakFVX3lxTE1oSTJlT1J3aXQ5SF9GaUx3RGJvN01MWi02NEZuU2YyeVppbXAwdGMzYU9iOHB3T0NBQ3pRdGQwNVY2UmVBU1hJMjV5LXp3OWxBTUlINGVJSkc4NXJ2aW5lRi10REtEbDI2ZlE?oc=5",
+     "published": "2026-11-29T00:03:00+09:00"
+    },
+    {
+     "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '생생겨울 할인'",
      "source": "bnt뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PLXNKcGZjUHN5QzhBNEZ6VUFjS01janlvNTJnRmVpRGF3WFR4TDczelIwZ1loNngzYXg2LS1OOGVDQ1V5TFh2VTRUQjdsNEdjc2dldmlsNkZXaDdjLXF0ZWQ4OV8?oc=5",
-     "published": "2026-11-28T00:01:03+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PQVJGY19hSzhRVm5KWFZYVVNQQkd4cWlpRDVnSkdCSzJDUGNuYkFNVWRJS21yZTBFbkR5R1dFZDh4VzBaV2FHRW1iRHhzVE4zTXZIT2FRTFNYUGZwV252N2xmZzE?oc=5",
+     "published": "2026-11-29T00:01:03+09:00"
     },
     {
-     "title": "[ 2026년 11월 28일(토) 프랜차이즈 뉴스 ] : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGV0NUY5SHNQZWh0NEQtWUM1ZzlUWEM5WVNfakFUWUU5cmFDOFplMGc2V3dLTXNGeDR5eEdxcm1lcVlacXc5TDJSclZBaWV5OFZSTHFOc1A0RXlUdjlHQXRpbmI0ZTBzcGx0TTN4YkNuelkxTUI0SEF5X2xtc3paMElGc3dnZXVPdGwwODd3?oc=5",
-     "published": "2026-11-27T23:38:35+09:00"
+     "title": "이마트 롯데마트 홈플러스 대형마트 휴무일… 크리스마스 준비 시작",
+     "source": "뉴스클레임",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tRy14LVNEOGJYTUNIM3I4amZsSnkyRlBVMmNVVENaclEyWWd1d21VMnZqWDRyZGp0Xzg4U21ZaE5lTUZWTUxud0Z3dVhHNXJ6R2hKcEhJSldDUW14UHZpZnRNeFdfMjVpOWZ2UUotVFrSAXRBVV95cUxOc1EzVjBDWXRsU2p1UGo1SVdsY3hKMTc1MjVNNGYyV2VVQXJYcVpyRDROckh5Wl9lbmVoc0Y4M2w3Y1ptTGVPM3F2ZUE4c1RmWFJ5YmFWWFhNVFVPbXplbXFhaDUzbFZoMDNKNHdNeEdBVTBTVA?oc=5",
+     "published": "2026-11-29T00:00:00+09:00"
     }
    ]
   },
@@ -42,124 +60,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "청송사과, 수도권 직판부터 전국 편의점까지…청송군, 판로 확대 총력",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TVjJrZVROWWZhb1FNNzBqOEJYSmJFVGcxcVJvWmJndXF0Nm4yMm56clZXNXp0MnpiOFRHaHBheFVxUkxaSUFKZjNwSTJfdVJKUmZKaXhR?oc=5",
-     "published": "2026-11-28T19:58:02+09:00"
+     "title": "칠곡 석적초, 학생·학부모·교직원이 함께 '글빛도서관 편의점' 운영",
+     "source": "경북신문",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nTzdsdmtsR01jck5HVHAwMTFPQ3Q3RVE2ZzFzd19UT1JzLTlGU1FfazFlV1dIb3ctTEFQb3d5RmRtbmVNUnQtX3g3VTdZR0x1UExjYkJSZHA?oc=5",
+     "published": "2026-11-29T10:42:16+09:00"
     },
     {
-     "title": "스페인 조기 총선거를 앞두고 후보들이 생중계 토론을 벌이고 있는 가운데, 웨스트 산체스 총리는 우파를 비판했습니다.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTUp6aUdSSzVJZldHTl96a1N0VDV6RUpKVWU0QTNxUWJlaU4xWTdLTDhMTjI5NTVGb2szOVkwZmhuTk9NQ09LNVRBQnduT0toNnR5RkVBMU5uLXZhTVpHN2h0dTFuNWVmcnhMejY1QUdocU05VUFrNjVJX1ctdkhwTWszY2hXMW4yeDdsOW9oT28wbGUyVGNhcmtuZDJiY2tzRHpsb3Jrb3ZvbjVIaFBvZTlQckR6cm5ZTFdhX2tiUTNXeFRuTzd0QTVJaDkwbkMwaHZRbnJ2Sk5hWmM?oc=5",
-     "published": "2026-11-28T19:47:21+09:00"
+     "title": "이마트24, 떡 매출 71% 늘어…피자설기·과일모찌 3종 선보여",
+     "source": "서울타임즈뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ocUZHLXpOVHdaWnloN1J2TmNRdENaRlZoRlZXNmhPUEsycWpXekhYOGtZdWZ0TU9xaXk3NE1MLVFKb2oyRTZ1cWFSYlVvYloyei1pZTNCQXVLSERkSEpMTE5XVGFCX1Qxd0lZ?oc=5",
+     "published": "2026-11-29T10:41:33+09:00"
     },
     {
-     "title": "이게 이렇게 많이 팔린다고?…하루 매출 ‘1억원’ 돌파해 난리 난 뜻밖의 ‘한국 과자’",
-     "source": "위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oQ1dXUDkxMW1nY3VldktBRl9EeHlyWkQ3ekpLbHEzTXlBUVltY0Q0dDhoNjdZY29UanhCS3VuU2YtRXlTOUVNZDhHZEZBU1pVOHJRTGdR?oc=5",
-     "published": "2026-11-28T19:30:00+09:00"
+     "title": "청송사과, 서울 지하철부터 전국 편의점까지…판로 넓힌다",
+     "source": "경북매일",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03MG94SFY2WTZaREdOSFc1ZzA0QXNoYjBkR1ZXS1RvVnRRSlVpSE1Hd0xreFZiVGYtVGJUbWF3LU50Sm9rZEhJYURTR2gxYnNqNlBFWUxIbnlCZw?oc=5",
+     "published": "2026-11-29T10:26:00+09:00"
     },
     {
-     "title": "막대한 비용을 들여 대대적인 이미지 쇄신에 나선 맥도날드(MCD)의 주가는 합리적인가?",
-     "source": "Simply Wall St",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGQxa1Z5TGtuVFM5YllZOEdsUWU0SWhXVFJsQ2xDVlUtaWpuVm9oT1pQNU1JdmhzV0c4ek9IZzFRLTZyTzVQTmVlM3ctS0tXbDRXdk1tcVd0eThrR3F0SF82SUhJMFZpNE9Lb3QxWUtKSU84aVVZcE5TbDdjUzNfTUNySVB3RHMzMEQyLXFvVDBpanVnbkJhdtIBngFBVV95cUxNR0Q1a0RNLUtXdG4zREo3Sk5ndW9PT2w5d0hoSUdfXy1xMEQxY0p1NG96bVVlbV9tNVQtRUVmSHhoOUk3T3JmcHdWOVRKM2NoSUEwY21TV05aMlVwbzJhQ0lGQ3BiRWp6TlZDYnBCb0ZfVGF0eDRfZXBwc3VaM0Y3bXpiejhqY2hiUzFfMk82R1FneFlseU1YX3c2N3B3dw?oc=5",
-     "published": "2026-11-28T18:10:01+09:00"
+     "title": "\"대세 떡 편의점에서\"…이마트24, 이색 퓨전 떡 3종 출시",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0ZURIaXZxNXNNSkN3b1lrM2dQeUQwN1VqUVYxalVPbm9GT1NZbXEzam1jNWc4VXpwS1pzRjl2cTUzNmZMR1dDcktpR2I5TldyODR4dGN1ZHhGMUVwWXhZ?oc=5",
+     "published": "2026-11-29T10:24:36+09:00"
     },
     {
-     "title": "'원산지 위반' 하나로마트 직영점 6곳 폐점…3년 손실 1113억",
-     "source": "자본시장뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VUGZYUnZMRkJvNDFjQTczRXFWbFVrdGtFckVBZlRtYVh1bW1zN1VrQTYyRWc4NW1ZQkt0UkJyZWdnYWtZQ1ZIcXpXbVlpaUdzTkNZVUVBdW1RVHJfZFh5aVkyeUtraTg?oc=5",
-     "published": "2026-11-28T17:00:00+09:00"
-    },
-    {
-     "title": "이전 아파트 소유주는 아파트 건물이 철거될 때 돈과 토지를 받을 수 있습니다.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzhTTmpOOEZYUWJMQm9uMHNieU9HSDYwdlJudmpEeDllYjNycDNsU3FCR3luY19rVTZoN041OWlXT3NZeUc3WEpPdThMcWF4cHFzd2c4Q2VBNXpsdExNSzBid3F4bHdiSmowUWpjOW5vcTdxRV9ucFN2RFRIQzVqN1phbU1uc2Y4bEM0?oc=5",
-     "published": "2026-11-28T16:28:39+09:00"
-    },
-    {
-     "title": "[태백시] “보건위생물품 지원금 12월 31일까지 꼭 사용하세요”",
-     "source": "연리지TV",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Xd2ptT3RnWVhpYTJqakJ2Tk9Hc1UtMHoxRG5ZeGpQOWliM3VTVk9ReF9ad295N2RGQ1QtZkpSYTliWjl5bUpkdXNXdGtxc3BkcDB6M1dsOFMtWXp3UGpsNmoyay1mZFBQ?oc=5",
-     "published": "2026-11-28T14:40:29+09:00"
-    },
-    {
-     "title": "“남친보다 너를 만나는 게 더 설레”…연말을 들뜨게 할 쇼핑 이벤트",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wOW1mWlItOVJYbmY3VmtiWVF4bmx0b3FrTVM1S1BZdVpybXJlSGs4U093Snktc2ctUHVULWFOWXFCS3F5bEE?oc=5",
-     "published": "2026-11-28T14:25:28+09:00"
+     "title": "세븐일레븐, 연말 맞아 '프리미엄 샴페인 기획전'…12종 한정 판매",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTNi0zLXpXdXdHUHhqWmZ2ZjhxV0d0NGZtRkVYLWljVUVMM3lMU1VzUU5rLTJFWW1vcTJEdWlnUjV5b0lsYW82dXpIRVRtTmxoY1N1ZGlaUTVMWWVLWTlv?oc=5",
+     "published": "2026-11-29T10:23:00+09:00"
     },
     {
      "title": "청송사과, 수도권 직판부터 전국 편의점까지 판로 확대 총력",
-     "source": "뉴스프리존",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tM1hqUE14d3ducVNIU2NhQ2RIbzlHckotaXNsME83NnpuT0hzcWxFUTdPWnJJRlMtYjlVZ2hnZjZic3pHQmpIMmxtVWxUMDROaUVOVHVZNDZsV0pzck1RT3NZSE5od0dtcktjc0p5QjZUMVF1TkJZ0gF3QVVfeXFMTi0zWGpQTXh3d25xU0hTY2FDZEhvOUdySi1pc2wwTzc2em5PSHNxbEVRN09acklGUy1iOVVnaGdmNmJzekdCakgybG1VbFQwNE5pRU5UdVk0NmxXSnNyTVFPc1lITmh3R21yS2NzSnlCNlQxUXVOQlk?oc=5",
-     "published": "2026-11-28T14:09:20+09:00"
+     "source": "청송군민신문",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qU1IzSk1KRTdYOEtTdjhQbGNQQ3U5ZGRycTZuQ1JvWHpuSFFPQUo2dWItNExVMTFkSkdvWExaMlk0dkppdUpKTngyNnVxWGtMTUk4Rks4MUE1V3lHTFdMTlNvbzBRSVZ2TV90bnM1U04wYVU?oc=5",
+     "published": "2026-11-29T10:16:31+09:00"
     },
     {
-     "title": "블랙프라이데이 주말, 유통업계 최대 80%대 할인 총력전",
-     "source": "한국공공정책신문",
-     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9mcXFtZ3FFQnlnTm4tcjZYbHktX3dNNmxrcWFDOG1Uc1NRYVpYZ1ZKZmxvX3NPTnZ6VWw4RDdNQ3RDQ1U?oc=5",
-     "published": "2026-11-28T14:08:19+09:00"
+     "title": "세븐일레븐, '샴페인 대목' 연말 홈파티족 겨냥 프리미엄급 확장",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44d3gzb2hlb3FVTGFGamNrLWdxbnR5elFvR01vM2tkYVhSUi1OTEh6OERUczE0NnZFVzlwV0RpX3VWZjRDWHNGMEd4dlhOcDB6SWl6MlVEdVNaYU81d0NramFBSk9LRkRfM3hyNg?oc=5",
+     "published": "2026-11-29T10:15:50+09:00"
     },
     {
-     "title": "놀부, 회생신청 기각에 즉시항고…\"계속기업가치가 청산가치보다 낮다\"",
-     "source": "CEO저널",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVzlTZVhwbXMyYU9HcVVEWG5meDBlclFvSU9oQVFNaDRsbzlNLU1qUkpnSEJvRTh6X1VzUUtmWElZOXVLSUZYeGY4YkpDRGdDc2lMN3N5N2tESEFUV3Zpd3NKM0hoQQ?oc=5",
-     "published": "2026-11-28T14:06:38+09:00"
+     "title": "한국농수산유통상생협회, '2026 상생워크숍 및 송년회' 개최",
+     "source": "아시아타임즈",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1VVpCUV9NWWFtYVV2LVhfNzlhSlg2bmFCTEdNX2gxQTRiaG9uRjFTQ0JBcTFXc29rc1ZDdEYySWw4cXNGeVlPc1Y4YmxvcWhrMTA0bF9zRW03eWRYbXc?oc=5",
+     "published": "2026-11-29T10:13:00+09:00"
     },
     {
-     "title": "편의점 신상 그냥 그럼",
-     "source": "네이트 판",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHQk5LSWMyMnU5Nkh3SEV6ajRaN1BxYTZxOVJMR0E5RENsTGZxcUtUcTNCeDNkRE1YZW5YU041RXpHVEtvREIza0lHak0?oc=5",
-     "published": "2026-11-28T13:27:13+09:00"
+     "title": "아이돌 5명의 '편의점 장바구니'를 엿보았다",
+     "source": "에스콰이어 코리아",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ldEYtNGpTNUFBS2JBbTgzd0R3Vkl6U1V1WUEtR1ZxU0JHRkUtQnpKbXYxUWdSYlZsMmNRZ3lHUXN2VmZxenFmZ0JXclRxcEpoWFZUYk1tdDhpZw?oc=5",
+     "published": "2026-11-29T10:00:00+09:00"
     },
     {
-     "title": "‘약은 약사에게’라는 말의 전제조건 [서소문 인사이트]",
-     "source": "이코노미스트",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBZjVsTGNKUW5FYW15dThyclp4YngwZDFNTlA5SVpLSWp0ZTlsMk92TDczNmZTYWl6VDJtdWxEX29mOW5yOEE5Q19WdWxRQ01yNE0zNW9kdnd6eFpBekJBSVJn?oc=5",
-     "published": "2026-11-28T13:04:47+09:00"
+     "title": "세븐일레븐 35만 원 샴페인 판다…구매자 42%는 40대",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CLVhhaFdib0IyNTY3QUxjNHZGM0tCdXVoTFZzZWJjU1htSWhXYW5kWVZRYk43MUFfd0lOOUMxNVBtUzkxUjd3dmZKUVAxLWtyWEtfNDNmWDEyTm1IdVYtbXpNX042UGM?oc=5",
+     "published": "2026-11-29T09:58:09+09:00"
     },
     {
-     "title": "청송사과, 서울 지하철 직판부터 전국 편의점까지 판로 확대 총력",
-     "source": "스트레이트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYUNxdXBGMjNJeUkwai1mQURmYzJyak1MRXdJN2llbzkxN0xoVHZBZXRxdmFwamppZENHVkh0UG5TbG1ScC1XTzJtRjNTRktuY1Y5MWo2RjhjNV93LTVUMU1VUmxEd2Zldm5OY0wxaG9vYlHSAXdBVV95cUxOZXBRNnlVUXc3elRWdkF3WGJkR0Nlb2lWcjNWOWlOSzJvRGlZWjM4VWpEalhSN3lCZDJ0T2NPZDEySk9FN0g4V0JwYkk4enhKYVZzTVFqT3BqbTJMaThtWWlkX24wVmlzaG1SM0M4VGRoNy1wcU5Lbw?oc=5",
-     "published": "2026-11-28T12:53:22+09:00"
+     "title": "BGF리테일, 중기부 장관 표창·'윈윈 아너스' 선정",
+     "source": "뉴스후플러스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UHZ3blRIUUY2cURVbTJPeDgxZGNrZE4zbXFOa3Q3VmV3dEdPNzFseThLRk54LWwtd2xobVJ6RjR3QlJDS0FZQ1E3d2p2MlRIYzByckk1ZGR2UjA2M0xzd1RFelI4N0pTRDNzUG9R?oc=5",
+     "published": "2026-11-29T09:57:46+09:00"
     },
     {
-     "title": "경찰 2명 폭행하고 편의점 업주 흉기 협박한 70대 실형",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ocmYwc2p3YUR3VXAzMGRfdnV0VFhiczAtS19Cb3Z5TjNud0tZSTUwWUhVdTVPUW5MckE2QlA5Yi0tZGVnN0Q0bVpwNFFoWGIwbTBhR1AwTEhpRDhNX1pBcNIBeEFVX3lxTE1FUjE2TEYwSmg2QkNiTEh0X3NmaTFuSnpXMXlncXlGdXhKejJqM1BweERLenhUdHMxS0ZLUDhXMzA1a0tfcC1BY1hQOW1rUS1mempHOGI5TEtBMTA5Qng0OGUtSUZ0dVl6T0tCZl9yLWhkTFN2bWExcg?oc=5",
-     "published": "2026-11-28T12:52:32+09:00"
+     "title": "청송군, 청송사과 판로 확대 총력...수도권 직판부터 GS25 매장 1100개소 활인 판매",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jbG4tSGlKY3pqRkp3di1KcE1ST1Y1ZWZmcTFwbzAyaGZjck5uaVBtRnh2WnlzeVl4WDFzVllWM2pCZTVIVHN1TXNaOFNWa0JWbUJNQy0wTy1ZZkE0T2M2UUd5MnhnMFVWcHVNeTF3?oc=5",
+     "published": "2026-11-29T09:55:02+09:00"
     },
     {
-     "title": "알리멘타시옹쿠쉬타르 하락 마감 85.48달러로 거래 마쳐 : 기업주식정보",
-     "source": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LMmVoVXdEakVZajNlcFkzeEJsOHZ1ODNWSEl0TXRxRm9Ddkw0Vkp1cVpWVHpKQW83RFowN3VUbGt4cEhNMlpxS19mZw?oc=5",
-     "published": "2026-11-28T12:30:08+09:00"
+     "title": "세븐일레븐, 연말 맞아 프리미엄 샴페인 12종 기획전 진행",
+     "source": "BBS불교방송",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rbm1ZZzFUWERQYXZ0WTNFcEN5c2pEMDdlUGp6U3ppLUNSM2xBYl9NODg4c1hQYUlzWkFIbVZmQVNxa2g1dG54UFIwZjhqa01FU2tPOHg1OFQ2eGFyM1JuSkNyelV5X2RhTGl3?oc=5",
+     "published": "2026-11-29T09:34:40+09:00"
     },
     {
-     "title": "카페인은 줄여도 커피는 못 끊겠다…디카페인은 왜 점점 인기일까 [세모금]",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UUG1UbzhxcFBQVXRCWjZiYzRsTlJVYkgxYWJnZ2ktUVBSZnBPMkJoaV9nZTZXUDlzcTJOMFRUelFTZVhaMThfNzNGRHM0MWJSbW02N093?oc=5",
-     "published": "2026-11-28T12:23:00+09:00"
+     "title": "\"지원금 1만엔 지급에 사무비 1000엔\"…日지자체가 코인지갑 꺼낸 까닭",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlFRQjY4aXY5RVU2dWVNNW5Hc0JiT3g0T2xjX3dPaGhEZnRlWnZzZUdwNFZIV2pFdmlWUTRNTWlkbHZLaVFLR3NWU3hrLVg4U19KNV9TRTdqR2Yxd2E3UmN3d0NsRFlrdC1ZUjNUdm4tX0xnRFVUbmoxNFNINkRXVg?oc=5",
+     "published": "2026-11-29T09:32:20+09:00"
     },
     {
-     "title": "김우동, 겨울 국물 수요 공략... 세븐일레븐 CU '2+1' 판매",
-     "source": "넥스트데일리",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDNEoxRTNhUnczb25POHNXS1hDM25SR1J4ZnpCZFIzWDN2ekNGODZMdGNWcTVXNWp6cUNNYlVDVVdPYnQ2TV9PODZmMDl5cXBXaGdwcjhpUEdhWFdXSDhnQUt6YVhXWGR1UXNodkYwd1hkTmfSAXNBVV95cUxQQzRKMUUzYVJ3M29uTzhzV0tYQzNuUkdSeGZ6QmRSM1gzdnpDRjg2THRjVnE1VzVqenFDTWJVQ1VXT2J0Nk1fTzg2ZjA5eXFwV2hncHI4aVBHYVhXV0g4Z0FLemFYV1hkdVFzaHZGMHdYZE5n?oc=5",
-     "published": "2026-11-28T12:19:55+09:00"
+     "title": "유통업계는 벌써 '크리스마스'···성탄 '이색 한정판' 봇물",
+     "source": "뉴스웨이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91UENWNnhQOWtjZi1XT1pVNktncER2dW1sY3FXeGJfQkdIcHF5UmxyQmtTejF6a0hKT1Zad0pDUkZrNUtmNHl5ZXdwVTZyc0VNRnY0NzZvMml0eW5RT2R4MVRKc1dON0dfdHc?oc=5",
+     "published": "2026-11-29T09:30:08+09:00"
     },
     {
-     "title": "콤비글라이즈 이어 온글라이자까지…때 아닌 당뇨약 품절, 왜?",
-     "source": "데일리팜",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sRzFXWnZUNTEySzZiUHlpZUJLUmtSd2QzQ0xWcnNNV0QzaTBfcWM0XzdseHVXeFd0ZHRxaVBWV0FuYi0xQVlXNjEwbndSWGlmaUVlWXBn?oc=5",
-     "published": "2026-11-28T12:15:14+09:00"
+     "title": "[똑똑한유통] 이마트, 쿠팡, BGF리테일, CJ제일제당, 조선호텔앤리조트, 신세계면세점, 세븐일레븐, 이마트24",
+     "source": "에너지경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xM1psNTVFNHVJenpLY0g4UjQ0UWhPVi0xRUE1QkR4dkVKUEw2UjlhUGNyU2ZqN0NBOFJEcWh1cGNGRmFwM1EwOGsxY3R3T1hjRjFzZG5LSXJjU19VQk91ZjNVMA?oc=5",
+     "published": "2026-11-29T09:30:00+09:00"
     },
     {
-     "title": "김우동, 세븐일레븐서 2+1 프로모션 진행",
-     "source": "테크월드",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFc3FtN203ZmdfaHpBSHRFbG9Ka0xwZ0xwZlQwcldYUXZJckFqZVlqQnhxWEVxTWp1aHJVMkdaOGl4dXpNNVVHQURfRUdFdFVrWVZyRXhrYkt0VzVVSW04cmFMaXNST1JY?oc=5",
-     "published": "2026-11-28T12:12:34+09:00"
+     "title": "세븐일레븐, 연말 홈파티 샴페인 12종 한정 판매…최대 25% 할인",
+     "source": "키즈맘",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wR0ZMWFdvMVgzNy1WcnBLekNtVk55dnZ4d0pJZlVDdUFoM05GWHF3d2pvSm5SNFBYbmotS1NiZ0RCcGFYUmlEeG1YLXJPSURBaXZobFZ5aHRVeW54Qy1DT0tFWVduSjd1?oc=5",
+     "published": "2026-11-29T09:29:12+09:00"
+    },
+    {
+     "title": "BGF리테일, 중기부 상생협력 유공 장관 표창",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5EdnRoRDJNdGpER3BhZkpMdk1meVE3ZEhfWGNTdzA3Y0tHSUcyX2txejdpSlVrM2hqM3hMUElvLS05UGlxSzFWMHhzRzlpdw?oc=5",
+     "published": "2026-11-29T09:27:14+09:00"
+    },
+    {
+     "title": "국립창원대 환경공학과 박채연 학생한국폐기물자원순환학회 ‘우수발표논문상’ 수상!",
+     "source": "뉴스경남",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yc2Z6THFTOW9XOEl3MHQzNzEzQzhnSTVFdVptOTNHam5fbWNpeG1rRENMSU1PajFjNm93VVZaSzVLV2NfaFlsUlc1eHNwRXJ3cmJuYTVqOHZ6ZHBPVm1Xbkk2c1dhVkQ2?oc=5",
+     "published": "2026-11-29T09:23:00+09:00"
+    },
+    {
+     "title": "이마트24, “피자설기부터 요거트모찌까지”…이색 떡 3종 출시",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03QmN6d1U1bnFCM0lsVXVJZkdad1IxYUFnWDBzeFFtRkQzZUFJVTliY0czVTM2cVZGRzJKWFhtYnNNbkZYY3VhamhRS1c5Zw?oc=5",
+     "published": "2026-11-29T09:20:51+09:00"
     }
    ]
   }
