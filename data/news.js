@@ -1,10 +1,16 @@
 window.NEWS = {
- "updated": "2026-12-01T18:40:58+09:00",
+ "updated": "2026-12-02T05:39:02+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
+    {
+     "title": "[ 2026년 12월 2일(수) 프랜차이즈 뉴스 ] : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdm95RFlFeHVHZFU5RGloeUM5eGVFTzhkdmtibEYwUWkwaU9VNTZuMlh0ZEZmYXJvNXFnQlhFejFRMVRjS2haSjY4OEVhamN1dnNDV3lyTl8zYkFaLUgzYU1oUV9CNkMzSmtJUWotRXZRR3B1Vjlya0ZKOVE5akw1UG1EWHg0R1IzMTBMQzd3?oc=5",
+     "published": "2026-12-01T23:02:10+09:00"
+    },
     {
      "title": "월세 2억 밀려놓고 커피 장사⋯속 타는 임대인",
      "source": "일요시사",
@@ -24,10 +30,28 @@ window.NEWS = {
      "published": "2026-12-01T17:19:30+09:00"
     },
     {
+     "title": "공정위·동반성장연구소, ‘가맹 생태계 체질개선 방안 대토론회’ 개최",
+     "source": "내외경제TV",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mWnVfS1dEN0dEWkRRNEN5TXdwcXo1Ym9raWh6YU5GV05Vd3hsdEs4WlpiQ250ckFiSVNKeTZTcGtwQXB5Vk8tSm9rc25DT3lCbFNTVXg0dlNpNmplY2w1aWFGdjV5XzBVY3BN?oc=5",
+     "published": "2026-12-01T17:10:33+09:00"
+    },
+    {
+     "title": "공정위, 가맹 생태계 체질개선 방안 대토론회 개최",
+     "source": "아시아에이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UVy15M0s4ZjVOYVY3YlRiR1M0U2Q0SVUyamZzRnVFa1ZKU1EySWlQQ05LRVJNcGNUN3BONVRoQ1Q1TUxJTnlla3BNY3lVTU50UzFmeTZuLUNINnJXdTB1ZGFpWnhOSnlmbnfSAW5BVV95cUxNeW92WnA1d0RMYnFYZ09jc3FOazRzakRiVVRHYzVLMDljZHVSV2RmV3dCQzMzUUpIV3B5RzBBeXFueUE1al95WThaMDgzdG9PT0Y4UjRMNUE5WmdXY19DSWJ0RnVVVUMtSzVBZ0toZw?oc=5",
+     "published": "2026-12-01T17:05:44+09:00"
+    },
+    {
      "title": "명륜당, 점주에 최고 18% 고금리 대출…공정위는 법 위반 불인정",
      "source": "매일일보",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMFB4UmJfVHVsbGdrLXR5djdBT3IzcGZzWVM4YzNWbXhuTC1wSTdFR2R0RXd2cS1YVVk0bTRrY0hxdEplYk1SRzdleDVudUdKLTBIQnBrSmRhQ24wZmthanlIcXY?oc=5",
      "published": "2026-12-01T16:58:42+09:00"
+    },
+    {
+     "title": "[ 2025년 8월 18일(월) 프랜차이즈 뉴스 ] : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQS2pva2pHX1JMSHpCem5fVmItSjdyVlJPQ2xmMjRNb3pEYVBtQ1JFTmJ2d1hlQzVUdDlQQmotNTFYRTBuVjloYU9qeTVQbW5PdFRzcDN5OVhxcC04bGpPWHlab0ZWcGZ4RHctaWxmQXhjLVpKR1ZoMkxIc3RuTHp0TjlPem5pUHMxLU9oRm9fOVN0TkxmZkJxd09nZVZmX1JQRDNYS1lPS053VkdycndMbDE0YXVLVEFRVlgzWFZpNVRfWER2OTNIdGZ2eTczRG9yMjRfR19PVVFuMk9hd0dNNldwSWxMbzItcWxULXNGanhOSFhKWmdPVQ?oc=5",
+     "published": "2026-12-01T16:16:11+09:00"
     },
     {
      "title": "돈 대주고 원리금 거둔 명륜당…공정위, '점주 18% 금리'엔 면죄부 왜",
@@ -36,9 +60,15 @@ window.NEWS = {
      "published": "2026-12-01T16:16:04+09:00"
     },
     {
+     "title": "공정위, 가맹 생태계 체질개선 토론회…가맹본부·점주 상생방안 논의",
+     "source": "뉴스후플러스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MWDZnbWFvZXFYUi0wZnVEZEhqNXRIa0RCbXJlS0lHNGdFbDJkeHpVcXQ3UURrYm9nNEJSSVpqcmFmT1h6TGFFSlhaZzdtYVBwVHJQcUJrd3haUWlTNHpqdjhLWUFESjYybjh3TXp3?oc=5",
+     "published": "2026-12-01T16:15:55+09:00"
+    },
+    {
      "title": "“점주 30명은 뭉쳐야 본사 협상”…가맹점주단체 등록 기준 낮아질까",
      "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43dWFHeTdtZi02am1HdTk4OTBrSHRDN05Sc01rbkNQMUdPOGE5WDVpZ3NobnNROTFNUWI0Uk1EZWNyZnhteEE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeThhcEV6ZDZtYnYyT2FsZEF4MGRJNDBjS1c5LWh5OUt3Zm4xU3dRTVJWWlRSMHI4QVhXM2RaaS1aYXJXaHRsYWRxcnNVVkl2bmpYSA?oc=5",
      "published": "2026-12-01T16:08:53+09:00"
     },
     {
@@ -46,6 +76,12 @@ window.NEWS = {
      "source": "시사뉴스",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zNTRmWm42eVFNVDlidkZSTzVuN3hOeVhQY3NRX1ZlMXFjMVBqbFozSkVxLWN5bzgxQzE4dlFyNjZKN002QXRZY1lnWkJlWThoXzJNc00wd0wxZkI4UHF5NnJxQQ?oc=5",
      "published": "2026-12-01T16:08:52+09:00"
+    },
+    {
+     "title": "액상 전자담배 세금 1mL당 1799원…업계 “200원으로 낮춰야”",
+     "source": "디지털데일리",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Jc210NVkyeEszTEV6MzNUem9wa09Pa0dfdUtrZFJiZjlkUkFUN2NzMTc0RGZxdkpQejRxenlPNk03YUNYQ1p4WFdNa0NCX1locUR6aUl2eXJCSW5tUm83R0F2RWI?oc=5",
+     "published": "2026-12-01T15:33:48+09:00"
     },
     {
      "title": "쿠팡, '크리스마스 푸드 마켓' 기획전 진행",
@@ -60,16 +96,22 @@ window.NEWS = {
      "published": "2026-12-01T15:06:18+09:00"
     },
     {
-     "title": "전자담배協 “세금 낼 수 있게 해달라”…액상형 과세 개편 요구",
-     "source": "대한경제",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RT2VIcHpWa1I0XzVKQ2M1TUU4cXhfTVFOZjh2Y1U5bjNNWlRrbTQtTUtCNXpIcXZuNHFGVU1lRkdTcXI0ckphcWw1Sms0Wkp4dDRZcnpVcHd5VFF0M2xPRXhUcFR5QURsZi15dXRWWVJqRW5u?oc=5",
-     "published": "2026-12-01T14:48:49+09:00"
+     "title": "주병기 \"가맹시장 체질이 가계 생계와 직결\"…제도 개선 추진 |",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxLVhXcDRNeERUdGVxWDkzOXRzVjZSSjhqUXZVdC10b0R2Y3E3Q1BOSGFYaWtnQVFWRG42czlpM0ZJZFU0M2RKdnNzUGxEVkx0TWJkVF82NXV5dkk0VGt0T1VhbnJJTUxVdXVWWTBDZW5WY09y?oc=5",
+     "published": "2026-12-01T15:05:23+09:00"
     },
     {
-     "title": "대형마트 새벽배송 또 해 넘기나",
-     "source": "머니S",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qOHloRTgxbDFhUms5U3FRZUViaG1tYUJZRlBoS0FhaUdHdDJOT01CczBubmJ6bkh1emdGbjlFRW1TUGRTdUhhZVBaNFl4LW1BYVhVWkhZRkpkVkZHaXc?oc=5",
-     "published": "2026-12-01T14:25:30+09:00"
+     "title": "주병기 \"착취적 제도가 국가 실패 원인…가맹사업도 예외 아냐\"",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LR3lId3ZndFJSc09jOWc5SGhHb3BjUVZzWlF3cU9WSjZWbFM3R1RHNGFCcFFmeWdtVDh1QWJTYkd1UTB2MjRudEVzb1YydGJhWjB0UjRuYXUzdGtsc01JYVNOUEN4aXVNdHFqRE1VdEg1Sl9leFpSQ9IBeEFVX3lxTE9LR3lId3ZndFJSc09jOWc5SGhHb3BjUVZzWlF3cU9WSjZWbFM3R1RHNGFCcFFmeWdtVDh1QWJTYkd1UTB2MjRudEVzb1YydGJhWjB0UjRuYXUzdGtsc01JYVNOUEN4aXVNdHFqRE1VdEg1Sl9leFpSQw?oc=5",
+     "published": "2026-12-01T15:02:31+09:00"
+    },
+    {
+     "title": "공정위, 가맹점주 협상력 강화 논의…거래관행 개선 모색",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVldXamxBRjhIN0FJOU0tZUhxd21KVXRuV1R1WDljajhKUlFLNFB0Q1lVZ09lNTF5d2lLZlpJS3hxQWY4U3FkSjlScXVIa3NZRFF0eUZlRXJPMkF1RlQwUDBPeTVhQ3VvWFdvRVNHTnRtVTdUUWJCSlp0Qk5Jd1o4bzA0OGI3YXo5bXBGdTZ3N29JaUVSSDRNUWdoUEx0azdRY3hOZFJQMVBPdzVVVGE2YWp4U1V5TGZSaXlxZXN2UEFxbTVGMHlMU0d0dlVWckZHNE4wYkFjS3Z3SU16dUJmZDVlVzBuUFEtaGxadEFFZkVjTVp3UHBXU2M4TFdOd3BiNmFHWmsySTVobWM0M1NBRl9jWFA1MzRVbnE0OWxIQzc3RlE?oc=5",
+     "published": "2026-12-01T15:00:00+09:00"
     },
     {
      "title": "2000억 수혈에도 다시 멈춘 홈플러스…대형마트 산업도 위태",
@@ -82,48 +124,6 @@ window.NEWS = {
      "source": "파이낸셜포스트",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YS0hpcEhmbXd4YV9ZVThJU1BJLWMxUEk2ZUZ2bWtuSlhqWTlFWmpNczBEZWVfZGJUdzJ6bG5xTUZuYlFxQmNvT2ZuaEM0OVBSSVVoQk13U3pxVHJ4UmF3ZDR1djNUNkV3dmdNbW9taC00cDJz?oc=5",
      "published": "2026-12-01T14:13:18+09:00"
-    },
-    {
-     "title": "[현장] 전자담배 업계, 합성니코틴 담배 편입 후에도 “50% 경감도 역부족”",
-     "source": "파이낸셜투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00S2tmN2I5Z0FaUWVzUW5nT2gwWlBhT3ltUXhhTzBTbHRCOEhvdmN5ZlVFODF4MG5xZlBVS2pTNXQ1VHd3akNxeFpnaXotWC13UThzNjRsekVjeERTZ3FGTk12cnlCbVMxZGfSAW5BVV95cUxPczk3X2tnQ1ZTNGg0RWFpUW5QT0dPVFFnM1dmemZ4cWRTNmhaV3Z3SXBWMkR1bjBPaXlLZFg3OThGQkc4bzBaSmpqZkVUT1JSc3lVdWc1Z1ZlTThIM2E3NG5wSlhubVBUSklybWZQZw?oc=5",
-     "published": "2026-12-01T14:09:38+09:00"
-    },
-    {
-     "title": "“제발 세금 좀 내게 해주세요” 전자담배업계가 하소연하는 이유는?",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5falNaTkFxNjNiNjY1aV8zUTFKZnNlNzQzODlueklaUlpLWVVPMHpPSXVvazE3bWZSbnhTRmJXZVRscnNBRjViX1ZUYTJwUVc5QzJNZzU5cw?oc=5",
-     "published": "2026-12-01T13:43:21+09:00"
-    },
-    {
-     "title": "“액상 전자담배 세율, 전세계 1위”…전자담배업계 현실화 촉구",
-     "source": "부산일보",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZ3RJd25HdFo1Y0FHYm5uOVlGem0tNW5XRUl5Ty0wamJyOXgya204Tk9hbXRuSkRkdXVMUkFPaWVKMFF6VzBPYnFVVkRBOHV2eFBoZTY5ZURxbDNIUEZBMFFnZ2RLekZ5THRHOWZHeHp5cGtI?oc=5",
-     "published": "2026-12-01T12:03:50+09:00"
-    },
-    {
-     "title": "나명석 프랜차이즈협회장 “가맹사업법, 영세 본사 위기”",
-     "source": "뉴스톱",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MLXJkSFltbS1aRHJ4bjZLOWNjRHlhX1BfOTJZUEFzM1k4VEJWcVJ4c3pCYUpDemY1aFZ0NS1tWDhOUVp3Z1J4X2dwcFdlU19abGFuWjJ1UUR3RThIUmc?oc=5",
-     "published": "2026-12-01T12:00:00+09:00"
-    },
-    {
-     "title": "[알쓸비법] 가맹점주 단체 등록제 시행, 가맹본부에 협상 전문가 필요한 이유",
-     "source": "비즈한국",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXhhV3pGdDZUQTQ1VGI2X2x6eFNBOHZPVklzRVZ3a256NUNmTEFFYnhIMEdtQ2MwLUNtbTdmRUhwRXpmaEpveERYbE1iRUFKNEJrV1dsbERXR1dzRThfTXZrTWVXd1hWeEFrRWRfNkZ0d2dndDVObTNuSGZiRXJZWQ?oc=5",
-     "published": "2026-12-01T09:02:42+09:00"
-    },
-    {
-     "title": "근로시간 줄이면 대·중소기업 임금격차 커진다… 주 4.5일제 신중론",
-     "source": "브릿지경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZG5Ra2p6UndQRXhEN2F1czlrOUpGZUlBei10eWs5WFpiMi1CNkVPY2pqbUdURHE0MTJMNWZsWDV5R21ld0otVnNVaWRMNEJLaU5WbFR0OXp1Zw?oc=5",
-     "published": "2026-12-01T08:56:00+09:00"
-    },
-    {
-     "title": "네이버, 물류 투자 1조원...이커머스 2차 물류대전 막 올랐다",
-     "source": "코리아리포트",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kQTlJRkc2U1QyOU5oNUZjZ0pqRW1yWTg2eEZPM2I3bEJ1T0VPVjkzNlQwVFhPbHFTWlJ4dGw1T3VLeGNjVWFZanlVOEIyWHQ1WklFcFRUbl9vdDVwbjhJWlFzb0IzUTJTVlZnUWNNTmQ?oc=5",
-     "published": "2026-12-01T08:42:51+09:00"
     }
    ]
   },
@@ -131,6 +131,108 @@ window.NEWS = {
    "id": "news",
    "title": "유통 뉴스",
    "items": [
+    {
+     "title": "\"계산하려면 벨 눌러 달라\"…새벽, 잠 덜 깬 편의점 근무자 '벌떡'[영상]",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CNXY0aEEwZDloLVZiOW1peHprMjJZVElad0xhNk9LSVJ5NV9vSWtyZUdLRXA0RlZ1S2NYeFRoNGQ2SXZRenZUS2JzeVZJVk1UQnV2aUs2cHZwWHFGQ1ZkbmZB?oc=5",
+     "published": "2026-12-02T05:00:00+09:00"
+    },
+    {
+     "title": "캐나다 스시 시장 이끄는 '벤토(Bento)'",
+     "source": "캐나다 한국일보",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2anp1Z2ZyZGkxM0FZTDctSHdQMm1DOUpUaDFtaU1McXAtbWVDcGItaldzSzZMYWVMb1dCOUp2eFh4NGVuSmF1U05BQmlVdjlfYnc?oc=5",
+     "published": "2026-12-02T04:14:12+09:00"
+    },
+    {
+     "title": "람동성 출신 국회의원들이 꾸쭈트 마을에서 유권자들과 만났다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaGV6Q0hmRVRtcGFyX01KN25GNmQ2VG1wNkZTMndkbEN1Vkt3U2txTTdiMXpTeDhLbTdGZTg5YTI5bGNVeHdUYzhXNHFrZ19UXzY2VVZoUzFJTU9OMkJFck52WWF0RlprSktQdDVBZG9XMEJNdWlzMnhnVEVSZzltMGpxRDVCcE44eEdN?oc=5",
+     "published": "2026-12-02T00:58:54+09:00"
+    },
+    {
+     "title": "日 KDDI, 편의점과 통신 기지국을 AI 데이터 처리 거점으로 활용 검토",
+     "source": "시드원",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DWWZhb0FEYzZXeVZub0t1WTR1UGZkOFNvQkhPN1F3elVnZDNDZVVnTWVhLUoybjA0RkRJYzNnbjJjQWg5T2diVEkzUHRpelBSUWV1Ty1fQVlRSlNpd2ZxeVd5emdfTUpVWlE?oc=5",
+     "published": "2026-12-02T00:04:41+09:00"
+    },
+    {
+     "title": "어메이징크리, 유통·마케팅 공격 투자",
+     "source": "어패럴뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sY3JWd2Z6enpXdG0yUjl3bmw5VldGV0VBQi1zZ0FDc29pNFBWUXRNcVZhVEJWdVJoMkttazU5TnNmSmp3ZTBSZEpyUktaQmtQMDFUUUhWdFRNLWFrRkFyTzBCZElINHZxUU9qNEVSZWEtSmM?oc=5",
+     "published": "2026-12-01T23:37:27+09:00"
+    },
+    {
+     "title": "[ 2026년 12월 2일(수) 프랜차이즈 뉴스 ] : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdm95RFlFeHVHZFU5RGloeUM5eGVFTzhkdmtibEYwUWkwaU9VNTZuMlh0ZEZmYXJvNXFnQlhFejFRMVRjS2haSjY4OEVhamN1dnNDV3lyTl8zYkFaLUgzYU1oUV9CNkMzSmtJUWotRXZRR3B1Vjlya0ZKOVE5akw1UG1EWHg0R1IzMTBMQzd3?oc=5",
+     "published": "2026-12-01T23:02:10+09:00"
+    },
+    {
+     "title": "병원은 가업상속공제 포함됐는데…의약품유통업계는 끝내 제외",
+     "source": "의학신문",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTHNzc1BRUm80V0pfY2J2bDFGVkRzNDg1NTRoaWlIVklxakgxSGRaYy1JeExlR0d1LWVhMG5fN2Q3QmstYS16S21wRU1FMVU0YWpIeWZWMTlWbWxYcHNydTV2Qk9CSFlKQWc?oc=5",
+     "published": "2026-12-01T22:49:02+09:00"
+    },
+    {
+     "title": "기업은행, ‘IBK나라사랑카드’ 디자인 개편…GS25서 이벤트도 펼쳐",
+     "source": "비즈월드",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNN1hIOFV2Mk9rbmFVQkRRTWxKakg0ejhKbmtIRjlGNmh3a2hnVzFBZUdpRDhXNF96czJFNXQ3ZDlBYkFCU0hibXhjcklralF1RnotY25rMF8zaE1UUGZteGNuSEJoWWFGZGF3?oc=5",
+     "published": "2026-12-01T20:18:00+09:00"
+    },
+    {
+     "title": "\"연말 홈파티 준비도 편의점에서\"...한정판 주류 출시부터 대규모 할인까지",
+     "source": "www.ppss.kr",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uc29ZRXR6a0c3eThVQUpDNFh0UEVlcjFPY0U4UzVLclotUGF5dldHdWRkaGJPUEthRWhuSVhPVzdOM0JXMjdGSkVGT2hLcVU0SkJkQ1M0RGhvREtMTEZKcmpTaUo?oc=5",
+     "published": "2026-12-01T19:57:41+09:00"
+    },
+    {
+     "title": "편의점 4만7600곳서 복지위기가구 발굴…행안부, 민관 협력 확대",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIQXRfemVxMS1kUkpJOFJ6eGE0ci1nWjhxVk5aX0RodFY3emR2cS1ZbWZqY1R5S1JxMmcwTWU3U3JCQkpGOTNid2RrbGdlTGpzRk03eVpNX3NLZkdnRDQ0NzBtWmpBbk9KOUHSAW9BVV95cUxNQ2l6bzY0NWxFUE9xazk4VzRZVTJTZXZlemthOE5SRVJVZDM0OUNhZFB4ZzJiTjNITEpUUWNQSkV5T2dyZnRzeGozZWlyaTdwLUlod2V1cGY5SHZKeHZMVVZWWEtRXzVOckRPWklfWE0?oc=5",
+     "published": "2026-12-01T19:55:42+09:00"
+    },
+    {
+     "title": "행안부, 편의점·KTX 역사서 복지위기가구 발굴 홍보",
+     "source": "더팩트",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SVnFOU3NKYTlsa1dKSFB6MUZkdVB4U1JtOGd0dHJHR3BiYkJSU09pNEZjV1pQYUc3WWJNeUlEdG5PMkttVHNyb2NTeG12RGczUDBWRXRR0gFQQVVfeXFMTzJBNDlic3pEUm1KUVV2aUUzY29EcERnQ3EtaTloaXAwYUdDdF9tc0lLaFh6MEVuY2x1anRGX2ozdi1kUzhjLWxfamhTTkwwV0g?oc=5",
+     "published": "2026-12-01T19:54:23+09:00"
+    },
+    {
+     "title": "“요즘 대세 떡, 집앞 편의점에서!” 이마트24, 이색 퓨전 떡 3종 출시!",
+     "source": "신세계그룹 뉴스룸",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXJYZFJuQmJvUVpraTJtTmtVTDZ6bnFUUlRuczZFSlJzWGNxWjJ2WlZ4SFdRN2ZNQXRQVTZqYktZVThyeExIQlVTV3FWcUhtdEJldmF5ZUt4UnkxNlNvN2VtTDhncldWcXFyd2lLMlNmX2c4ZFg5RmQxeGt6WmZSQkd1SUg?oc=5",
+     "published": "2026-12-01T19:21:09+09:00"
+    },
+    {
+     "title": "“운임비는 가볍게, 혜택은 묵직하게!” 이마트24, ‘올라잇 택배’ 신규 론칭",
+     "source": "신세계그룹 뉴스룸",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sdzVBN2NfekFIUmQyNmdjLTVXOU9pQWFPRFZYOHUxelRUYy1EMzRwNmV3OHF5cmxxVnE4a3RXV1dNSU9yRkg5TzhLVnFkRV9CdEF4OS1Pc25jbl9LUFVwYjcxaVFPS2xPakxGMHczcktLaEdoY0Zr?oc=5",
+     "published": "2026-12-01T19:20:40+09:00"
+    },
+    {
+     "title": "“자취생 요리 최대치는 라면과 이것”…편의점 들어오면 다 팔린다는데",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWVjl4RFFoNHVFUVRVY18wX0pzLUx2Y204Y0xicGtWVnp2UjlfejF6cHBNeGFySmNQUmdvamZlbFk4czVGY0JDN3h5TzhMdjQxbzNWYWV3?oc=5",
+     "published": "2026-12-01T19:08:33+09:00"
+    },
+    {
+     "title": "채선당 샤브, 12월 17일·19일 '먹고·보고·듣고' 현장 체험형 창업 투어 및 1:1 진단 개최",
+     "source": "유스연합",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2cExLUGFsYWJ2U296clJ2TWstTTc0RVdjRW5lWlFVZjRDWFhBZldCU2tBZXJuTVRRTHpaTTJzdGdxTk9WQ3paLWhKWW9tUnc1cnlZ?oc=5",
+     "published": "2026-12-01T19:05:42+09:00"
+    },
+    {
+     "title": "시몬스, 대리점 '갑질' 적발…개인 휴대폰도 들여다 봤나",
+     "source": "1코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TM1U3a1pUVWpyc0JXZXNmalNHZm5pa3hiSFBpXzZfRVV6cUFPRTI4dWtleEcwWW1KcUl3NzNhNjMtRndXd3VkWnl2S00weDg2d1NYUlFqMmNEbGtoSTF3RlNweVlGLTVyWS1xSVd3ckw?oc=5",
+     "published": "2026-12-01T18:17:32+09:00"
+    },
+    {
+     "title": "AI 안경이 불러온 나비효과···결국 법으로 묶이는 이커머스",
+     "source": "이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjMEpPbHUzVzE1V0s3aVhKZGhQMmtTMXNybk5lOGJhWVItNmVEQ2s1OVNqNmU4MnNrUGx0YXhhenQ1dGpxNEMtLWswaVlOWWV0QUNLUkpMb2JTN28xQWo1TUx4MGwxWVhzY0F0ZzRSS25Obmoy0gF0QVVfeXFMUGMwSk9sdTNXMTVXSzdpWEpkaFAya1Mxc3JuTmU4YmFZUi02ZURDazU5U2o2ZTgyc2tQbHRheGF6dDV0anE0Qy0tazBpWU5ZZXRBQ0tSSkxvYlM3bzFBajVNTHgwbDFZWHNjQXRnNFJLbk5uajI?oc=5",
+     "published": "2026-12-01T18:04:55+09:00"
+    },
     {
      "title": "[포토] 유통산업 발전 기여자에 정부표창 수여",
      "source": "파이낸스투데이",
@@ -148,108 +250,6 @@ window.NEWS = {
      "source": "뉴스후플러스",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYd2lPVkMwY2JtNmVJVVV6bzVfV3ZwYkJ6ZzNYa0k4X25CNHd4T0ZjS2Y4UmZIMUtsWGJ4ZTJHQ0ttYmNIY2Vxcm9KY21KU2FNaVhyaTlPdEdRaGhLZjVKZDdpdnZTRU9HNHRnaGl3?oc=5",
      "published": "2026-12-01T17:55:00+09:00"
-    },
-    {
-     "title": "전국 편의점 4만7600곳서 ‘복지위기 도움 요청’ 알린다",
-     "source": "미디어생활",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oUVF2UUZfUlB2XzZabUprUzR2UXJDUDhCaUs0TVFRUmJPSENFRjRFNWZwZTVTMmJrYkt2R2xIejRKaWF6NGFuRmF3aFpLMGxvaWZMc2JtTXI1X19HU1RQVlIwWmpGYTNOZHMweGR5QQ?oc=5",
-     "published": "2026-12-01T17:53:38+09:00"
-    },
-    {
-     "title": "유통업계, 한정판·이색 협업 내세워 연말 특수 공략",
-     "source": "포쓰저널",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jWldTbUc3Z0ljUEkyYnVlNW1jcnZwWTFwOEY2VXlnaE8tMnphTEJ5V1pwc2pHM3ZJRnYxNWwzZVZzaW5SYTBYcG9NX3VMRVhkR1g0UkVTdkFNQ0xncW13RHpiZWI?oc=5",
-     "published": "2026-12-01T17:48:59+09:00"
-    },
-    {
-     "title": "유통가, '유료 마켓' 판 키운다…입장권 웃돈 판매까지",
-     "source": "뷰어스",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzVUdkUGdkdnUxVXNPR3VkYm9KSTFscThFdmp3RXk2d2pNLWlvMHFPb2NRQk5Oa2pvNnNrVmJTNkxyN25IMmdxMVU0QmZUaTdEUmtfN2kxdmk?oc=5",
-     "published": "2026-12-01T17:42:21+09:00"
-    },
-    {
-     "title": "출점 경쟁 한풀 꺾인 편의점…점포당 매출 높이기 주력",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qZ2EwTnhfUTg4al91LXNqQzRldngzaHdkZ1pwczdLZGcyN1hBcGpTa0pSUTF2a0YwZUlPNkFjNVpuLUxQcl85a01NUFJDTWtFTnNfaC13?oc=5",
-     "published": "2026-12-01T17:36:21+09:00"
-    },
-    {
-     "title": "'장보기 수요'에 편의점 주력된 신선식품",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMbVAyaVp2bERDelhQZkp2TlFFcmZ6V0F0MWVnZ0JXdFQ0NkRzN3VmQ3psVnM0LTNZbGNDZlFmSHZrUlMtRnoycHp4NlM0MVdyeDlhWGRB?oc=5",
-     "published": "2026-12-01T17:29:13+09:00"
-    },
-    {
-     "title": "홈플러스 공백 이후…유통업계, 성장보다 수익성에 무게",
-     "source": "위클리서울",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oS0hBamhxX21SM210ZWlWSkktMk5fc0xmRW1TZkM0d09QNnl5RHFVU0ZYekJHdzJWNEZXU3lBNjNBekZyY3pqYW9aZmNfeEMyYmxMb1VRZldvSllDYUZhOVpDYmdBR1hnRGRnRg?oc=5",
-     "published": "2026-12-01T17:23:39+09:00"
-    },
-    {
-     "title": "홈플러스 공백 파고드는 GS25·CU, 대형마트와 장보기 경쟁 본격화",
-     "source": "뉴스웨이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lRS1JWEc1MFZQSVoybWNITzJhY0phLW1nQWYxX0kzRmExTDRmVEhlTm81X1ViUllxRjdhcUdpV05obURYRGdyVm1wVGtPTVQtSHlxdmdwcEphU1h1M0RrZnNzRU5tX0pNUXc?oc=5",
-     "published": "2026-12-01T17:20:22+09:00"
-    },
-    {
-     "title": "GS리테일, 편의점 신선식품 확대···한우 육회까지 판매 품목 다변화",
-     "source": "폴리뉴스 Polinews",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16THJoY0U4WWp1dVpsRC1CZmZmUk8zSHhxcUdvVmhBVlRnZGVJNzh6TFM0WHAzdEdLemJidzNWeEM4OXFUQmJrSVZucmZ0dTcxaXJ1Q2E5WlhhLW1FNzFHUUZZdWQzQWRoWTdPU2dn?oc=5",
-     "published": "2026-12-01T17:14:52+09:00"
-    },
-    {
-     "title": "반값택배 이어 방문택배…편의점의 거침 없는 확장",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHT056Z3Z2LWFxNXN5ZXk5aDF6Yzl5OGFMNkFjRnpRbDhMaHFaa3VjdzgzUXV2WHlLVDU0azhXWW5TNlFaU3BNRFRZYUE4VGhEMGJwOWZ3?oc=5",
-     "published": "2026-12-01T17:11:55+09:00"
-    },
-    {
-     "title": "더와이즈 컨소시엄, 홈플러스 인수의향서 제출...다음주 실사 예정",
-     "source": "금융소비자뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91QVBrM29taG5fRk15WTl6dFdoclFLNjVQNWJycTN6TV9GYTMzcUNHOGNDQjZrdU5RUDlDWWVKTWxFaVpZM2Q4Tm4yNHVEYnlQQVgxZE1iQWd5bU1jS25tQ3NUTHdxdnQzM1E?oc=5",
-     "published": "2026-12-01T17:09:58+09:00"
-    },
-    {
-     "title": "편의점·KTX서 '복지위기 도움 정보' 알린다…129·앱 안내",
-     "source": "연합투데이",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GeHFIRXhTRThsTUoyZmNzb19RTzliNnZVeV9WaDZEQzlyYkV6SGhpM2xXOWNtcE9wRlI1RlNWamRmeGRCTXo1aGF5SGh6Z1hqNW5TNjRIR2k0U0xxU1VocUVUcS1FSG1iNEhXRm9uUdIBb0FVX3lxTE5GeHFIRXhTRThsTUoyZmNzb19RTzliNnZVeV9WaDZEQzlyYkV6SGhpM2xXOWNtcE9wRlI1RlNWamRmeGRCTXo1aGF5SGh6Z1hqNW5TNjRIR2k0U0xxU1VocUVUcS1FSG1iNEhXRm9uUQ?oc=5",
-     "published": "2026-12-01T17:04:46+09:00"
-    },
-    {
-     "title": "올리브영·다이소·편의점, 건강시장 격돌…승부는 '신뢰'",
-     "source": "스트레이트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DeWoyTmpUVl9tOW14bTJyaW9ENmpkYWRRV2RaVVBwcTFPaGxJWE1adFBFSGZINzB5bkl4OXQxRmpqU0ItNkxYTFlsZDNpeHBrNGJGcTZOeHNvNEFrWjM4bzdtYlVIVmowU2xBdU1PZkZQSXPSAXdBVV95cUxPOXNxZVMwM3RaZ3ZxcGdvLUlWdVF6bXRZdHc4eDZWYnlJVlZJNEZHRHUxVDk5U3A4ZjEtNmZ4YVljSzZuTWFIYnI1QUswVWFXMzdsbUZrdGxza1ViREtaQXNmTzJ3RDF4QTNuM19qLV9mcWZ2UnI3MA?oc=5",
-     "published": "2026-12-01T16:59:00+09:00"
-    },
-    {
-     "title": "출점 경쟁 줄이니 영업익 32%↑…편의점, 내년에도 ‘내실 경영’",
-     "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SLWZjdWowRTlHREZ5T3BrYmVaTUVRdUlTMHU2dFpvbkFuemJWV2hwYXI0SmJ3YXNsU19Jd1ZpcU5pdS1xQ2p1NnFkMkoycEpnOTZFdzh3YmJEVS1zcEZYU3VaZmU?oc=5",
-     "published": "2026-12-01T16:53:02+09:00"
-    },
-    {
-     "title": "[단독] 일본산 방어 수입 4년 새 7.8배 증가…제주 어민·유통업계 “대방어 시장 흔들릴라”우려 상승",
-     "source": "일간제주",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OOGdqY01fME9fNG85Sy1YSFJqQm5yblV4cHltUWhhNWl0OGxYeW95VFVPcjZRTWJGVU5KRmlqMm95VFZRYnluc1VGWEo2bFAtVUlPbFhjREI2QVRCV1p6R0ZjelUzenpTX1pv?oc=5",
-     "published": "2026-12-01T16:46:50+09:00"
-    },
-    {
-     "title": "편의점 계산대 화면에 복지위기 도움 요청 방법 뜬다",
-     "source": "شبكة تواصل الإخبارية",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YTUJ1Q2h3QjA3YjlqdGFUbmRPRjBMQ0h6VDhHTXE0UkdFWVh2dWJTSGg1N2Rwbnpsa2FDbWxEdmhSUVFfeDVIOTFpX3B4WXdheENz?oc=5",
-     "published": "2026-12-01T16:43:59+09:00"
-    },
-    {
-     "title": "출점 경쟁 멈추니 이익 늘었다…편의점, 내실 성장 타고 재도약",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14NXlTeXg5Wkg4cEIxV1VpRkQ2ZG9OdU1mZVVWRWtwMXBYNWNYWnpUUHJleDRCMXB3djAtMWNXNTdGLXRXUE41bE8ySkl6ZXhuOXk5TjVyc0UtRnN0b0d3?oc=5",
-     "published": "2026-12-01T16:40:27+09:00"
-    },
-    {
-     "title": "홈플러스 인수 후보 등장…매각 성사돼도 정상화 ‘험로’",
-     "source": "브릿지경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03NFN5SU9fRXI2cGhndnpkdHNZVk84d1doQjc1TjY4V2FNZkdTclIwQnE4Wk5JWVd1UENNVjh1dEgxWEVvZ3lNUHh1Z3kwNnNFTUREVnBwTC1UUQ?oc=5",
-     "published": "2026-12-01T16:31:00+09:00"
     }
    ]
   }
