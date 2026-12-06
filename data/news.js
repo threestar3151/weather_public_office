@@ -1,39 +1,45 @@
 window.NEWS = {
- "updated": "2026-12-05T20:38:12+09:00",
+ "updated": "2026-12-06T10:59:13+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
+     "title": "(최인식 AI경영이야기) “일매출 150만 원이면 월 500만 원 번다?”… 편의점 정산서 뜯어보니",
+     "source": "한국소통저널",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNRGx1dlRSckZrSUwtVkgxMkh2Zk5aeTdHUU91aklaZU5Kb2lSLV8tbkNwWXJqeUFxaG82bjZtWG90WTVpQzhwZWVuNlpBTS1vOWVaOVV1eTNGR251TjZ5cGpsWUM4N0dq?oc=5",
+     "published": "2026-12-06T10:21:53+09:00"
+    },
+    {
+     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 6일(일) 대형마트 영업하나?",
+     "source": "한국강사신문",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qSFVQZFoxUTh6LWV3UXJacGN2OEF3ajU0NHJuQzYwZmxTSmxqYU13dWdqNHFpRGYyY0wwZ1luTmlQWWN0MEtTT3BIUHcwS184SDhROXBmMnJsdWd3eThuVTlPcWg4QnpHcnN5eFhQSlg?oc=5",
+     "published": "2026-12-06T09:05:23+09:00"
+    },
+    {
+     "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(6일) 문 여나",
+     "source": "싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Fc1VtSm1zVXYyUHdDQkZZQk1RdThiR0pwNlllZGxrSzFIb2dDd204Rkd5T05EQTdBTFFsY0NhUVVyZWlsZmdadXdwUFN2VXNsVHlSQzdiYkVlOWV5UFVTVWRLb2Judw?oc=5",
+     "published": "2026-12-06T07:05:35+09:00"
+    },
+    {
+     "title": "오늘(12/6) 코스트코 휴무 일정 총정리... 크리스마스 먹거리부터 겨울 의류까지 '12월 必 쇼핑템'",
+     "source": "센트럴경제",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82QnBmMWExU2d6SWRRUlYxZGJpc1NaNllkSGFsUHViSVUwdjNHMWJLRzQzVDVTdk1SdWFON2U0dlM4NEhpejRidW13OVBkVnRYT2RGR2pDQS1meWZVajdwOUNkclNRd1NYTHfSAWpBVV95cUxPNkJwZjFhMVNneklkUVJWMWRiaXNTWjZZZEhhbFB1YklVMHYzRzFiS0c0M1Q1U3ZNUnVhTjdlNHZTODRIaXo0YnVtdzlQZFZ0WE9kRkdqQ0EtZnlmVWo3cDlDZHJTUXdTWEx3?oc=5",
+     "published": "2026-12-06T00:35:33+09:00"
+    },
+    {
+     "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '연말 통큰할인'",
+     "source": "bnt뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMjZLODF0TXZxb3F3NnRfem5ZaFlPY3RFdDZORllNOHpLSklFZUFxNFRJcDF5SVdzcWlmX0JoR0JieXlERUJUc0dnaVZJRTRrMHBSdHFxd2FwcnhYT29COXhvbUk?oc=5",
+     "published": "2026-12-06T00:01:03+09:00"
+    },
+    {
      "title": "평등했던 시간, 시/소향조남현 2026년을 새 마음으로 시작",
      "source": "www.4ihjnews.com",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xaEFFVHI0YjhkRTNFbnJkdVBMWmUyeHNBbDU1YmlySG1EcjRUTHRvRmw5NDBESl9yUnZiaVctN09WbnNUUGprcVljTldpOURZNmtGRVBEQ2k3NWRsbTB0eng1c19yT19tSnp0ZjF3?oc=5",
      "published": "2026-12-05T11:32:00+09:00"
-    },
-    {
-     "title": "담배 속 유해성분, 어떻게 관리하나…식약처 검사기관 추가 지정",
-     "source": "https://www.didimkorea.net/",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtX05Xc0FvLWw4Qm8tcmlqb0JMeFkxZ05ZVXFsbkJmYXpBT2RQM21IMlhySHRMRzl0V29Ya3NNYld6MFh1QmNMLTgwNzdjWEk?oc=5",
-     "published": "2026-12-05T10:18:16+09:00"
-    },
-    {
-     "title": "쿠팡 '현장조사 거부'에 여야 질타…국내 제재 실효성 도마",
-     "source": "대한데일리",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sVzdhNGpFSXd6cVgzdzhYRUdqclhES3VIMEFWQ0RoMzcxYWNiNXZtaU82YTlEOEpuVXpNZTc4QTFFamtsNkNoakQ4bnNPYThHc3R5ZG8wMFc4dGhyQUVIMTJjVERWVTBmMEYw?oc=5",
-     "published": "2026-12-05T00:55:04+09:00"
-    },
-    {
-     "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '연말 할인전'",
-     "source": "bnt뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SeVl0bzlwWkVkOTMxSGJoWFhhR2ZLZHBUM1JKcEVvUWhlbDFYWnFMaUNMWXNqd3dFMy1jcXRmYXA1NmROdEJpa0QweFFpSjhvdjgtLXBucGRkLXA5eFFnYUcydW0?oc=5",
-     "published": "2026-12-05T00:01:03+09:00"
-    },
-    {
-     "title": "가맹점주 10명 중 6명 \"부수계약 거절 어려워\"…인테리어·POS 거래관행 개선되나 : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRjJ2VmdiUTREY3VJcFNqcFlwOG5kbGhDOUJpdnhyekdZb1BxY25FWm9FMUNvN2hPbFRvYmppNG1FZ3EySGt6TzdmOUFiNm96VmV2VHFaOXJadE14ZzhrOHRkVkZyVEtrcTFndGNVT1Zicndnb0dhY2otR0VJYi10ajF4NTFUOVI4VWRvZGdR?oc=5",
-     "published": "2026-12-04T21:19:15+09:00"
     }
    ]
   },
@@ -42,124 +48,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
-     "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUVmZDR1F5dkFvbUl0aWFkbnY5V1hQLXdac3R1NEE3UE9DOGMtTW1ZOWFiMVhKbmt6SVJhVDUtT0FuUHA4ZGpSUXJJYktyT0tmM0FDVm54Vm5zRVkyaVhkRGln?oc=5",
-     "published": "2026-12-05T20:04:32+09:00"
+     "title": "CU, '리센느' 효과 통했다…원이 도시락 100만개 돌파",
+     "source": "신아일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jREFMOTJRalItMEZESFFYQXdnYWVSWXlyN1R5UDlCS1kzYmdVWGNSeUg1T016YUJSQkNzV1AtR3FuTVlqWW42dG1zWUJIMjF6Y01aLThXamhfYXlWR0ltSDVUWm5Jc0NsSXg5U0VHeXU?oc=5",
+     "published": "2026-12-06T10:48:59+09:00"
     },
     {
-     "title": "또 뚫린 이커머스 보안망...11번가, 7485명 개인정보 유출",
-     "source": "한스경제",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LMVJxZEdGOUJ0VW9TOElBVUZlWUMybG5GR19TRGVJc0lSQTVuSENhdG14cVEtcnVRSUJHRVQybmdVY1JBTDRrdVlwRDdmUVNDY2dlWUE2UENpeFVwb2dGXzgyWlpyWXQzUnJtajcxSdIBb0FVX3lxTE5LMVJxZEdGOUJ0VW9TOElBVUZlWUMybG5GR19TRGVJc0lSQTVuSENhdG14cVEtcnVRSUJHRVQybmdVY1JBTDRrdVlwRDdmUVNDY2dlWUE2UENpeFVwb2dGXzgyWlpyWXQzUnJtajcxSQ?oc=5",
-     "published": "2026-12-05T18:58:25+09:00"
-    },
-    {
-     "title": "11번가도 뚫렸다... 판매자·고객 개인정보 7485명 유출",
-     "source": "경북도민일보",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NWW1KSnpnZ1l6SnA1dDZaTzZaeHF4anlIMm9PZU9BLVdSS2VmaWRCeE1uMkhqbkxVUkFrY3lYaHVEYWdXaGtBM3FfWERVWDBFTkxLdTBaVHFZaXNZOGJ3XzlJeUI4YV9ldUE?oc=5",
-     "published": "2026-12-05T18:33:06+09:00"
-    },
-    {
-     "title": "본사가 찾아와 알바생한테 ‘500만원 포상’…토스트 구웠을 뿐인데 1189만 조회수, 뭐길래",
-     "source": "서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVGVJaDliT1R3VmJ0N3hxYmV2d2Q0bUtNZ05YNC04V1JLQmROZXZkc3hQRTFVbnNWN3VGemk1c2MwU1N4cHpmaTJlMzZDcmVkYlHSAVNBVV95cUxNNTZpMzMxSHhVMGp0UXFDVFd6ckpEVHRDLVNBbnNPbUF3OExMYXo5XzZvT3MxOHJIUjZ4SFQ2THBxaklwSGpNMWpNQXVWREYza1V1OA?oc=5",
-     "published": "2026-12-05T18:26:02+09:00"
-    },
-    {
-     "title": "11번가 7485명 개인정보 유출…외부 비정상적 시스템 침입",
-     "source": "쿠키뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ocHFxcFZVRjBvM0JIcTVob3NUMjlHS0hKMWhhNzZiemxNYmE3TEhxMHoxOVQySlIycnNXVFMtSi1VRk02dlBMWkZaMVBtS1Rvc3BvSGVoaGRSckNpZDlIZU8zNA?oc=5",
-     "published": "2026-12-05T18:22:36+09:00"
-    },
-    {
-     "title": "K-화장품, CEPA 발효 시 대 몽골 관세 철폐... 현지 한국편의점 통한 진출길 확보",
-     "source": "CNC NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTZnJ5OW1nRXphb2F5ZHM5el9HOFBWQjg1ZmxadnZ5ZUxQSmlJN0k0RUUxdmVpS3JfQkJhTUE4WWpCSzA2NmR5ZGtjLVlsMEVvSWpCT3VLempyNlRJeDAtcXV3?oc=5",
-     "published": "2026-12-05T18:20:53+09:00"
-    },
-    {
-     "title": "무니코틴 금연 보조제 '엔드퍼프홀드' GS25 입점 : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2E0d3VYMXhmb09xb2lob1RsNnJibDgyY1hIZkhZRFEtMjVscERFSnBPZmNjSDZnTGdsSlV5dVN4NEJsb0Y1V1VHb01yaTl4NkRZRDR6STFDeGUyX05ya21qaDZIRTZlWURuWkFMTDRUQUJ4YTJ6UEdxc1lsb3Z0TTNPMENyMjFXdlhabEloZw?oc=5",
-     "published": "2026-12-05T18:16:20+09:00"
-    },
-    {
-     "title": "스페인은 세우타에서 이민자 단속을 위해 약 400명의 경찰관을 배치했습니다.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXp3R2lwSHJ2c2hTbElReDhmNTROYXRNTFBsNjBBLTZxOG1LcnRuTTlzMmlQZEM3WHZPUHZaUDRmSC1jZWd2bk0wdTNrNWxwSkRQT2d3aWxtZGx3ZlV5TldIWWdPaEJUYW9PZTgtSUh4ZHBpb3VYd2MzbWxQLVFKM1NkWjNUem5HSGZDcGxET3VZc3R4ZDVrZ0hQVQ?oc=5",
-     "published": "2026-12-05T18:08:06+09:00"
-    },
-    {
-     "title": "빅뱅이 새로운 '폭발'을 일으키다",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yaWREZUt6dmZRNmFmVlJtNUJWcVAwSTExVUdNRm4ycUJSYlAzLTBxUlgtcGtnaWFSLXBXYnctTTF2c1RkQVVjbEUzaVBKLXIzY05HNVZlR2RNMzB2?oc=5",
-     "published": "2026-12-05T18:06:16+09:00"
-    },
-    {
-     "title": "동탑: 많은 사람들이 응우옌 신 삭 부학자의 추모식에 참석했다.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmtLNXIxZGs3ZnBhTzFnSVpNTksyaWR5RFhOczJiSl81RzBqNTNVSTRiVGllc3M4NE9PVkp4TF9YOGN6NV8yeVdqMGVBUTBIUVk2b2RQX2FzazlCOFBmTkJPbF9rTjFwRTZBNnc4S1hMN0ExdjRaVzlUaFQ0cTVQbG50WmhQaFQzYTdYd3lHWm1OMkxkOUFV?oc=5",
-     "published": "2026-12-05T18:06:16+09:00"
-    },
-    {
-     "title": "[ 2026년 12월 6일(일) 프랜차이즈 뉴스 ] : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEx2M04teXA0Yzlkb1R0QWt5dEFCbnZsQTlpdl9pZkFacll2SVRUbG1VTG9jbzc4LTJhT2ZpMHE3RkpuMVRoUldCZkd5RXVta2dkRzVDdFFPbzhxSmFrUWVOdjFWRm9UVWJGdFpRN3R0NlBVMVhFcXlGMjJEZllEYndTdkFNVUVYZTVqREtR?oc=5",
-     "published": "2026-12-05T17:35:12+09:00"
-    },
-    {
-     "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUWVhdWlzdWJKT1llU2VObDVkOVBUdjdpWFJ0b3pvU3B3SHN2N05NU2Y1X3dPZ3B1cnV3QmJ2M1VKMkkyaURLVkg2T3RVZw?oc=5",
-     "published": "2026-12-05T17:08:02+09:00"
-    },
-    {
-     "title": "편의점 CU를 운영하는 BGF리테일은 김천김밥축제 경연대회 우승작을 재출시한 '오삼이 반반김밥'이 11월 김밥 카테고리 매출 1위에 올랐다고 10일 밝혔다.",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMinApBVV95cUxNbGxGMngyUGZPUk1zNnZVbFJIN1pnVEVHOHRtZmt4RWFNRjBoMjBNTlRtM09razFlVDQ1cklIMWpjYzQtOTM0Q3lYQUs0eWFWdFE1eEtVQW9UYlRCSlJJMUxrc1pYUVBmWmJWMTJuY0VOZVZJLVBtZHI4czVMamVkZnVGSld0bnh1Tl96MnBoWERYd1BjdU5YM2gxYnN0WDRpRElqcllKelhhdmxvZE5DeHFkYW9zRlpoV1RjSmtSd21VYlo3TFA4ZTRSRzl6Q014VFdRWEZfTDBJYlJuU29ORDBDb3hxdWp4alJkZ2JzRGFBRGJJbTFhS0xmMERZdGI0a0w5Q2dnTmozdlAwbTNhMVRUYXBXbUNGS09OWDlWZGdUWURlTG9RTmlwbU1FcUxfTndCWWlwQWJteUN3U1RaNTJ4RTk2ZW1RZHhEODBZNWkwYm5HTnppWXM1bjBsSHZwcjREQy1pNFNvWS1IZ04wVWl2eGppU1RPSlVERUZuODZWS3JlQjBqYlRkam9MRWlIVVFNUTY4RjViSzFiQW45NkdIVERmbldvQW1IWXhXMnktVVlZN2FMdlYwRHdzd1BsalUtOUlVX1MzMk45bkZJdzlKVVJUdWhQa3hhc2g2RGlqdHE2NWdCOWlJa2JhamRFWVotaEtBNDJhRWROYVZhZlEzZlNfcEw0UjhSRjRDc3gyYWFaMHR4UFV0VFNzRFlObWoyMlVaS094VGpmcldLTXhuQ3k4Y0tja2ZBYVAzQVJoWXozSE03bHA2OHZoeWRENE9lUXozWG5uSG1Nb3ktTE5udHpuVVFSd3NoSTY1aURkTnJFVmlsOVlmZi1lV0dTVVlBSTBWY21CdXp1ajhYeVN0NEVGc3FJdTk4Y2hKd0k4NWo5S0tET095RWUySGR3ODlESWp3R1lmaFlCbnp4NzdIcVhiNmRmWG1MV0hwLW5mYWhhTmxmMHBoYWp4LVAyUzZpMHAxbFg5dkpGZnhPNExkSGpBczd5Skdzc2NKZm1RaEJodlFiRlBvcGdtb0VSN2J6U1Zld2ctTnV2aE85MEhqTUV2MGs1amk5M21falpUX25WXzU1NUxKNTlwNFBRNU4xSWh1RjgyOXB3Zk1ZVWFxTjVfNzZBa2RDLTRlUnQyNlZRaDlaLXFmZ1B3dkp0NFNIQWZGSTVfdExyYnViVk5aVm9FQmVrWkRrWkZETjJncHdKbk50dklVTzRpZlc5d084TXI0WmFtX1BrRF80dG14UXpnZjRlVzhTYTFpempnZXVJRDFSeTBvb2pZeDBGZGNvaEFfa0N1ZVVIZzNnYkV3X0tBQnk4QjQ3M1VDTUFOcUViQ2pscmRGMkEwTzJZcXRrcFFnVVRZcHR0c0VQSEZnSmJUcWxPbWQzMjFseXVLR1dpd2VZbUMtRzJjOXptYjFaWmt2MnZSLUgwclNjelpfXzdwa3pMVUhxN0xUREVuTUh6STZWbXFxTXRfS2xWampxUWs5ajlvOUxwODVKblJfT0NXNXpSM1ZhNXFiUjQ0UXNWLUV5OGpkMl9BcTJydWZPUlM2OEUzSWc4WkhRM1haUzhtcTh6RkgzdkJHUUNMUHFKUEZ0UGQ0Um5pRmpOcjRCS1NhRzdWQS1BUkpqRXd6b0JHOHBWQ0xZaFhnUTJpTUlfRFQ0dmZhV0cwbW1LMDBVUmdaeEVSM0piNWhFbk15M2tOTDYzZWJXWDRtZHVBbmNGQzdNYzRxdHU?oc=5",
-     "published": "2026-12-05T16:17:17+09:00"
-    },
-    {
-     "title": "제18회 훙옌성 인민회의, 2026년 연말 정기회의: 선출직 활동 혁신 및 유권자 권고 사항 이행.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSUluUkZFb3NLbVFiOXBQRDJHd3FFWkFaSWtTSHRweXlMLVRVaEVvcnN5eVc0bG8zeG9uVFIycVdXcl9PRmdITkFPdi13UGRwUVQtTXhXb0dNOUNacGVjY0Q4bjk1NjNsbThCV0lHNFR5VUozSlVxdmlILVMyS3UwN0hLZk4wcUN4TEIwTmcwS1poLXF2c0xXSTE0RXJsYlBRaFFkdTVhVi0tX0J3blpNY0VTRGdEbVBPakMwWmFHSy1NVkUzTGJOX1BXbkFLYW5BOFU2enVRZlNnVzNDS0ljTV9FX2NGa1h1c3Nj?oc=5",
-     "published": "2026-12-05T15:41:34+09:00"
-    },
-    {
-     "title": "[CEO 프리즘] 정지영 현대百 사장, ‘K-술’ 품고 글로벌 유통 영토 확장",
-     "source": "파이낸스뉴스 I 파이낸스뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHdXJZWnlsemVQdXBVcHpyb3IxTGpqS0lBQUM2ZzM5WFhmV0VmMG9TX3hLV3dJWnpIRVRkX2s0YXhPbDFkaFFSNjFqczJCb2JReVQzblpxNjkyX2kwMkR6anA0SENoSm54U0lMRHZB0gFuQVVfeXFMUEd1cllaeWx6ZVB1cFVwenJvcjFMampLSUFBQzZnMzlYWGZXRWYwb1NfeEtXd0laekhFVGRfazRheE9sMWRoUVI2MWpzMkJvYlF5VDNuWnE2OTJfaTAyRHpqcDRIQ2hKbnhTSUxEdkE?oc=5",
-     "published": "2026-12-05T15:19:52+09:00"
-    },
-    {
-     "title": "‘5천원짜리 화장품’, 얼마나 많이 팔리길래?",
-     "source": "이뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCQk1fcUI3QlFiZEpSQlByNGRWSkMxVm9Pc1prVW1HeHd1cXJzRWVPVXA4a3dkYkxlYTQ2aHlfTmpZTWs2LTRrMFJPWjlWV3M3WXdnLXNuVGFVeTl2NGJwdmZJZF92VXlHdF93azBEUmIzRXVJ0gF0QVVfeXFMUEJCTV9xQjdCUWJkSlJCUHI0ZFZKQzFWb09zWmtVbUd4d3VxcnNFZU9VcDhrd2RiTGVhNDZoeV9OallNazYtNGswUk9aOVZXczdZd2ctc25UYVV5OXY0YnB2ZklkX3ZVeUd0X3drMERSYjNFdUk?oc=5",
-     "published": "2026-12-05T15:03:52+09:00"
-    },
-    {
-     "title": "유통가 인사 키워드 '성과주의'…여성·젊은 인재 전진 배치[2027 유통인사③]",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tbXQza0NKbTFMMUpWTzR0WmpGaUJnNWRvbmUxR0Iyc3NSZGc2SV9DcFdUX2ROVjV1UG9GdEVBUTRJQzlZd09lR2tqWmZEWkhpYjZJZ290SGhPOUpqczJBSdIBeEFVX3lxTFBaSVJEdGtiM21yRkJ2UFBnMHkySndXQUxkaXVDbGFYNW1xVVZLWk5Qc2RuQjBJY0tDWGEyenVkdzQ2Wk53cURnZnl2bU9sOV9ib0tCWFBUNzBicnBjVjNDSXBKVWM3LWlKODFrMWpRVGx6bjZ6eUt5aQ?oc=5",
-     "published": "2026-12-05T15:00:00+09:00"
-    },
-    {
-     "title": "'60만원 vs 3900원'…크리스마스 앞두고 벌어진 가격 대전",
+     "title": "관광객이 꼽은 日먹거리 1위...\"초밥·라멘 아니라 ○○\" [도쿄나우]",
      "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OUkdtdGJ4cnZpc1NDZ0R1OFJnZ3JjRm1UdnRFQ0dIWnZCbUlwanJ5UGxVbWVIVEtFem1PTHZWenBVa1RRY2xsSGU2QzN4T3FsalVfWFVMMHFKUQ?oc=5",
-     "published": "2026-12-05T14:54:57+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ESGdoenltd0JaWkJ3RHMtcGUwaTJzQ1ptelh1MkhaY05hV1kxVFhjRUxUVjM4d1YwVnI1ZTBndW5lM1FPeUphOUNxRjgxOS1LV1Q1eFlUU1ZxQQ?oc=5",
+     "published": "2026-12-06T10:43:37+09:00"
     },
     {
-     "title": "한우 마리당 70만 원 손실에 한돈 덤핑까지…축산유통업계 ‘경영 한계’",
-     "source": "팜인사이트",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14S3owTDJqVVp4U2lOcVNHWUNHb0ZTNkdyb09Ld3BNTGRkdTBUaTZBS3RsRWs1ZEJoMVFwLTA4WEROWDZIWGVIYWVpWDYzWGVRdXNUZWlsUkRTY1lVcWNhcksyenhxZ25yclE3dk9R?oc=5",
-     "published": "2026-12-05T14:34:56+09:00"
+     "title": "'리센느' 원이 도시락 100만개 돌파...\"편의점 빅4, 팬덤 소비 정조준\"",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wN2dPb2tyV3ZlZUVpaXBKemItZTFKUllSX3FnQUFDT1VFWEFDZWRZUHdoUGJ4c1lOSm9keFpRV2hrQkVsS1FHdElhZm1ia1BDMzA0c1JYN0s5UWZFcnp2Xy15THJ4Y3pmR0HSAW9BVV95cUxNSEMtWm9sWE00eEJVR2dZaXRHSFUzMlR0TnVyeFllM01tSjctejkzeEZlRnBUbVVGQVdZSGlmbksxckJLemg5RDYtTFg0ZDByT0ppUWhLcDUwT1NjeDJnTzdCNTlLczFBeFVZeXJkcTQ?oc=5",
+     "published": "2026-12-06T10:37:11+09:00"
     },
     {
-     "title": "7헥타르 규모의 재정착 지역은… 방치되어 있습니다.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBid3dlMThPek9Jenp2Z1VzMERNdWI4NmcydlVqQTZiMHJ0bzRPaEREX3NtQmlSQVdrZmlOcmkweE1zTFZ0N3VuSTZCd2dzM1JuV1JmRnM3akZBT3l1bzl2RGFvdVQzajBVbHlnaDBWNTk?oc=5",
-     "published": "2026-12-05T14:23:43+09:00"
+     "title": "세븐일레븐, 日 직수입 '오하요 저지우유푸딩' 2년 280만개 판매",
+     "source": "문화투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzZTZUMi13QVJYNjZFQ0xVR0cxRFFtNFRPbkVkeVY4TU02VEwtcGpHVFJWRHJtYXhYLVQ2VGRmbkQtQmpTVWFVaGhGT2VmbWt1XzlVTDhQdExqWG5aVDVwdWZ3Vk9uYTBf?oc=5",
+     "published": "2026-12-06T10:36:48+09:00"
+    },
+    {
+     "title": "CU 리센느 원이 도시락 100만개 판매 돌파…매출 60억원 : 기업·산업",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSYTlZbi12SEZIREJ6SmZjWk9ka1BlNDBKU0JaUktQVnJNTEdQUndHWVdZODdXMkZIcDhhdXQ1SUhBZXNjSUc2bHh0TQ?oc=5",
+     "published": "2026-12-06T10:30:38+09:00"
+    },
+    {
+     "title": "올해 서울 외국인 소비 9조9922억…성수 125.7% 쑥",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MdWRNbFlMYWRxZC1oUGxRVEV4d2N6Y0d6Uk1FdWk5VUwtMzdnYUdnSktCeERieW40Z1hwUXFUc2c1TlFWUlI3RjcyN181aDRWYUJyQXlvNkZLdXM3R2xJODVLeDM4aFE?oc=5",
+     "published": "2026-12-06T10:30:00+09:00"
+    },
+    {
+     "title": "(최인식 AI경영이야기) “일매출 150만 원이면 월 500만 원 번다?”… 편의점 정산서 뜯어보니",
+     "source": "한국소통저널",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNRGx1dlRSckZrSUwtVkgxMkh2Zk5aeTdHUU91aklaZU5Kb2lSLV8tbkNwWXJqeUFxaG82bjZtWG90WTVpQzhwZWVuNlpBTS1vOWVaOVV1eTNGR251TjZ5cGpsWUM4N0dq?oc=5",
+     "published": "2026-12-06T10:21:53+09:00"
+    },
+    {
+     "title": "대세 리센느 잡은 CU '방긋'…한 달도 안 돼 도시락 매출만 60억",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52cmNyV2IwZnJnRFltWWIzay1TQVVOdjljSmVJYjJ3YUItVVNOTUU1TkotNzNJcndBUVBPRTg2TDNPRUhBTTZUTHhqY0g5WEdJRFVDV3VBakk5aEV2RGRvRmwtcERTTy0xR0pnZQ?oc=5",
+     "published": "2026-12-06T10:21:50+09:00"
+    },
+    {
+     "title": "외식비 부담에 편의점으로…5,900원 도시락 100만개 팔렸다",
+     "source": "키즈맘",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uR0ZmRmRGTTZ2RHFjUGxUVVNwcGJjWXh3V29zN1RfYlh1YUhGTGM3Mm4yR0hHV2xOYXdYQkN5N0hPSXZpcEFuOWtodGhER19RdnlwYmkwRndwVXdhcnVRbGZ5TmdXdGdC?oc=5",
+     "published": "2026-12-06T10:14:31+09:00"
+    },
+    {
+     "title": "\"편의점에서 만나는 우리 유물\" 이마트24, 이색 먹거리·체험 행사",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfTjJEUVRDNW11amhTbG41YThzYy1xUGV0anVGZ0lBQUJKQ1k3NFctT0hRVUhBU1RTRW5VN0FZblltR3I5aGhVazNxUGdIUENJMlBIYkdEbV9tS3NUU2VFUA?oc=5",
+     "published": "2026-12-06T10:14:00+09:00"
+    },
+    {
+     "title": "CU, 아티스트 일상·취향 상품 반영..리센느 원이 도시락 판매 100만개 넘어",
+     "source": "한국정경신문",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NbENiczNpNHpOUTR2MXcxQ014bmg5amRfdG01ak1pbmNpdWRVQnVBWWMzN3U1VXRKYU93bGxJYktCZWN6allIT1VHekhBcWt6Rnc?oc=5",
+     "published": "2026-12-06T10:12:07+09:00"
+    },
+    {
+     "title": "세븐일레븐, 대한해협 건너온 푸딩 280만개 팔았다…쾌속선으로 디저트 입지 강화",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQaEhUbDRjeXV4aks5QTBfMmpJX0J0UFdHeGdjTHVUTXVuZDhkdm9rVklZM1ZPNUx4djlhQkc2eUMySGVRdFZCaUlZd2FRWVd2eEtoLWNVLXp5VDl0UDNGX2d4YTc?oc=5",
+     "published": "2026-12-06T10:09:58+09:00"
+    },
+    {
+     "title": "CU ‘리센느 원이 도시락’, 한 달도 안 돼 100만개 팔렸다…매출 60억원",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGbXh6QXd2OUhsanhvVGVjVW1VX0lvMDh6cFhpN29qTUZ5S201V2lPTlVlSVBqZ0hYekhQUExzNmFsX2xCMVJHNk1ya1gzZWpoX3U5NUdSbTNNMTc4eDBySXU0VF8?oc=5",
+     "published": "2026-12-06T10:08:51+09:00"
+    },
+    {
+     "title": "CU 리센느 원이 도시락 100만개 돌파, ‘매출 60억원’ 돌파",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqdS1WNEhNU0xTZ2RQSVBWN1RTd2xXZFpDQkVQMTQwSWVvcnctelVWZlgwVWs1dGJ2VXFtYnFNY0ozUmdnbmJhVEZFSEItSTN2UUVQbg?oc=5",
+     "published": "2026-12-06T10:07:00+09:00"
+    },
+    {
+     "title": "영월 와인 ‘유영’ 서울 백화점서 첫선…해외 판로 확대 기대",
+     "source": "강원도민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTZVFyTGUzdjdQUTNUNFgxc05BdXFUb0tGcThRWmVSUjVlSktMTUFFczJUMGJKN0N0QnIxVG5iY1BoUk10MThBUmNDaVE2R0Z0c1FERGdjMHhlVWw4OC1ieDMxTVVsekE?oc=5",
+     "published": "2026-12-06T10:06:41+09:00"
+    },
+    {
+     "title": "이마트 에브리데이, 누적 영업익 33% 껑충…‘5K프라이스’가 끌었다",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUzhUTmZKTEgxa2NybG5MbEhXNF9jTmhZdVByU1NZY0xrRGd2T3V1OHdTcXpKc0ppZE50aGhPQlJzX2JfUFBPYTdxR0JSRXIzZll0YktpMml0V3FKdWdPaWZjS0ZQSFdxTWdWSw?oc=5",
+     "published": "2026-12-06T10:04:24+09:00"
+    },
+    {
+     "title": "CU \"리센느 원이 도시락 2종, 한 달 만에 100만개 판매\"",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSYjJGeFJoeC1pSWRKQ0RhUTZCVlg0MEQ0ck96Mjk3SmdaV05wUFk1MWNoODJBWkI5cXhLTzRnYTVkR092RGMwQlkwSHpqSkN0bDNxNTk4LVdXUHPSAWBBVV95cUxQODdXNWw3OTh1dkF5QzNCeHkwVFlTWGxTS3VCR2FhRmh0M2dIV1YzdGhxTmgxbVVJSERCVmxIc2J4aS1ON1o1aERkWFdraUh0RUYxN0REaTVhTkRBX21ZVnQ?oc=5",
+     "published": "2026-12-06T10:02:47+09:00"
+    },
+    {
+     "title": "CU, 리센느 원이 협업 도시락 100만개 판매",
+     "source": "데일리바이트(DAILY BYTE)",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjVYME1QSUtySU1samhyTndLUE5VRndnMzFlNkc5SnBHZDZyTFVXLV9JZUlwY1JiT3RJQmp0QjVka0ZqSU5mbF9rcEJRSGcxMGRtZk9nbkNDTDdfb3dCM1g1SVVaZ3FtMmQ1bnRMOWIyT2llYlFwV3NHVm45X0tWWWlLajRMb01mcEdlVUx0MHRUZjdjZkE?oc=5",
+     "published": "2026-12-06T10:02:47+09:00"
+    },
+    {
+     "title": "CU, 리센느 효과…‘원이 도시락’ 100만개 판매",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUjFXLVFpMFBzZjh3aTZHMDRWV0xkdGN4dXJSUWdoMFdjcDRMUlc5aUs5Wm03cUpRN2pPVWh3cFU3czNVZW1LcTB5WXJVWHh0ZEw0T0h3b2VpMV91WEN1UVllQkpjaXdiNnJKVnNucnMxY2N3TEk4VTd3bGVnam8xVXYxZlZVOHQ3OFo2eHZRN2FiZVI4OEM2MXlwallsd9IBngFBVV95cUxOUjFXLVFpMFBzZjh3aTZHMDRWV0xkdGN4dXJSUWdoMFdjcDRMUlc5aUs5Wm03cUpRN2pPVWh3cFU3czNVZW1LcTB5WXJVWHh0ZEw0T0h3b2VpMV91WEN1UVllQkpjaXdiNnJKVnNucnMxY2N3TEk4VTd3bGVnam8xVXYxZlZVOHQ3OFo2eHZRN2FiZVI4OEM2MXlwallsdw?oc=5",
+     "published": "2026-12-06T10:01:00+09:00"
+    },
+    {
+     "title": "CU '원이 도시락' 한 달도 안 돼 100만개 판매…매출 60억원 돌파",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pTXpILXc2XzBiT1lFQ0ZuVWFnenRBV2xOUkI1bk1kcUo4TVk3c05RQVZXYllZRm1IbVpFdEtZeXdYRnhGcllEVHR0Sl9vb2JESV80eGNDckxXbktKWXJj?oc=5",
+     "published": "2026-12-06T10:00:55+09:00"
     }
    ]
   }
