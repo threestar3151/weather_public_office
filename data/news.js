@@ -1,21 +1,57 @@
 window.NEWS = {
- "updated": "2026-12-08T15:56:58+09:00",
+ "updated": "2026-12-08T23:01:51+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
-     "title": "쿠팡, 납품가 협상·광고 계약 분리…정산주기 35일로 단축한다",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZms2TnZ2enl5LTJXaldfc0hSZ0d3Q25Ra1lrcG9JT2Z1UGQ4V2NQSmJKd2VvTWlhdTdOYkZGeGFmRFhRbzNLRXVIRkJrOTY0TjhXQ0h3RjgweVY5WVlNWtIBeEFVX3lxTFAzUjQtQVlRb3B5R251RmlwejdYNURnMVhrd3c3c3ZXbWlNQWl0NWp6M0VKWWwzLVlBN0JxOWtnVzlOeVpWNS1DbEM3eWxIbFdPUldOdldnRkZHY3VfTEFvV3lfVFZGeDdHMEk4eHlveEd1eGpXSjA2Ng?oc=5",
-     "published": "2026-12-08T15:09:40+09:00"
+     "title": "쿠팡, 납품대금 정산주기 60일→35일로…소상공인 해외 진출 지원",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LWm85NkIyejB0TFFNZmxBVDRGQmVzeTZkX09Hc3NUZFhxOG1PY1I0RVRvQ1BVdURBeGRBRHJzSXRjNGJkNTBCM3RLTmM1LWpZV045WnZn?oc=5",
+     "published": "2026-12-08T21:05:59+09:00"
     },
     {
-     "title": "CU, 부산 물류센터에 2600억…수출 거점까지 노린다",
-     "source": "자본시장뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sX1lycHAxaU9RcnVhMVBiekJMOEhoajk5TTA5aGs1eTQtT3hJaTdHY2o5Q3dMc3FGUmVFRkZBSDdaWVozeDJTY1JMZDlTUzFZamd6d1VpQ2ktMVlhZExXQXNNUGlkb1E?oc=5",
-     "published": "2026-12-08T14:10:00+09:00"
+     "title": "[ 2026년 12월 9일(수) 프랜차이즈 뉴스 ] : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHFvd0h5VGhVejByd3R2ckJOblhtS0UzTzBVSTkxNk50a1ZRWEJyV3NYWWRpekNmNm5HenNRVlZnbmxFV0dLbDBXUWNqTktXYVpFSjV3bzZ3ZjFvdGtIazBSc0RYU1ZnVW5VOHhoM1RBNXZqN2xka3ZFX2JhTTVKOFpfdzZ2UE5fTUlUenBB?oc=5",
+     "published": "2026-12-08T18:32:29+09:00"
+    },
+    {
+     "title": "쿠팡, 납품대금 정산주기 35일로 단축…'광고 미끼' 논란 차단",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPd1F4N0JCM0ZubEVoX24tNV93am1FUVhkSHZZY0NoMU54WmNUV0JGR2FOajlfZGRmNWFCNzNlN3NEdkF4UjRBa1J0T05wQWdVZGhUVzM2RXBTa2VqU1VGTlIzMWh6NWxCSlRXZ2pOS3hfdXBVQlV0ZFJaT090TllUZ3BUTWROaWtKbHBiQ2g0cjFqdld6cnlUUHFQTTJoa1l3cE1DLWktelZOZl9tSUJlVzRIaEdUS0kwSWM1S0tfeS1QcHRNN1MwM2tiZEhtbDNsN1RmZGJ5TWdKY3laTTlOSWpXRElsdmM5dG1pV0ptNjVJenpOc21hSTAxbUpOa0lid2ZVN3Nib1RsSEdCVlE?oc=5",
+     "published": "2026-12-08T18:05:00+09:00"
+    },
+    {
+     "title": "쿠팡 로켓배송 납품가 협상과 광고 계약 분리, 상품대금 지급기한 35일로 단축",
+     "source": "비즈니스포스트",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5Nkc2MDZYQ29KQ0VRWENUU1QyRm9yNEFkaTRtVGw0cHluNEl3azlfQ3JFTnRPNUFHY1JjdWM4RlFxTlZtcTV5Q1pHSTNrN3FnTTlMNHpMT3M4cTBpYTRCT2Yxd2Q2REZFZ0xXSUk0SVRsUGM?oc=5",
+     "published": "2026-12-08T17:06:43+09:00"
+    },
+    {
+     "title": "[어떻게 생각하십니까]달라진 유통환경…광주 대형마트, 14년 영업규제 ‘갑론을박’",
+     "source": "남도일보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1OVBiOW9XOHZscXNsNU9MbmJhSHNwWE45ckNQVFdDamhsalFmcG9CSTJ6R0pLXzA0elAtMjJDbVlwX1cxVmhJcGkxVDV5eTRuSEpjbXZ2RU50c3h1RF9jeWVNaG1CdmNOT1hsVdIBcEFVX3lxTE1idEl4ZGlUUkFZSUFSazUtcGJXRVRVZmhsU2gzZUFGMWk4dFZEeFV2X2dJQnJQTmYtcWlHa1ppNXRUeTBPZjZWU29lMWJENGdsZlRHY25oUFdxWE05aVU4Y3ZBWGdiRTY1YVdtUnQ4ZkU?oc=5",
+     "published": "2026-12-08T17:04:00+09:00"
+    },
+    {
+     "title": "쿠팡, 납품대금 정산 35일로 단축… ‘광고 끼워팔기’도 막는다",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXFFR3NGb1R6SUFMVTFGZzFWNkwtS0YxTWctY0JtZ1dYRHd5dlBCVlYzMHA3eEpSelJxZ2J1OUJVLVNKX09relEzQUJ5WW1VdFZUeE1zSmRKRDVkdVkyN2J3MGVSSGRrZnhlWUx6OFM4VWpwNWhjNDdoSkotcHE2R0t0a2x0cVVWMDVrdV9RVmFVRU9WX1pPYVNEWElad9IBngFBVV95cUxOdXFFR3NGb1R6SUFMVTFGZzFWNkwtS0YxTWctY0JtZ1dYRHd5dlBCVlYzMHA3eEpSelJxZ2J1OUJVLVNKX09relEzQUJ5WW1VdFZUeE1zSmRKRDVkdVkyN2J3MGVSSGRrZnhlWUx6OFM4VWpwNWhjNDdoSkotcHE2R0t0a2x0cVVWMDVrdV9RVmFVRU9WX1pPYVNEWEladw?oc=5",
+     "published": "2026-12-08T16:19:00+09:00"
+    },
+    {
+     "title": "대형마트 새벽배송법 연내 처리 불투명",
+     "source": "뉴스토마토",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtNDlUemFsVGtQUjVrMUtiZl9tUUdCY2ZWWlIzTHczaVNGTC1FNmRrc3M3UXlCVXNVcHVyVlZYY2tzQThMOXN3Rnl1ZXF3QXFfT0pXb3JlaVFzUk93N05wZw?oc=5",
+     "published": "2026-12-08T16:12:14+09:00"
+    },
+    {
+     "title": "대금은 빨리, 협상은 더 자주?···납품업체 보호법의 ‘역설’",
+     "source": "이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRklxSUtGcGhubTVYdmdyc0JrT0ZhQXlTcnlZX1dlTG1JY0JLWWVXU1BkMkRFM0R5eTRKWi1JQlM2a2JfQ3d0MS1SZXhiQTFBRTFGUWJKaTlYYk1FdHlwU0xUMTVrRW9FT1UtVFFoR2rSAXRBVV95cUxQblF0WUFmcV9JYlI5dTl2TVpkU19zUXE0NlZBS25TcV9KTzBrRzg1WHFfNW1rWlYwWWRYUy1VLV9XWHhENXhMVGRxMDN5NndkN3lMeGlqcmh0T1pFVW9IdXVGTHNJSld1VHVmSm1mSXdhNXRJSQ?oc=5",
+     "published": "2026-12-08T16:00:46+09:00"
     },
     {
      "title": "[Special] 2026 공정거래 분야 리그테이블",
@@ -36,12 +72,6 @@ window.NEWS = {
      "published": "2026-12-08T12:57:33+09:00"
     },
     {
-     "title": "공고·점수 비공개?…농협유통 창고형약국 임의선정 논란",
-     "source": "데일리팜",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56bHhPek9XbGhXRTA1ZUZxb2czWTRVSGwtLXQ2UnNpSTNuRjNIaTdVZE1IQ1RkU00yNk9Lc2JBdDBxSWszSHBXV3NURmVxUXFwblJrQkd3?oc=5",
-     "published": "2026-12-08T12:04:50+09:00"
-    },
-    {
      "title": "계약 끝난 달엔 장려금 없다…공정위, 시디즈에 시정명령",
      "source": "아주경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iczJtMHZjMHI1WHF2SWhGaFZBdGJmRXFPbVNISkZrcVc2RmxaSlJZZHlMYVpSSXI2Z2lOZWs4Rmk3VlJ2cnBGMkRjNHRVT0JrNm9BdGwwTjRxUdIBWEFVX3lxTE9VYjZhdG9zdHRkWE1UTkN6QnZtSWlMOTBWM1F0dHpKMlVuSFBiUmRoQk9BUUxtYWFHWDJ1RkNkbUpkQW1YUzc0OWNleU8yTGRRRDBHTk5lTUQ?oc=5",
@@ -49,21 +79,21 @@ window.NEWS = {
     },
     {
      "title": "칼라일, 투썸플레이스로 자금 회수·KFC 인수금융까지…케이크 공급 차질은 반복",
-     "source": "www.ppss.kr",
+     "source": "https://www.ppss.kr/",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvcWRjR1NSVHBnekZramtEYkxGeG9GZzREMEg5dnF3cHlleWZ5NWd5c2tpTUJJLWVMOFd3NDNZa1dVWlE5TkhZSm5SVzlRcWVmSEQ4YWFvMXVZeThnc0V0SGRhNkQ?oc=5",
      "published": "2026-12-08T11:38:24+09:00"
+    },
+    {
+     "title": "처갓집양념치킨 점주 38명, 닭 공급가 분쟁조정 신청…\"시세 떨어져도 6640원 그대로\"",
+     "source": "CEO저널",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IbV9wSFUwZDBZWGpFeFJkRFpFMlRtVTFIZ3UxYlBTNkcwSG1aS2o2ZTdBSVNtM0ptckJpZjR4Ry1rU0dBUmNSeDVtMnFqWG9SNl9STDk2Umg4TGZfZGFoSEtvbmZhQzQ?oc=5",
+     "published": "2026-12-08T11:26:07+09:00"
     },
     {
      "title": "\"인테리어비 내라\" 마트 갑질, 우유 빼고 \"대리점 단합 탓\"",
      "source": "한국신용신문",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54eWJIU2xjTUdZdlZDSDVTYkJVdEM3a2dXWngxYWY0MUl5b1FKNERodFNMamNwX0hUNWhMMkMtWXVndEs1Q1lDZ21Ga0FXZjZfZzduMGtNcTFOSEMwdFBLMnhqbllxdWJIZElj?oc=5",
      "published": "2026-12-08T11:19:00+09:00"
-    },
-    {
-     "title": "2027년 최저임금 1만700원… 겨울방학 아르바이트생이 알아야 할 변화는",
-     "source": "한국IT산업뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SV1ZoVU1QT3lYcGViSEd4YVltODJOMktNc1dtMV9YQUo4aXp1c2pFcFR6cnI4X3RmV1pVRE9ZNlNiVVowQ0VpWXlLYmE?oc=5",
-     "published": "2026-12-08T10:28:59+09:00"
     },
     {
      "title": "김연정 의원, 천안시 각종 위원회, 정비 촉구",
@@ -84,46 +114,10 @@ window.NEWS = {
      "published": "2026-12-08T00:11:16+09:00"
     },
     {
-     "title": "광주월드컵경기장 롯데마트·아울렛 부지, 5년 재대부…연간 최저 81억 원",
-     "source": "https://www.theleader.co.kr/",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVZFlDa0RCYTQ3ZHFmN19nZDhaYmVaWjNFMEFnLWtieVNMbF9XUUlyVkhyOTNnd3Z1OEYtY256YTVjZXlIeXBoUjlFazZVRmJEY1p5U09pM19BenBjdjRFa1BEdXdQRmJqWXZWOHRn?oc=5",
-     "published": "2026-12-07T18:29:18+09:00"
-    },
-    {
-     "title": "[법안돋보기] 백화점 갑질, 이젠 바로 법원으로···달라지는 납품업체 권리",
-     "source": "여성경제신문",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrck9rQ2xOUmhScG52Z3E5a09jSGJGbXV0M1ZPS2V2V1Nnazg4al9lQ1hQYjVnNExxTzc0dFFEdmhsdnhhZEprRFZId0FrTlYzSTExR21lRi1TV0JIU1ljcl9iOExVbVZWQTFkRE9IajN1ZGpVUjNN0gF3QVVfeXFMUGtyT2tDbE5SaFJwbnZncTlrT2NIYkZtdXQzVk9LZXZXU2drODhqX2VDWFBiNWc0THFPNzR0UUR2aGx2eGFkSmtEVkh3QWtOVjNJMTFHbWVGLVNXQkhTWWNyX2I4TFVtVlZBMWRET0hqM3VkalVSM00?oc=5",
-     "published": "2026-12-07T18:27:19+09:00"
-    },
-    {
-     "title": "[단독]가맹본부 우려에도…점주단체 등록 문턱 ‘30명→5명’ 낮춘다",
-     "source": "이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMnRpUzh4RDdZYUVzRV9KQi1OYl9xeHp0VTJEWUlWZUZOVDZWdFJUWE9WNzZXcUFVMWtMb09PU29uYlZXd0d1VVVnRVhIc1hvQnZtYUhiUFN2dmxDanVreXZESzk5cENacTZOX0dvS05wdXJSS2ZLWUp4U0lnUFZ4aQ?oc=5",
-     "published": "2026-12-07T18:05:15+09:00"
-    },
-    {
-     "title": "[김기현 의원] “최저임금 업종별 차등적용 법대로 합시다”",
-     "source": "한국시민기자협회 뉴스포털1",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5id2ttVjFLOWFQWDdMd1hvUTVicXhnaGN0LXpyZHpMR2hfYlk4ZnQxYkVKS0VpbWRDOFJiNnFXdWYxQnplLW9OSGtKYnBOcHFaX014VXQ4bXBpaWM1ZHJRQm84STM4OVd3a041Z0M1Q01NZDBTSW9R0gF3QVVfeXFMTmJ3a21WMUs5YVBYN0x3WG9RNWJxeGdoY3QtenJkekxHaF9iWThmdDFiRUpLRWltZEM4UmI2cVd1ZjFCemUtb05Ia0picE5wcVpfTXhVdDhtcGlpYzVkclFCbzhJMzg5V3drTjVnQzVDTU1kMFNJb1E?oc=5",
-     "published": "2026-12-07T18:01:05+09:00"
-    },
-    {
-     "title": "NSC에 또 등장한 공정위…쿠팡 추가 제재 시험대",
-     "source": "이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRkRCaTlFazh4N0FuYXhlak5oR3cxNjdpWU5jMWVUOVBNWk1wVVlhZDZGTHpKNDlMQXh1alh5WHhBS3U0c2wtUTd3azFhdm14MWtHWV9MRUlxQnZlTnpfZDFLUDVPV3pSSW9vcThIZWVFSGxkT3BjbDByTURUcTItVg?oc=5",
-     "published": "2026-12-07T18:00:11+09:00"
-    },
-    {
-     "title": "김연정 천안시의원, 조례 따로, 운영 따로••• 천안시 ‘유령위원회’ 걷어내야!",
-     "source": "충남문화신문",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FWWFVcXFJVFdMOG9iRWloaTRFRVpTd1dUN0cxUzMxRWJxd3N2N296N1ZCZ3VGLTdFY25aZjF5ZXNsRzhRc0l3RGh4dFltT05EcktjMXBXdWI4ZzRtS1RKRjBsRVZhR2w0a2fSAWxBVV95cUxOVWE4WUk0RTJGelhIT1M5VkVvV3dlMlRvSHg3aFNiWUxCNDF6TzFqME1YVmtZSHlqTmtyTzhaYndTTnRBR2Q2ZEpYaU1US1hFc3laR3M3MjhEbHI4aTZfQ0FQdVVMazNQNTJxMGU?oc=5",
-     "published": "2026-12-07T17:21:19+09:00"
-    },
-    {
-     "title": "CU·GS25, 편의점 1위 경쟁 전략 차별화",
-     "source": "세이프머니",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZYmxEQnZ5bTRtSlczNkMyVW53MWhwTW9yQWpQNFJORW15MFV4R09VOEhDT0xrTDZiSHExV2lpYV85NVpPRm54Tm1tenN4cUtYdF9EOEtIeDJUOGstTnRiMGVxOG5xcDN2aGY4N0hn?oc=5",
-     "published": "2026-12-07T16:48:17+09:00"
+     "title": "프랜차이즈 차액가맹금, 계약 전 확인할 것",
+     "source": "브런치",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92WVJMWWZpWDNlbDZaZXJ3YnRfV2RGOE00Nlh2bnJOd0t0dDFnUDNFcXVXTk1YeUdQSzB3b1FfamxwYmdnVWFqV2RFN1pqQQ?oc=5",
+     "published": "2026-12-08T00:00:15+09:00"
     }
    ]
   },
@@ -132,124 +126,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "서울 CU 3000여곳이 라이더 쉼터로…우아한청년들, 겨울철 휴식 지원",
-     "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSHIyVFlPeEhJdF9EWnZjMWVpRGZ1UDJXVGNaYmdYV2FkT2N1VFVHbmk0Zk1EOG5md3BnT29sOVNaMDVPZ05wWmJKQkE1SWRGSnNqeXN0QjNqblF4T0RnSWdkSDE?oc=5",
-     "published": "2026-12-08T15:44:39+09:00"
+     "title": "자담치킨, 대한민국소비자대상 수상…가맹점 상생경영 인정 : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTRoTFM3Z0NPWWUzX2VDcjREYktCLUZuNEhENVB6NEZiN2dmZlFScW5ySGdxQjNmUVp5eXhEbklnNkE3eXZLaExuZXBtYzRLbkNiQTUtODhyb0tNTHZVd3JpVDVTMmx3ZU9DaEFoaEZWeGtTOXdGeFpXUEw1a0xnV2VzMDZUcEZXREhrTjN3?oc=5",
+     "published": "2026-12-08T22:40:45+09:00"
     },
     {
-     "title": "(단독)약손명가, 가맹점주 다시 가압류…\"미수금 안냈다\" vs \"여전히 수수료 높다\"",
-     "source": "뉴스토마토",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hTGJVVXZvSzk4RlgteWozcHJqMU1QVm1YR21BMWI4VDBDeUEyOUlORDJXUTB6bnY1VkpydGxxQ0pYZ2FVRDgtVS1CdzlZdTM5YnBPN2M1SW5Wb2xuR0ZDXw?oc=5",
-     "published": "2026-12-08T15:38:15+09:00"
+     "title": "서울 CU 3,000여 곳 배달라이더 쉼터로…안전활동 참여자 2,000명에 1만원",
+     "source": "뉴스탭",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZOHpRd0g4SUtORkpjbE9HT054UnRBVXItQWRBRFpXN1VlNVVlQXFkWUZMS3NrWEVGTzRwY0o0ekVBcHltblV2ZXdTM1FlZUNOejFMRHlRZnBQeEEtYkY2R1JRcjhoNUtmeFlDZw?oc=5",
+     "published": "2026-12-08T22:14:03+09:00"
     },
     {
-     "title": "배민, 서울 CU 3000곳 '라이더 쉼터'로…겨울철 휴식 지원",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JMGtPUmxsWlI4Nkx1Q1RNNExWSWUzRDZibmFFZXVCUERFWUdFaVBqRlFweFFURlVzT1NXRjJmWC1jZzBqd1hUYVhwb1RyNzN0TzdOYTktVUdrQVRXY1dZ?oc=5",
-     "published": "2026-12-08T15:36:43+09:00"
+     "title": "잘 나가던 CU 연세우유 생크림빵에 무슨 일?... '식중독균' 검출에 판매 중단",
+     "source": "금강일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRb2J0QUFyZHpqa0NmUEhsRUNiSkV4aXFleG5iVGJGWTRNX211VzZtMlVMX25XbzlYTkdtVWt5ZExxTGhhdlRIT3lsLVJwWS1mOVEzbTU5Ny1Dd2c2bGdoWlAySkRzd2hYdWc?oc=5",
+     "published": "2026-12-08T21:50:00+09:00"
     },
     {
-     "title": "‘트래픽 효자’에서 ‘통제 대상’으로…유통가, AI 에이전트 ‘대리 쇼핑’에 빗장 걸었다",
-     "source": "뉴스퀘스트",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HRFhfcnBMem9DMkl4WWZIM3hnbWdVWEJTdTNQU2JuSGxNQW80VW9xcW4yRjJqLXA2MXF6RldWR3RiR3dmNVpqVHhITk5MWFJScmQ1VVdqWlpkakZSQ2RjT0NNME1nODZNRDBpM0NTTQ?oc=5",
-     "published": "2026-12-08T15:36:38+09:00"
+     "title": "‘대한독립만세’ 외친 김유정, 종영 8일 만에 일본 편의점 사진 올리자 “시기가 아쉽다”",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QVkwxUm9yV1V4dGxYTXUwQktEUVRieGFST2dxYzlLVEhxSFVlY253dHpUTmtha2ZyWHlybFRQX1hPUFZxMHR6VEhTd2gzYUQ3SmNKTTZGOA?oc=5",
+     "published": "2026-12-08T21:43:34+09:00"
     },
     {
-     "title": "12월에 아이스커피 불티…이상고온에 CU 여름 상품 매출 '쑥'",
-     "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fa1Zqai1fN1FxUWJzMXdLR2JDN0dGenFxakNFT01yc0xXeXpSWW5vaDdsTUhxSU1vV2JsY1dnN0dTWjZBVC1VYWhvVQ?oc=5",
-     "published": "2026-12-08T15:32:08+09:00"
+     "title": "日 편의점 '반찬 한 가지' 도시락 인기…4년간 625만개 판매",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqZFN1QTdlMjhtRC0tbjhaZ1VzcnB3Zzlmdl9yR29kYmpvaU1fMTFabGJLbTl5NzlQTElISDlWeFVsRks2U0NCWnNkVl9kZkxoT2xSYVFqaVF3NGtpXzRURkJsd2p0UEtiM1o5dll4SnlaM2c?oc=5",
+     "published": "2026-12-08T19:46:07+09:00"
     },
     {
-     "title": "서울시, 겨울철 배달라이더 위한 편의점 쉼터 3천 곳 운영",
-     "source": "웹이코노미",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLcTZZRGxRYmZ6QlNiWW0tM0lNWm1Ya042YUxOZUNCMUhBYW9DQTRUemRDZGswYzBBa0JvalR3d2E5NDU2SV9iMEt6bU5RSHFzY3ZmZGcwX0F4Y3NRUTB3RnlnUEhJcEdnUDZwX0NLZmNUdw?oc=5",
-     "published": "2026-12-08T15:29:44+09:00"
+     "title": "“한국 미쳤다 왜 12월에 모기가”…편의점 효자상품 아아·살충제",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kZTRqSDJxMmpQVUlBUVlkWEwxeGdhVTZEZzF6M0FhRWJUdDcyeW9NUEpVakt2bUJodzAwNkdlVzBWcTRJUUNKZmJzQmZPdHdDVndMc2tB?oc=5",
+     "published": "2026-12-08T19:45:45+09:00"
     },
     {
-     "title": "\"추위 피해 CU에서 쉬어가세요\"…우아한청년들, '배달 라이더 쉼터' 운영",
-     "source": "아시아경제",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pUm1TWWNZdFhNekprakhlWmRPWlM2UVdKUlZaZHI5b2FnczZJVHVUb1JYYXIyUjVpSWpycFFoZVdSTGVPZUVPSkR2VUo5Q2JGajMtVjI4ZC1vbFEycFA5NA?oc=5",
-     "published": "2026-12-08T15:24:53+09:00"
+     "title": "무라벨 생수 제도 1년... 편의점, 마트에 가봤더니",
+     "source": "OhmyNews",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGZDejdDVUNTOWcwUXF3bTBqdjRhQ0t0UTNDRGEyN0V5TUh0S3Ywa0FGSm5uZEZQZ2VwRTFWRExsM1EtTWEzUWJIeXhYTHl1cmllM2RtSWpLRWJLeUJhOXhxbWRqMnRaTVdoZDhtWXgzSVNOLUVLRzh1dU1hLU8yZzA4ZlJSTkZSaHc?oc=5",
+     "published": "2026-12-08T19:35:00+09:00"
     },
     {
-     "title": "배달의민족, 서울시·BGF리테일과 CU 편의점 3,000여 곳 ‘배달라이더 쉼터’ 운영",
-     "source": "www.dhns.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnaHNscnVvSVl3cWdlVldmTG1rQ0xaNkdnT1dySHYyX2w5UjI5cFoxQUtMS0hBY3UxYVBpTUdPdWhDTG9IX284MndibGlCUTdHNUhvaXNSM0g5TC1BSWJBOXVnRW1SOFE?oc=5",
-     "published": "2026-12-08T15:15:49+09:00"
+     "title": "우아한청년들, 서울 CU 편의점 3000여곳 ‘배달라이더 쉼터’ 운영",
+     "source": "더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sVHZEUTllS3lpX2JPNU1sWVYxN0dpU0RfUlN6WF9VT3pxV0FNX1pYbEZGS1NoQm1VT1JaRGZESkdYREZMdWVWUTRGZVRmT204dW5FSWdjWWRFZ05MRm0yX1RQa3FiR3ZPallRUTE2ONIBb0FVX3lxTE9sVHZEUTllS3lpX2JPNU1sWVYxN0dpU0RfUlN6WF9VT3pxV0FNX1pYbEZGS1NoQm1VT1JaRGZESkdYREZMdWVWUTRGZVRmT204dW5FSWdjWWRFZ05MRm0yX1RQa3FiR3ZPallRUTE2OA?oc=5",
+     "published": "2026-12-08T18:50:27+09:00"
     },
     {
-     "title": "배민, 서울시·BGF리테일과 CU 편의점 3000 곳 ‘배달라이더 쉼터’ 운영",
-     "source": "인더뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5anhZMXJzazlJcUZYZ3ptU2ZPZUFMby03SW05TzlmbVN1OFpkTHljUXFvVFczMU1ZSU5SQVl6U25UNGxCUXAybEk2WEp5alJaVmNmS2R6XzJpTXlKbm1RcVhHNFo?oc=5",
-     "published": "2026-12-08T15:15:33+09:00"
+     "title": "대형 유통사, 창고형약국 유치전…지역 약국 먹구름",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14bkJZQVo1eEVYOWZQeG53MUpNTVpNR3B0MWhYdDNzZ1JWdTV1cVpJeUlWQ2pTSWV1ME96VmZreUxSWEdoSGRzcUllbXJLSjVl?oc=5",
+     "published": "2026-12-08T18:35:12+09:00"
     },
     {
-     "title": "배민, CU 편의점 3천곳에 ‘배달라이더 쉼터’ 운영…내년 2월까지",
-     "source": "싱글리스트",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iamQ4TmlKZVlGem05aFJQbHJLNXNXOExyYUNsZ2ZHdmhod1UzY1ZKVWgwWUJMZEd0TFNCbV9Ra09pUE92X1ZJV2Rfb3NIWWcwRHlUcGhjT0RuSGNVbzAwQl9YYjNoZw?oc=5",
-     "published": "2026-12-08T15:11:37+09:00"
+     "title": "[ 2026년 12월 9일(수) 프랜차이즈 뉴스 ] : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHFvd0h5VGhVejByd3R2ckJOblhtS0UzTzBVSTkxNk50a1ZRWEJyV3NYWWRpekNmNm5HenNRVlZnbmxFV0dLbDBXUWNqTktXYVpFSjV3bzZ3ZjFvdGtIazBSc0RYU1ZnVW5VOHhoM1RBNXZqN2xka3ZFX2JhTTVKOFpfdzZ2UE5fTUlUenBB?oc=5",
+     "published": "2026-12-08T18:32:29+09:00"
     },
     {
-     "title": "쿠팡, 납품가 협상·광고 계약 분리…정산주기 35일로 단축한다",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZms2TnZ2enl5LTJXaldfc0hSZ0d3Q25Ra1lrcG9JT2Z1UGQ4V2NQSmJKd2VvTWlhdTdOYkZGeGFmRFhRbzNLRXVIRkJrOTY0TjhXQ0h3RjgweVY5WVlNWtIBeEFVX3lxTFAzUjQtQVlRb3B5R251RmlwejdYNURnMVhrd3c3c3ZXbWlNQWl0NWp6M0VKWWwzLVlBN0JxOWtnVzlOeVpWNS1DbEM3eWxIbFdPUldOdldnRkZHY3VfTEFvV3lfVFZGeDdHMEk4eHlveEd1eGpXSjA2Ng?oc=5",
-     "published": "2026-12-08T15:09:40+09:00"
+     "title": "연말 특수 '실종'...전북 골목상권 '꽁꽁'",
+     "source": "전라일보",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKQ1lBbzJXc0NwX2J6SXJMZWQyU2ZYNXp6R3BiRUZkb0RQY0ZUUXVXRURYS1pWa3hWdGVBUUc2eDE5dHdsc0UxNFZHd2xkYW05ZkNTT1JneU1kR29hZ2FYN3dsMk9Dd1J6eXNWajZzTUvSAXBBVV95cUxQSkNZQW8yV3NDcF9ieklyTGVkMlNmWDV6ekdwYkVGZG9EUGNGVFF1V0VEWEtaVmt4VnRlQVFHNngxOXR3bHNFMTRWR3dsZGFtOWZDU09SZ3lNZEdvYWdhWDd3bDJPQ3dSenlzVmo2c01L?oc=5",
+     "published": "2026-12-08T18:23:13+09:00"
     },
     {
-     "title": "배민, 서울 CU 3000여곳 라이더 쉼터로 운영…겨울철 휴식 지원",
-     "source": "뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sSTBRTmZoWmctazRYaDFVTXlhSUlLelhWcTBrZ3hPZ05iTEc0c1M3SUJXTGdvYWZhcWk3MTNtWGlkaXFJN3ctaEVpbG1MTnVkaUpvS3Axb1pSVU53b0E?oc=5",
-     "published": "2026-12-08T15:08:00+09:00"
+     "title": "‘떡픈런’ 한정선, 잇단 위생 논란…3000억 몸값 변수 되나",
+     "source": "푸드투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HU05XcDVjTGw3Yi1kWS1wRlVuNFVkd1NFQlZxTjVjQWU3T0dpYjg1OG5vbjdhOTJSVHFYMTNmYTgyNGtOZVk2UkpXVFhZRDhlNkNaYnN2WWcwYk10Y25rcU85aDZHQmtK?oc=5",
+     "published": "2026-12-08T18:19:23+09:00"
     },
     {
-     "title": "CU 연세우유 생크림빵서 식중독균...회수했지만 소비자 공지는 늦어져",
-     "source": "팝콘뉴스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Oa1laRzdMdmNKQU03THBSQUJENWZLc3ZIRUJTZzNkZW9jNW5pa1J6RHhoLXA5RkVMRmFqTFhMcWNiOS0taExXa3g5YVlfcEM3cXBiYUhmSHZ0X3Y4eVZ5QXhqWE1WR2U2ZGRYXzVRQdIBckFVX3lxTFBTM2hzR0hPSHRJQzBoM21MVW5mTHpkc1VvNzlSU3o5dnpnNktrUGRXWmdLdzZsVFdzaUFRSXRPanNMZ0JxMTNOZFQ2SFNpS3pmYS10N0lVLTREOU9IbzFyNGUydWlGS3AyQ0RJZlFZd3hSZw?oc=5",
-     "published": "2026-12-08T15:05:00+09:00"
+     "title": "유통업계, 이상기후 대응 조달 다변화와 대체원료 개발 확대",
+     "source": "Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUZLTmNOVllQZFQyQ1RKN0tNd1A2X0tkRWJ5NDZZcmhsTlI0TVFVZDlUZ19xSFdLN2I2V1lVb2dVMGNSM3FwTlA1NzZpTTB5WDhUdHMzNUxPTHc4VmFlcjF0T0NNeHNITmhJSGl0Qmx4Y2d0WFcyelZOQXFPSlRuRE5sb1Zka1JHTHptLUdpbEhMa3ZmYzVLX1M0Y0xWZXhBMHNEQnQxb195QmpJNThz?oc=5",
+     "published": "2026-12-08T18:13:43+09:00"
     },
     {
-     "title": "[기획] 할인전 끝난 이커머스, 홈파티·선물 수요로 ‘연말 2라운드’",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CelpXQmpPakp5dklQRDVwNTJRYk9PWG44MktpTXVCQ1RJQnN0ako4M1VuM3V5YnF5all2VW54OWF1NWpXeWdCc0xoR1U3VUJhRUxjZW1YMkI3bGRfVnFEc055OU0?oc=5",
-     "published": "2026-12-08T15:00:40+09:00"
+     "title": "샌드위치 값에 커피… 빵 사니 책갈피도 주네",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84ZXg1SFBNZTlqSm8tVjRXVnlUT3VqZDRSOW1oRE00a1cxTEhoRnVaSk5PS3ZoTl9hbTI5MHUxazRwSVh4eENBcTBRMlJEMFBSbUVDbW5sX0d0dw?oc=5",
+     "published": "2026-12-08T18:12:24+09:00"
     },
     {
-     "title": "[기획] 백화점 '체험'·마트 '반값' 승부…집객 경쟁, 매출 전환은 미지수",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CY25wWFpkZGlxLVlzbkNSZW9CaWJrbmZ6RHlqVXhKOUpwdWNMTUhtTWg5RzJXcTNZTjEzc08xUDdBTVN3ZHNRcE5lMUhwT3FXdENZQmVqYXc5NUVsemFCNnpOcEs?oc=5",
-     "published": "2026-12-08T15:00:40+09:00"
+     "title": "iM뱅크, 자택·편의점 외화 수령 가능한 환전 이벤트 진행",
+     "source": "한스경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IaTlrdVZiTFBsQVdBTGxObFptSkoyN0FxR1pGWGtKRU82LV80dEplc1pnN2hqNXZ2Xy1OZHhSMTg0V05FeXlmVWFuUi14M0w2YkxyZFpqWXZIYllZSFpIMTdQQ3J6N2lNeldqb9IBb0FVX3lxTFBPMnNoZWhQUU5xZ2Rpck9mckVsT2lCRVp2elIxZ1pfaXIzcnBoRVJUWVRIeEFXWVlTX01TSFRnS0FURWJZTDFfZzV4ejlqdFpubzdsbDJpTXphb0hKYXFnSjFoNndfQ3FOTHdUbGtSaw?oc=5",
+     "published": "2026-12-08T18:12:13+09:00"
     },
     {
-     "title": "유통업계, 대화형 AI 서비스 ‘AI 쇼핑 어시스턴트’ 오픈·‘전국 소상공인 브랜드 페어’ 진행",
-     "source": "여성소비자신문",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0UTNVbUZDMWk2dk1FZHRheFAybVNqN0ZDUUtZUFdBQ016TDBqT28zb1FPdDZZYjhlRDRCcG9DbXBMVXp6eHFYR0t2aFNuZUlKcG5ud190LWU5SWozNnRUTDVzd0h1bkk?oc=5",
-     "published": "2026-12-08T14:41:12+09:00"
+     "title": "대구 씨마르고 배추는 금값…신품종·대체원료 확보 전쟁",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDTExWM0xTZkNVWXc1ZHhjaUpfNkZxTWg5eVI2TTd3Z1k3dXNBbU9Uc3JPNGdBNlpnb3hpOWQxQUMzZk8tQ0VoeUxVSUExQTl2cWfSAVNBVV95cUxNWVAzVGxyYU5mQ2FadE1OLWQ0ZC1LRUlHZFd3cGJ0VlVxRkZxN1VyNFJYMGlCREdNNWU2akR6bVNfenJPbjIyMEY3Mm91NjhaaEhjOA?oc=5",
+     "published": "2026-12-08T18:08:52+09:00"
     },
     {
-     "title": "GS25 찹쌀떡 이어 CU 생크림빵도…편의점 인기 디저트 잇단 회수",
-     "source": "일요신문",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEeDVzbXhkejR5RTdmVG1uZmo3LVAyRjcwQjdSNzZtMEtSbkpxZW5CNFFVOTU2NXNVUVNyQWZxR184VjBvU1BrZjZrQ3YxLXZJMlFHS29SaWtOY2xRLUVSX2dIRHlXdw?oc=5",
-     "published": "2026-12-08T14:40:37+09:00"
+     "title": "용산역에 전통주 매장 문 열어…철도역 편의점 29곳 입점 지원",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oQWRhNTlKQjdTRDZzSWJDWlEzSmg5YVMwbHBITFRvT1A4WXgzWUZ1aFc5elBiMy1vS05veGVhb3NBTy12MHB4U2ZhX3BraUc5T2Y3N3Mza2c5WXdFSk1ncFAweXRDa1hPblVF0gFwQVVfeXFMUDRsWlBTRGpqcnp2Q21jdkRNRWhTa2ROdGlueFlaNUM0azV5dGhRWlhZWjJHNHpPN0tKOUVYTjNVVFJmNEZSR3FiRksyaWgyUENRYzhvSDV1WGs2TEdpbTc1dmt3U3JFbEtzMTVETmx2NA?oc=5",
+     "published": "2026-12-08T18:08:29+09:00"
     },
     {
-     "title": "배민, 서울 CU 3000여곳 ‘라이더 쉼터’로…겨울철 휴식 지원",
-     "source": "대한경제",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55ZURRWF9IV2NUOUVoQ2RlZjN0TEdKZjN3UWZLVExQYkJTMU9HbFNqTWNfSW1ZXzY0V21DMjRSU0tfdkQyTGlURWNtLTltelJCcXIxYjJZNjBBdURwZ0k3TWQ5STNJZ0VyOXNzeDdGQ1FQeTA?oc=5",
-     "published": "2026-12-08T14:39:33+09:00"
+     "title": "쿠팡, 납품대금 정산주기 35일로 단축…'광고 미끼' 논란 차단",
+     "source": "데일리안",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPd1F4N0JCM0ZubEVoX24tNV93am1FUVhkSHZZY0NoMU54WmNUV0JGR2FOajlfZGRmNWFCNzNlN3NEdkF4UjRBa1J0T05wQWdVZGhUVzM2RXBTa2VqU1VGTlIzMWh6NWxCSlRXZ2pOS3hfdXBVQlV0ZFJaT090TllUZ3BUTWROaWtKbHBiQ2g0cjFqdld6cnlUUHFQTTJoa1l3cE1DLWktelZOZl9tSUJlVzRIaEdUS0kwSWM1S0tfeS1QcHRNN1MwM2tiZEhtbDNsN1RmZGJ5TWdKY3laTTlOSWpXRElsdmM5dG1pV0ptNjVJenpOc21hSTAxbUpOa0lid2ZVN3Nib1RsSEdCVlE?oc=5",
+     "published": "2026-12-08T18:05:00+09:00"
     },
     {
-     "title": "서울시, 겨울철 '배달라이더 편의점 쉼터' 운영",
-     "source": "OBS경인TV",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EclRnMno5ODhJLU1pS21xcGFWb2dfbnBiZ1pGSE9DYzZRVU5HUS1nVEQwSkVFa2VhcXZNTE04UV9MSUVWM2VWNzZXZE1aeUhhemtBcEZtcTBNY3ZReGdEcjJ2bHJXQnF4aGNxWXh3?oc=5",
-     "published": "2026-12-08T14:23:42+09:00"
+     "title": "CU '연세우유 생크림빵' 식중독균 검출…회수·폐기 착수",
+     "source": "메디컬투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xM1dQdTlJQmp1VXdQNWNacElfVlhidXNPby0xd2dsUmRHRFc1cnpOLVFMbDNkdDZIdWZFWTBrTkoxSmQtMVZhZGlPd3ZqeG12ZGZkNlNVdHFORnlRdlRQUU9jUmVtbV9uLVhzXw?oc=5",
+     "published": "2026-12-08T18:03:15+09:00"
     },
     {
-     "title": "비오는 12월에 겨울 장사 꼬인다…스키장 멈추고 유통가 '계절소비' 비상",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wNFVyRmZNZUJRM25SVGRIZ1VHNngxam9UWDJubE9za0RKMWcwS0xBdzY4YlJtdnNHZ3g3Q2NXRVZzNEhlWkxCaHc2bzd1dF8yazdjMTMyU2NUVnJkTl9DddIBeEFVX3lxTFA1dXYxblVTMnIxdTZfaHpJM0luaG5xQXZrTHZjYXJVRlZVREttbE5wd0Z1TDA5QVctVUQwaGFOeUNFR1F6VlRId3RvLUtIUzJvZmV0c05fRW1oWkVjaWQ2ZWVHVmZ6UnRQT2ZiNzhDVGlYb2d4ZGtlZA?oc=5",
-     "published": "2026-12-08T14:22:35+09:00"
+     "title": "마트는 ‘신선도’ 호텔은 ‘미식’…유통가, 딸기 마케팅 ‘각양각색’",
+     "source": "에너지경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CQmtwYUdaemR1eGdBb05LempOenVPWEFaTjIwWE56WW5hVzFIQlJ2OXZicEpGa3pDV3JPeE9JYnl3X2tuOFJZSDhtNUFBT00zazlQQTdiWU00UGc?oc=5",
+     "published": "2026-12-08T17:45:00+09:00"
     }
    ]
   }
