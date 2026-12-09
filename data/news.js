@@ -1,10 +1,58 @@
 window.NEWS = {
- "updated": "2026-12-09T14:15:19+09:00",
+ "updated": "2026-12-10T01:07:08+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
+    {
+     "title": "무신사 \"올리브영, 공정위 제재 전력 돌아봐야\"",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVR3RxUEZLcmxPRHdaLTQxRUJYSGNHcW5Ra010YUdBOWgwcFh1M1o3c3pXblBSM05MdDRGWGhPbXU4QmJHU21ralBabkhudVczTWQ0bnJn?oc=5",
+     "published": "2026-12-09T18:04:54+09:00"
+    },
+    {
+     "title": "무신사, 올리브영에 재반박…“입점 방해 의혹 입증 자료 확보”",
+     "source": "마이데일리",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uekcwTWxlV2hFRWV3WjdnZlBIZWI4LURtamxid2ZOR2owRTJVSzlmM0lwbUZhQU1XZmRyQ0JvMWpMRVdfbHhVaUJhVXZ0dFFZVmVmZ1lfSlh4cTlZNjhsaA?oc=5",
+     "published": "2026-12-09T17:42:39+09:00"
+    },
+    {
+     "title": "무신사, 올리브영에 재반박…\"브랜드 불이익 우려 되풀이\"",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ucXF5Xy1CY2duMTUzeGs5dlZ0SEFkRkFnUWlzWnlBY1pYY0M1RW9Ed3hFcG5CWlRFUXVURkh5YzRadV8xWk05eUNpT09jRTJZRzRJV1l3VlFmdEVlNUUtMtIBYEFVX3lxTE5ucXF5Xy1CY2duMTUzeGs5dlZ0SEFkRkFnUWlzWnlBY1pYY0M1RW9Ed3hFcG5CWlRFUXVURkh5YzRadV8xWk05eUNpT09jRTJZRzRJV1l3VlFmdEVlNUUtMg?oc=5",
+     "published": "2026-12-09T17:35:20+09:00"
+    },
+    {
+     "title": "무신사, 올리브영 '자율적 선택' 주장 재반박…'브랜드 증언 확보'",
+     "source": "데일리한국",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05N2FZcnQxaTMtdmo2X2F5cWhiNWVZVGx6WGlzcktnYW1McmVsdjJDM0M4dE9lRC1KVWNSRTZYMzlKTlRKSU00MkYzZ1doSXpIQlQ4R0tuSG5MMUw0eVdDT0FJeVdWVjJ6cmp1ZjR0d9IBc0FVX3lxTE5NMGkwVXBxMlY5UHNlYmxqY3ZzTFdXOTE0WDhLUEpvNDV3YXpHdzVEOWMzYlRKVUt0cG5nNWNwYUw1dUdRZmtteDdEcjNqLXFiZXo1WUJyaGMzb1BLQ0JXYl9YWnQ0cnNNZTQtTXQzd2hibnM?oc=5",
+     "published": "2026-12-09T17:13:30+09:00"
+    },
+    {
+     "title": "무신사 vs CJ올리브영, 뷰티 유통 주도권 놓고 진실게임",
+     "source": "파이낸셜포스트",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wM094VDROb09PY18yU1NJQmNVczNEQVlCZUh1eUpxOW5nTGxKdFNJSTBhNHRudDZCRXpqbm5RRmRaRDFwV0tOdWRNUGd6dTFnZW5fa2RwZVZVYzE4SzFVcW50WHFxeDkwUTh4d3R5ak42N29B?oc=5",
+     "published": "2026-12-09T17:09:36+09:00"
+    },
+    {
+     "title": "각종 차별 시정·외국 기업 상대 승소…법률 현장서 빛난 변호사들",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVbXZNeU16SzROemVnMkptaXRNMl8wbm55Y1poZVdPSHZqekllaUpEdU53djJHVEFKVmlXOElSQWVQOTZUcjd2eXNGRkpuejg5UE9HZVgzQWRIV1VsQmlsWGZUY1VBUHQ1clRr0gFwQVVfeXFMTldEbkc2Tm1YQmFGaFdjUFYwWVFXN1lkLXBLYWx3QS12MWJIT3ZhU1lhZXFZaU03VWFsQUI3VkY1UlVmRkdmWV9SNWpGUzBucTJXR0hDZkhxYldaWkt1WDVpNHd3cEdaUlNWUUV5dGtaVQ?oc=5",
+     "published": "2026-12-09T16:39:33+09:00"
+    },
+    {
+     "title": "쿠팡, 협력사 거래계약 개선…납품주기 단축·광고 끼워팔기 차단 : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQmF3UVpFbzM0NzhoblFtY0plbE9DZFl1QUJWQURvbTJFS3JnYUw5azRzbWlKSkt3X1ZZenVHbUwtTkhsVVZyc01uREZUMDJqSThYVWdtWGRpSEJPUFhyWlJ6YTRra1ltRXZZSXVLZGpJYzFBdVdHVGZNTWNfQ3RveWE4TFpCZkJfVzhhb1Q0QQ?oc=5",
+     "published": "2026-12-09T16:15:35+09:00"
+    },
+    {
+     "title": "중기중앙회 \"노란우산 해지금 건보료 이중부과 없애야\"…법제처에 법령 8건 건의",
+     "source": "중소기업신문",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yYkNlSHBPWE1WN2tjSEpVbHRjNklrN3c3QkRKaVhpbzByWjY2YlRMLVl0bGFOQUZzN1J5NWVLX2I0M01wNmdqMUtkZHN3WnFMd2Q3TGpSNTlhUFhteXpHdUpZM3Bmc2liUXZvag?oc=5",
+     "published": "2026-12-09T15:45:31+09:00"
+    },
     {
      "title": "소상공인 공동협상 담합 면제 추진…대기업 협상 의무는 빠져",
      "source": "한국신용신문",
@@ -18,40 +66,10 @@ window.NEWS = {
      "published": "2026-12-09T12:00:00+09:00"
     },
     {
-     "title": "“PC 4대 하루 풀가동해야 알바 1명 월급… 최저임금, 법대로 차등 적용을”",
-     "source": "산업인뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxbHJGS0dGVjBMN2poVko4NlQ4c1lRMkwzRmJnQmVrYlMtN2xtWjBDX21ROGR4czc5amFYbi1FT0ZJWGV3cUNDbHBLRlhUckZXYzctRHl5b05GTExiQjhUcmFxeDRpNzJzdHJtVXpB?oc=5",
-     "published": "2026-12-09T11:01:46+09:00"
-    },
-    {
      "title": "샤인머스켓 독주 깰 국산 포도 나왔다…‘코코볼’ 싱가포르서 81.8% 구매 의향",
      "source": "헤럴드경제",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qWHlyLUdCd245QXBsemFMcVFKSmowSldmY1JFM2FsZVM4RVU2TGRVb29jdkFBbmFkT05FMkxWWGVPS2U0Q2w3WHFfUzM4T2VOMTBSdWpn?oc=5",
      "published": "2026-12-09T11:00:08+09:00"
-    },
-    {
-     "title": "송치영 소공연 회장 \"최저임금, 감당 가능한 합리적 기준 마련해야\"",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WYmRTUWo3V3VCMjVkenlYdVBQOXpxaEZYRkE1YjRZUDZJcEpVdkZfMzRNUkJDUVZQcnVhZlJzd1VRdzIxMXo4YkdGMDAwVVc3bl9lbGoxSWpTYS1Q?oc=5",
-     "published": "2026-12-09T10:54:00+09:00"
-    },
-    {
-     "title": "소공연, 최저임금 업종별 차등 적용 촉구…편의점·외식업·미용·PC방 “인건비 부담”",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16SjdEVGIxVDQzYWpPNERnRUktYVdQdXlBd0RLOTNpZy04UXNXU1p2OUt2V3RkWTFXLWpQMUl1ak1oT1FUaThwYjRSaDQ2UQ?oc=5",
-     "published": "2026-12-09T10:43:38+09:00"
-    },
-    {
-     "title": "대형마트 대신 집 앞 슈퍼…달라진 장보기 방식에 SSM 다시 뜬다 [솔로이코노미]",
-     "source": "데일리팝",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51ZmxEMG1wNWoteFZJb0Q3RWJRZ24tU2JJdm9XQ3hLbjJBbGFjUnVKQ3J2UThEMHZhYVRpZ256clQ2Uk9DY3FvOVN0ZXUzdUlSaUN5UW16NUVuQVVOdU5vQlpxNnEwc0di?oc=5",
-     "published": "2026-12-09T10:35:00+09:00"
-    },
-    {
-     "title": "\"알바생보다 사장님이 더 못 벌어\"…최저임금 업종별 차등 적용 촉구",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oMzJRSU9MX0RORUZQR3FpeHFIem1rbkREekRFaGR5Z3Y3QnZZMUNVSEZISHR2VWVzejJ2OHhLM1dIeGRUVGkwTHN6c2M1bmFWWXRsMFhQcXVOOFhDUHVERmNId201OFdJN3fSAW9BVV95cUxNaHZxNVNpSENGYWotc3pUSmU1VC03RnpzREZoV3F1U09JaE15U0JtUlZ4c1N1bXVGT0p1Y3IwQ20zdjRNT0hwS1JBR0IyS3JEekVTZFBzdlFzMElEZ1RsaXc4Wnk3VjVtS1ZvR3BRUHc?oc=5",
-     "published": "2026-12-09T10:10:40+09:00"
     },
     {
      "title": "이너뷰티 붐에 '건기식 아님' 표시 의무화 추진",
@@ -72,22 +90,10 @@ window.NEWS = {
      "published": "2026-12-09T09:42:36+09:00"
     },
     {
-     "title": "\"39년간 단 한 차례 적용\"…소공연, 최저임금 업종별 차등 적용 촉구",
-     "source": "서울경제TV",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EYTJFUGdtbE45cjJtQkc4eE9maDd2TlY0UFpzWlhGcWtGSkZsQ2xveDJXcHNseHB1b0drQXZEMFJFbjI3RmJqRG0ySV9waHVLOHhrUXlMaDAtcW01eVhCUldkZDU?oc=5",
-     "published": "2026-12-09T09:36:10+09:00"
-    },
-    {
      "title": "금연구역 지정…내년 3월부터 흡연 시 과태료 10만원 부과되는 '이곳'",
      "source": "위키트리",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CVVpGeTJNOUxzbXNtamZNTnl6MVJHY191QUZkcmdKT3J4ZkJUY0tMbW91WnlNRzByX2VBMzVhRkxkRTdOTWFGY1hjYjJCSVV5Q1UxUkpR?oc=5",
      "published": "2026-12-09T09:16:00+09:00"
-    },
-    {
-     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 12일(토) 대형마트 영업하나?",
-     "source": "한국강사신문",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43T1UwOURxd1d3RzlSOXJDeTBZMmpQWUF2Tk00ei1VbVp6al9FNHFjY2dPY2VjalU3RjhlU09lbWdBTEhFYWJScGs4YjhwRFZzNFJIT3duXzhYSUNDdk96cG5nVHVoUHVhZzNGaWozRDI?oc=5",
-     "published": "2026-12-09T07:25:39+09:00"
     },
     {
      "title": "“협의 의무에 소송까지?”…가맹본부가 촉각 세운 이유 [임유정의 오프 더 메뉴]",
@@ -100,30 +106,6 @@ window.NEWS = {
      "source": "의정일보",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ad0tpakF2X2VIU2xhQ2tWbjFZQzJzVWFkM3FlME9FMFZhZm5iWVNVWURVdVpBRHhvc0tobmZPLXlSeklPZGVwNnQ4eFRfQ19FM1NFVXdRQmVxYWJqS191NGNncHpyb21tRlE?oc=5",
      "published": "2026-12-09T03:55:00+09:00"
-    },
-    {
-     "title": "다우오피스HR, 개정 노동법 반영한 모성보호제도 실무 가이드 2종 발간",
-     "source": "www.oltns.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkpRbTFYQ1k4UDc0OExHN1kwak9CRGlwYV9DNDFSMjZwUmFpTnNVOS1wQktadU52Z3Baanpxc2t5TnRZQXh6OWhDRXd5UzRHcldGdThsZm93MmVIQ3I3Vmp2UUYwdHNrRUU3SmR3QTRsd2ItUkV0ekZhQ252V0ZoU3ZBeF9UdEV5?oc=5",
-     "published": "2026-12-08T22:48:21+09:00"
-    },
-    {
-     "title": "소상공인 \"최저임금 업종별 차등, 법대로 좀 합시다\"…국회 토론회",
-     "source": "동행일보",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KMnVXcjNReUpVOVpLd0ZhN0VCWXZlRVZKX2pyTTR2UzV4N2FxMEg5TTZnd0JqbGZianBQODhaS1BwUllET1UwemtfMHZZS3g3RmN2RFM5LWptQmFVaXBCOTUzbjRWLWJU?oc=5",
-     "published": "2026-12-08T22:05:00+09:00"
-    },
-    {
-     "title": "[ 2026년 12월 8일(화) 프랜차이즈 뉴스 ] : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOd2I1T2VLd0dvdE9ITGFmZHhaX0pqYnlDTkhyV0pwUEYxcGRWaE8wSXlkREdWTEJGdlFCS1BTZzlESk5SLTQ2aXBfUVZhTjlBMmplWFpiYjdmUWIzM1dzTDlSendkUXRFaXNjNjhxU2E0MnBWckh2QjA4dGRRY0d0UHVGa0ZFSHQzTUdPQTFqc2gtZDhneGRnODdMMzRpT3ExRlpZMXYzV1RYUWt5MXlSTldaLVZBUk5USTNvc191MFhyQ3oyVUFVY1l6WnVUd09ZcV9SVFJsTzZjU0xHTTVSRFVibU1JbDFseWlKOXV2bUtwb1YwUmRlWQ?oc=5",
-     "published": "2026-12-08T21:25:19+09:00"
-    },
-    {
-     "title": "쿠팡, 납품대금 정산주기 60일→35일로…소상공인 해외 진출 지원",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LWm85NkIyejB0TFFNZmxBVDRGQmVzeTZkX09Hc3NUZFhxOG1PY1I0RVRvQ1BVdURBeGRBRHJzSXRjNGJkNTBCM3RLTmM1LWpZV045WnZn?oc=5",
-     "published": "2026-12-08T21:05:59+09:00"
     }
    ]
   },
@@ -132,124 +114,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "연말 맞아 온기 나눈다…유통업계, 소외계층에 기부 활동 진행",
-     "source": "뉴스포스트",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45dU0xMDlIdk5BWlJqODlzU2hEbDlCdmZralNsNkxBMm9uV05MOUdPYXlWUUFLVVdVRHpWZG50ZU1vZWFvWWdQQ3VzRC14RXh0NkVkZFZ5eFNZSk1rUG81Y0FkU0RnQU4z?oc=5",
-     "published": "2026-12-09T13:58:32+09:00"
+     "title": "편의점에서 ‘편의’를 빼면 무엇이 남을까?",
+     "source": "매드타임스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MMkdhb1Jaekw4dHN6R0lBdzdsU0lRMWZ5dmY2SkN1R0pmREhzV2dILTBkd1M5bDl2MTk5djd4VnhudUd5cjVqdmM1TTN6TGR1TzZIQ0NaOVF1Vm5PWThyOFd5NllOM1FKeW51aQ?oc=5",
+     "published": "2026-12-10T00:00:00+09:00"
     },
     {
-     "title": "경남 영어편의점 ECC, 배우고 말하고 만나는 생활형 영어공간으로 자리매김",
-     "source": "뉴스N연합",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBNnh5aE14clhJZWU1VTJiZktuaWV0QUNINGdCN051UUluSHZKWkttUlVlQldRZWUwbFk5NGw1Yzd1U0UxSE5tWXJ3?oc=5",
-     "published": "2026-12-09T13:10:20+09:00"
+     "title": "현대약품 '월 1억' 마진 인하 강수…도매 반발에 일단 후퇴",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2QmF5ejFmLWZscFo3WHNrSU45NzRsSzF2MkZrVXhVRno4c2ctTWxhOERXSzBtSzBTTWZRS1NDSkYtTjBEcFdOYTFDaHAyQkRxbGJXWW1n?oc=5",
+     "published": "2026-12-09T23:13:48+09:00"
     },
     {
-     "title": "패딩은 주춤, 아이스크림은 활짝",
-     "source": "마음건강 길",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TUjluY1YxOVFKQXhoWWE0d0xpWGs2LUQ4M1BoZzkwbWNCd2c0eE5sNWJ0YlVGdXhqZlgwZml0UXNEMzhXS3E3V0ZzajhvWjFPVWhYaUYxY1VBUzdqN2l1cHN1eGpjNEpCTVHSAW5BVV95cUxNYTRFNURaYVYtTUFwN0twWnRNUjljdlU1bmJRSFgxdTJxZWFNNV9MTEFFRm9iZ1pCWUN6WEMwQjNRVzJlcjFDR25Nc2RkMk1KbUxTRUpmZW5FaGd0bWtWY0hmdXhXTXIzRmhLenFmQQ?oc=5",
-     "published": "2026-12-09T12:52:38+09:00"
+     "title": "\"택배 보낼게~\" 편의점 앞 ‘와르르’…버린 건 아니고?",
+     "source": "JTBC",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NUWdzSDgwMlpQdUZFRC0ySXBxMWN0eGlJRlVRSGVhMWx0djBfN0lFdkxKZTg5SnYwb1VzWmNBQjdscHRsNHhrUTN6dDNEQWpyckE?oc=5",
+     "published": "2026-12-09T21:56:59+09:00"
     },
     {
-     "title": "편의점 간편식 시장 20% 성장, 셰프 협업이 이끄는 '런치플레이션' 대응",
-     "source": "위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FNVBIUWI0NndYRl9GQnFPVUN6NXJNX0RMa1c1LUx3TGVobHFoNG9KX0RMX3dYLWttM0FNcEdJRHJNUElveWtkZktzRndNUW93NDRaSGtn?oc=5",
-     "published": "2026-12-09T12:50:00+09:00"
+     "title": "세븐일레븐 “헬로키티 굿즈로 파티 준비하세요\"",
+     "source": "대구신문",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80ZE9vTkMyTEpYaXhPRFF0THdOMF8zZXRMRDZuU2JhaDBxYXB5Q3dWRHJnUldXd3hENmtRc3JSMkkxTTB0ZXRmSE9MTGczc1dmUllINlBmYjhEZ0VsUC1nSkJ3eHV1VkxfakR3?oc=5",
+     "published": "2026-12-09T21:19:39+09:00"
     },
     {
-     "title": "GS25, 2천만 개 팔린 ‘셰프 간편식’…연말엔 에드워드 리 홈파티 정조준",
-     "source": "뉴스로드",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4SEFUQ3lOakpXbGhsQVR3WF9oa01kYVpEa1d3LTZDOEpkTV83TWp4MFcxVlZqM2ZZTVpsMnE3QjNSc0NrNXlGdGNjUDlVTEEtWjRYWXFpdHRKcjF4SVQ5S21VYUREaDlBdUpIWGszVdIBb0FVX3lxTFA4SEFUQ3lOakpXbGhsQVR3WF9oa01kYVpEa1d3LTZDOEpkTV83TWp4MFcxVlZqM2ZZTVpsMnE3QjNSc0NrNXlGdGNjUDlVTEEtWjRYWXFpdHRKcjF4SVQ5S21VYUREaDlBdUpIWGszVQ?oc=5",
-     "published": "2026-12-09T11:53:40+09:00"
+     "title": "“편의점 1+1도 계산하고 산다”… 불황형 소비가 일상이 됐다",
+     "source": "얼리어답터뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90OGt1Ymo4QVlFNWdrcHd3U0J5eGw3MmJqbU84OWNqOHd3aUl1Vl9pSFdheE9CSzdyUWcwSWlpSVc2V1Y4TW5kenh3?oc=5",
+     "published": "2026-12-09T20:59:47+09:00"
     },
     {
-     "title": "리테일미디어네트워크(RMN) 확산, 유통업계 광고 뛰어든다",
-     "source": "kmjournal",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CeXVXd3o1R0s4R2RtNVBybFI2bXVrYzlEeEN2REtJNVF2bXVGd2t2Rkh0SkNzMjlpUjczNEdDUms0QXc3UFRFWTl1NjV5SFJEUGl5enRKMndpY3NjVHZlMHV5R3BUSWdsQWpn?oc=5",
-     "published": "2026-12-09T11:49:38+09:00"
+     "title": "나주시, 농수산식품 수출 평가 4년 연속 수상…올해 최우수상",
+     "source": "일등방송",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5BQTBsYmZleXluckMtNWRlNUxIRnNBYUhaWW5xcHNNb0dKZGhEaXkwNDh1VVEyblJGeWxYSWNZaXIxS0Nr?oc=5",
+     "published": "2026-12-09T20:20:00+09:00"
     },
     {
-     "title": "[위클리오늘] 이마트, GS25, 쿠팡(12.09)",
-     "source": "위클리오늘",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wd2Y2a0ZGWTBtQlp0RmJIRnZNVDhmMW5TeXcwS0NkNE1HQlNPak5XN3pWWVFfSzNlNjdzY3BaQnZ5ZmExNFVLVmZ1c2M2Z3Y2eDNWT3RzMFBvRm41YS1JUVhXXzNKRjZOT2FRN1J3?oc=5",
-     "published": "2026-12-09T11:45:51+09:00"
+     "title": "광주월드컵경기장 판매시설 대부입찰 공고…내년부터 5년",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WVmhLWV9LVjNJQ1ptSndCamxvNUdtekdQNUY2NFZKTkpDcHF2VDg1YkhLSG1JYkc2ZktESG5mME5aNXpzcUFlWmZvazFZZmdaV1ltQVI0VmNlUGVIOFVXS9IBeEFVX3lxTE9kYjRNZEdTM3l3dFBsX21aeU5VWjZWeWhUNVNkeUxpYzhnRkxNbEJLbW5Td1FiY0J1S1hpOVY0RnR5NXA4SnZYSVpFWmVzc0FMREljX2VGSm5GaTE1amctdDQ2eWZBclhVZjFPQjFkOTNBUVNiU2xDLQ?oc=5",
+     "published": "2026-12-09T18:58:35+09:00"
     },
     {
-     "title": "무너진 계절 소비 공식…유통·패션업계 ‘기후 리스크’ 커진다",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KY082S3BKTFZybTE4Z2FOMWJYTmJJYVc1NkhTRGhKS2pwOWltSVBDcUNIZFNSTjE0TF9takIySENPdGg5dlV0X2xqQ0Nhb1FpdFIwZDdya1VfbUlhYW5XR1B0R3Y?oc=5",
-     "published": "2026-12-09T11:37:45+09:00"
+     "title": "무신사 “브랜드 입점 방해” VS 올리브영 “여론 몰이” 정면충돌",
+     "source": "더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2SEplS2RzRmp0VkZXX2VpYkw2blhYM2V0NXJFRGtiV1hfSDlBOXgxcXZNeGtqclVDMFhoSXF5Nm1tTW03cDRRblp0YmlrOHVsdUItYndtY2VYZy1jRTNqNkdKU0NaeXJnM3Nz0gFvQVVfeXFMT0FCRzNMeGNWS2dQZl9hZlg2TVpwaXFhREN6eUNucjJVN3I1N2MtZFM1bElXbU5fS0I5Y1JCTU1HbVdiQUh0LS1JUllwa25HcTB1ZWVQU3ItRjE1blpXQ2l3cFRYTENzcklPczNnM05N?oc=5",
+     "published": "2026-12-09T18:52:19+09:00"
     },
     {
-     "title": "12월에 냉면·반바지 불티...이상고온과 잦은 비가 바꾼 유통가 '겨울 공식'",
-     "source": "테크M",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93ZEhKYUEtSHRHemd2cGEtVVk1NndrNElYRVo5MFFVSUZ3OWdQTFFKTnFHYTdtZE56LTRUSnpCLURWZVI3aExPWnZDZ1FiUDdPY3k4OGg2MEFxUHRsa1E0QXd3YU1sQdIBakFVX3lxTE9NS1VlVzB0M2lLeTlweXN6UnZXR2UyZ3htam8yNWN3Tm1DVTJMZHNIUzhyY29TdjlRTWZaUjNyY3dMM213ZjFHSjZIVS1SMkI4Z0dNWE9POVMwOFFZNm9wVGlQeTZ4WVNYSEE?oc=5",
-     "published": "2026-12-09T11:37:40+09:00"
+     "title": "고객 장바구니 대신 든 AI 비서…네이버·쿠팡 “출입 사절” 이커머스 “환영합니다”",
+     "source": "한겨레",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83TnFQc2l0V3FHSUxNWHVCT25zTF9Wd2RVQ1IwSkMtTkJhMm9HSWJ6SnNXUUQtbWFpX2RnS3E4RVZvck0ycVJWLTZyVVZIV3NPeWF5d0l6dVgzMjFlbmpzNjVObFdVMTF3?oc=5",
+     "published": "2026-12-09T18:50:00+09:00"
     },
     {
-     "title": "락앤락, 기후 변화 대응 평가 A등급…세븐일레븐, 헬로키티 한정판 굿즈 출시 [유통 PICK]",
-     "source": "뉴스포스트",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UcndJMHZLOXlZcUV2SHcxanBFVWQ1Sm1aS3BsWXdIWW81bHpqQnVyc3N4NEZxWDBnMlRFUTNyXzQzUzViY28zYUhMcmdzMUEzOFdSU2JoR1o1RS1fQjF0VEFheWRhU3Nl?oc=5",
-     "published": "2026-12-09T11:36:56+09:00"
+     "title": "연선플러스 연규영 대표, K-패션 인기 넘어 지속 가능한 글로벌 비즈니스 구축",
+     "source": "한국섬유신문",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01NU1MS29FVWp4TUlLUHJMX2NGU2ZsbF9NaXBkNEUwQ2xPQ011T2FYVnNKc1lBdUJ4Wkd3aG5XNlpxSFFvNGl2SVNwSHM3UXZfbktFRkhKOE1ZLUFCUE5hS2FUc1RHb0k?oc=5",
+     "published": "2026-12-09T18:34:16+09:00"
     },
     {
-     "title": "'배달라이더 편의점 쉼터' 3천 곳 운영",
-     "source": "딜라이브뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTXdzSTdvVDlIVUl3amlsV1NYa3BOS2dzbTlCd3RadlRXN2h0RUJSRUlmeFR5VHA5X3FWOV82eXpUTld6SzRvWEFSejl0RzdLLWhtUFY1RS1ISkVOaDV4UUpBRTVHQQ?oc=5",
-     "published": "2026-12-09T11:35:49+09:00"
+     "title": "축산물품질평가원,AI·데이터 기반 축산유통 미래 위해 학계·산업계와 논의",
+     "source": "축산정보뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VUGFXTkNPLXZiWDFsbWhxUW5uTTJNTHJkVjdqQkJud0RQUzhiZ3lfczlOMUtrSmZ2QW1CY2FGRGFlSmM0eW92cmxJa1BIYnY1RU9KMUJWbUZQNG96aDhR?oc=5",
+     "published": "2026-12-09T18:33:09+09:00"
     },
     {
-     "title": "서울시, 배달라이더 겨울철 편의점 쉼터 운영…CU 3천여 곳 연계",
-     "source": "영등포시대",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnkwdEhKTlR0enQ5THdkdVYtVG5PdEh4Mi0zS0Q1THpON29ybHpEcjgtclBrRUpzTlhmNG9xN1NoVkVPbzAySFZKOWFZM3p0Sk9JaExwYjdzS3lVbDVrQ0JQMk15ODY3X2o3SzBGU1Nka1FYNlRWbnVQYXJ5Wm52R0lVcUk0Ujk1?oc=5",
-     "published": "2026-12-09T11:34:30+09:00"
+     "title": "세븐일레븐, 헬로키티 굿즈 4종 인기몰이",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3RU15UGFQVWFTb3RXTTZjZXctcHJIT0wtZWJnRkVkOEtsMnFBaFRIRWNaNUVoTHFPdVpOa0VOV1NkajlBQW8zaTJ6UzFOWHdnanfSAVNBVV95cUxQMXpvOU1XSklfNU9WdFIxNjktaG90N1I5M0JUbmxkOXZUTmxaWER5dVRtbW9lYXVNd2hEXzJhaVg1VjRDMDJSUlpIZEhmNXk2VkVMcw?oc=5",
+     "published": "2026-12-09T18:31:31+09:00"
     },
     {
-     "title": "[ET톡] 개인정보는 공공재가 아니다",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GTXc2bDg1ZGxEblNHV2hYekE5MlZJZ2dib0VXOS15cmZwSTZBeThIdXgyX0cyd2hLOFZZV0xMMXhlR1NSY05mUDZOeUktZw?oc=5",
-     "published": "2026-12-09T11:09:50+09:00"
+     "title": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시",
+     "source": "뉴스저널리즘",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWVljR3dyZl9maS1sUDlTbG9aSnlmbUZ6MXAtUHVkOENIclVXZ2FJWmRSQmU4RF82QWdHbXdtMFhpRnJnZnBwVW5HZ0V4ZzJ0ZUJpTll6Smd1VWpUd1E3bDJxclEydW1pbno4?oc=5",
+     "published": "2026-12-09T18:25:28+09:00"
     },
     {
-     "title": "배달앱 알레르기 정보 누락 174곳…책임은 점주에만 전가",
-     "source": "동행일보",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PSXhacS1sS1c2NzJNUUoxeFlSNDdHNWdCUDA1cFhNbWM3TjZTa0l6MXdQdkJSaE1qQzB0R3laTzk0dWJFTlN0bzZaOE1GOUpRZHdIZVcxZUd1SUFSTThNZzV0ZklEaV8w?oc=5",
-     "published": "2026-12-09T11:08:00+09:00"
+     "title": "“12월에 아이스음료 특수”…겨울 추위 실종에 달라진 소비 공식",
+     "source": "에너지경제신문",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RanU4Z3FOVGZJRXJUU19IUjFOcUIyQmxIbnZBWmdzdk1Dc3VJdktTV0dvWDh2bUpLVDlYeDhZc01oY3o5OU5YdnlMbks3cTdtMW5wQXRHTmJsYkU?oc=5",
+     "published": "2026-12-09T18:15:00+09:00"
     },
     {
-     "title": "다슈, 겨울철 입술 보습용 ‘맨즈 컬러 체인지 리페어 립밤’ GS25 출시",
-     "source": "시선뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5SHlSS2JTV2lqRVFreFBTanFEMVJHOWhCWktkb1h0VU5PektfTkVUTjFJTUJ6VEFnMFJNclNfQ1BVV0hETnlFNktuYmRJaTZzMUlsaWtSb1ltQjBrcWN6dHAydjVPTVgxMHVPcE95Q1F3Z9IBckFVX3lxTFA5SHlSS2JTV2lqRVFreFBTanFEMVJHOWhCWktkb1h0VU5PektfTkVUTjFJTUJ6VEFnMFJNclNfQ1BVV0hETnlFNktuYmRJaTZzMUlsaWtSb1ltQjBrcWN6dHAydjVPTVgxMHVPcE95Q1F3Zw?oc=5",
-     "published": "2026-12-09T11:06:13+09:00"
+     "title": "12월에 빙수 찾고 패딩은 외면…이상고온에 `계절 장사` 공식 깨졌다",
+     "source": "매일신문",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzSGJCYTJ6bmJIOVd0NzlpMkhHRXVvQlg0aDMxbzU4eFVCSTdJNVNzZVRRZ0FKY25Fb1ZQeDhndlBXdmt1VWVKSC1aOGY4TFVIdFBpRFlPS2pyS1lWQWFZakNB?oc=5",
+     "published": "2026-12-09T18:10:29+09:00"
     },
     {
-     "title": "농진청 포도 ‘코코볼’, 홍콩·싱가포르 시범 수출서 시장성 확인",
-     "source": "BBS불교방송",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IN0w1LTFRWU01Z1hyeFhkNFZaeGx6XzFaeUlaWHpERDdpQnFScWp6RTVaN2lMTTNFNFJsa0JlMm1kRTFWdnRkM1JVeUFiWUVmeFo3QS1JUVZxZWNKbzJva19aWFFPemRyS1RZ?oc=5",
-     "published": "2026-12-09T11:00:00+09:00"
+     "title": "'허니버터 팝콘이 왜 여기서 나와?'…캐나다서 반응 터졌다",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yOVp5ZG1PTTU2NDJyNlY4Sk0yYjViMkUxVEVRMjJqa0JYRU5TTmM3eUdXYmNqVHgwbTFhTUFadnZ3MU4xaENIM21oYnBWZHdINmRHZTBDV05XR3RHVUM1amRJU3ZUcDNYckE?oc=5",
+     "published": "2026-12-09T18:06:57+09:00"
     },
     {
-     "title": "샤인머스켓 편중 벗어나나…국산 포도 코코볼 수출 청신호",
-     "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kc192RU9BUllfYkNWYnZZcXYzYlloWXpvLWtHWjJOOW8xRG5uVVRwX0hzMTJpTTZnZWE5azlZQXBSazQ2M1Z0TURKcTBBX1cxVkRuOFZNSEZnUdIBWEFVX3lxTE1IXy1ib2xCZHQ4ajRsNWpfeTB2SU5UZUtLc3ZQWnJOX3hXUkxEQWJYal9qY1U2dzVpQ2I0cUZISVhtOVVfcS11OUpnMmZsSU5zXzMxc1JTbTM?oc=5",
-     "published": "2026-12-09T11:00:00+09:00"
+     "title": "\"책 사러 간 거 아니었어?\"…서점에서 불티난 '의외의 제품'",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tckg2NlNwaUpmZHdEd1VMMDdSdlgzRU9PMVZEVGlQdUZJUXFjajVRa3pjZE81OGZ2MllFTk1UTjBod3dKMng1bDdZSW5hWVJWeGE2U0poT25ldw?oc=5",
+     "published": "2026-12-09T18:06:10+09:00"
     },
     {
-     "title": "헬로키티 다이어리 일주일 만에 6만개 완판...세븐일레븐, 굿즈 4종 선보여",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4MUN6TmcwWjZVa09yd1gtNTRYVlVLWU9QNEdDcXd0V2FIVDNaWnI0ZWtVQXVFTS03M1ZXQXdZV2t1VHBkZVEwVy1lWEJUbFoxM3dvQmpVNjE3eVZ1SWp0WHJpN1IwVmNPQkHSAW9BVV95cUxQR2czdmpzcjR4YlVWSDZkZmMwcmFTQmpMdXlVSUNscVhuNGhGeWplQmJDR2M0XzdTWUJSMjhsNVlzR0tBS0hqZzJSS3Q5UzU5dVBoVmFiVVV5UmRTUngzQ21OVjRZLXFWOGNTSFJ1b3M?oc=5",
-     "published": "2026-12-09T10:59:46+09:00"
+     "title": "장 보러 나갈 필요 없네···유통가 판 흔드는 ‘무료배달’",
+     "source": "이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ncFBVM2FGLXF1MGFySnpjLXRiblNueVBlajhPU2RBRFZ5alk5MHRoR1Nya0tfaFB6WUdpRzkyQkhRUVJxSDcxcEkzQ1V2SU5PWHhTbXFTb2RidWRnYlJmbG1PZXdYWl92My1Td0V3bG7SAXRBVV95cUxOc21NSDBjWEtxZ0MwQmI4UUNTQ3BmN2tEaUV1eEZKMHJZY01qOTc2TEI0ekVYUzBTWC01Vkl6NHU3VTNQU3BCLVVtcmc5dnFoUXBEUWVmUWEwYlc1ZTYzWVpyMlA5SGVOUGI1dXhaV2NISVpLeQ?oc=5",
+     "published": "2026-12-09T18:00:00+09:00"
     },
     {
-     "title": "흑백요리사 셰프 도시락 2000만개 팔렸다...GS25, 신제품 출시",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5WnNyMDNxY2w0ejlzZHhWeG5fRGprUE1NaUFBZmswcUlwWVFqbjRJZ3ZBR210NUhhYlFpT2N5MTl3SUpwaTZ6b1pQZExUNFlvMTdzcVloZEpySHdNVG84MkpPMnZFMERtNGfSAW9BVV95cUxNNWh2QmtGZng3c2szUjlIOHVxU09jVl9FcEZRTHpqUTZwZG1VZlVZZTdVSEExSXktV2JCbG1YOUotU3FSbTFFbFdKaU9QX3VnekprNlBNN3JOZ1VGMlVWaDFoYmdpend4UVFWSkFIUms?oc=5",
-     "published": "2026-12-09T10:59:22+09:00"
+     "title": "연 100만 병 팔린 CU ‘1만원 와인’ 원산지서 바로 조달",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxM1hrZkhoTVdQU0F5VExwWjUyQy00Q21mMGhJQUVzSG1XclZXeHRUNnAtMkN5Yk9VNEtDXzBpWVIzeEllaVFKblVnR3Q5ZnlRRW9sb1RuODdFMXhzUGp1LTllLWZjbi1ic3RZNw?oc=5",
+     "published": "2026-12-09T17:56:24+09:00"
     },
     {
-     "title": "세븐일레븐, 헬로키티 협업 흥행 이어간다...굿즈·케이크·주류 상품 강화",
-     "source": "이코노미사이언스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14a1Bzcl9GeDBVVlQxY3hBSnpoM3FIX1A0Yk9Qd19ySDd4LXRTblhOQnFlRVVHczZsVW95VjFybVctQko0LXZDOEdiem94OUxxZ05lM01mLS0yLXhzVHJwVXRUT3A0eVJnWmV0WFRIQQ?oc=5",
-     "published": "2026-12-09T10:56:23+09:00"
+     "title": "CJ올리브영·무신사, 뷰티 브랜드 입점 갈등 재점화…공정경쟁 공방",
+     "source": "이지경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90QUdjczZwRHdMMXV4VnlKYTJuWkZGczZXMEVlNjQweTFyeDNZZnVLVmhDT2dncWhVRzhnRnEwTUtic09GVTY3eTdsel9OTVNrLWhZNExKNzhyTlphUzM4R2xDVGFLcDBTOS03TXRB?oc=5",
+     "published": "2026-12-09T17:36:57+09:00"
     }
    ]
   }
