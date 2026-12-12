@@ -1,21 +1,21 @@
 window.NEWS = {
- "updated": "2026-12-12T19:51:19+09:00",
+ "updated": "2026-12-13T02:51:36+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
+     "title": "대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는 날'",
+     "source": "bnt뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tdDlxNEtOYWlWSWtqUlZSc3dpRzBuWlA0elBwVEVWb2NZT2pkazRWT2FqUHhTSU40ekVzUEFfMDY0STdOS181ckthLTkzaU9WZmNTZkZfTlZ3ZnhfZmNfMkdGajA?oc=5",
+     "published": "2026-12-13T00:01:02+09:00"
+    },
+    {
      "title": "모스크바의 겨울은 연극으로 뜨거웠다 [건강한겨레]",
      "source": "한겨레",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjNkhEZ2p2NVJiMXZ5NTFDZ2x1cUk2MjhfdmdTeXVXcmltd29Jd0VtR0gwNlNxVFBMWnlKTEJxTlJjVnRnVl93R0ViN1RBVVJwUkNNWmFMeDJxbm83N3pWYjBLTXloRmYySS0ySG02Zw?oc=5",
      "published": "2026-12-12T16:35:00+09:00"
-    },
-    {
-     "title": "1만원 팔면 \"올리브영에 5000원 떼인다\"...K뷰티 속앓이",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jTGRlY1VGYUNiQUY0dWsyU2pPb3g5cVlIM1kwb2pfY1doelY0djZMVkREVUV6OS1PLTFhNFpuM00wLVR3THNvYU1ZQWJzNW5JdGxTN2hMMDJ5b1lvdi1fcnRPeGV2Umx2X0HSAW9BVV95cUxOeEVmTnBwZ2RkNTFRa0JjU1Z4Nzl3X3AxQVViM1RlMEQ4cUZ3VkM3Vjc0TXNkRXFIeXY4SEx1SWRLaFY0V3pudzU0M1NTdkdpU1dJajhsNmR5NEJqTUNHSzk4MEUzVG1TSnpDUHNwanc?oc=5",
-     "published": "2026-12-12T15:13:57+09:00"
     },
     {
      "title": "중국 전자담배 생산 총량관리 본격화… 인도네시아, 새로운 생산거점으로 부상",
@@ -52,30 +52,6 @@ window.NEWS = {
      "source": "머니투데이",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11bXZjOVVJSi1CUnlyQ1hTcjRRU1A5MmlndGN1ZHdwSEMxWHR3RG9lM1p5b1VBc1Z2T2RqN0J5R19naW51WkEyQ2lsMWtyb0NMcUozc0lIRmVNeUhjS3lVNkVDdjJ4Y19sYVVv0gFwQVVfeXFMT2V6MkR3R3FOTFVhX21wU2FHZ0hUdzNfNG5wU0xxQ3RIR1FVWHVUcXFsY2hVVVJTSnd4WGVqVDlmNHl1amlDZTZIRlhGcWw1Z2R2XzZqWUc5VEQ3Sl94N0kyWS1lS2txTXl4UmJJTW1GZg?oc=5",
      "published": "2026-12-12T08:15:00+09:00"
-    },
-    {
-     "title": "12/12~ 12/13 이마트·홈플러스·롯데마트·코스트코, 휴무일·영업하는 지점... 이마트 제주 감귤부터 롯데 방어회까지",
-     "source": "센트럴경제",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9raXg4NFlmQlRiMUI0VXZmQ2VVNVhZWlR5bUdKTkRoWVVKRGZoZlQ1NzBRc0cxQ19VUDRTSkhHaFVOYkNPVGc2QkVPUHpfSUJsMnI2WDFoS1hUQmFGaFNjM1B3cWQtQU3SAWpBVV95cUxQVVFHRWt3RjlCUTBXWGJMNUZ6Z0tWMlNiY3ZyZlAtaW4xeEFkdkJCOEZDejFyWHM0VnZtdGtWdzlRNXlFblc4T2JsUUFoQmVKendodVBjdldBeFBFNWlHcU9CSGlqUWp4Sjd3?oc=5",
-     "published": "2026-12-12T00:04:00+09:00"
-    },
-    {
-     "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '제철 할인전'",
-     "source": "bnt뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MLXFnTExsdlFhT2hTaDZIQzh3a2F1Nl9qWm1PMnNScjVVTEd0MTFfZ3RFT09YVHhDYUpzWUhoNGRzNXJyeVpiYklFdHVNM3RGNU82aXMtU3pwUjloSGpJMUh3WEI?oc=5",
-     "published": "2026-12-12T00:01:08+09:00"
-    },
-    {
-     "title": "롯데마트 이마트 대형마트 휴무일 두 번째 일요일 영업할까",
-     "source": "뉴스클레임",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UeWhMUWRBa0cyWFcwRFBpeV9iYjBCT1ljYkJ4MkVFSHBjQTNGNWxDR180VFNidTBkQVdyWFNKUjVLNEgyMmJXQkdxUEpGYXlFNkduLW1SV2pFR05keGtWdTVLRzVYTklzSnZ2TENRcEnSAXRBVV95cUxORlViTXFuX3lYRW9CVjdEaGkxOXNoT3I4cDlpSUFhazE2aUlaWlpFTGUyUE9RckxtVE5Wc3g5T09XVlVZVXhkSGJvcjBaSzZLczY0dVl1LUlrbkdWRzZCbjdSVGd2TlpueVliaFVBekNCckxnSg?oc=5",
-     "published": "2026-12-12T00:00:00+09:00"
-    },
-    {
-     "title": "금연, 개인 의지에서 ‘제조사 책임’으로…담배사업법 넘어 담배책임법 필요 [건강한겨레]",
-     "source": "한겨레",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBR1dxNlM1WmZhdVBUWER0Qk9ieWJIOF8yYUxQeDhZaVExNnlnNGVQdklpcDkxa1llTXlDRmJXWVdtLXlwVWZ5cWRYeDZLZmpkRmE1UWd3VmVmY21kSkY5bWMyWk5qYXVaYlgw?oc=5",
-     "published": "2026-12-11T22:22:00+09:00"
     }
    ]
   },
@@ -84,15 +60,75 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
+     "title": "대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는 날'",
+     "source": "bnt뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tdDlxNEtOYWlWSWtqUlZSc3dpRzBuWlA0elBwVEVWb2NZT2pkazRWT2FqUHhTSU40ekVzUEFfMDY0STdOS181ckthLTkzaU9WZmNTZkZfTlZ3ZnhfZmNfMkdGajA?oc=5",
+     "published": "2026-12-13T00:01:02+09:00"
+    },
+    {
+     "title": "[유통 브리프] SSG닷컴, SK스토아, 한세엠케이, 롯데컬처웍스",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uU2dldzdlZHJ3YVpORi1fMmRLLWpEcW1IUWdZSmtlek9TYUJBcC0wM1Ffd2pQZ2EtSTV4cGZiT2lRWDVJOUxVbXBYakFLQjU0cW1rRkFlQ21xN0pIbE14UnZxX0VybW8tYUxMaQ?oc=5",
+     "published": "2026-12-12T23:56:44+09:00"
+    },
+    {
+     "title": "굽네몰, 연말 결산 할인전…닭가슴살·간편식 10종 최대 69% 할인 : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR1ZKZU5DWmtuU1hKS1QxT3VEOHhHakhOUlNsX0E5YjFXTVZCLXBnNXFselloNlBzOUoxX252Y1RpS0pVSEgyVXZYLXpLVkdVeWhiZVhtRm5FaVpSZ0J6YnVURVZsVHdxQzh0empqRklXNEVReHV3WXpfLXdEMTBhaDF0dmFWUGJodDc2ZDFn?oc=5",
+     "published": "2026-12-12T22:39:46+09:00"
+    },
+    {
+     "title": "\"냐짱 나이트 런 사네스트, 사네스트 - BKH 2026\": 1,200명이 넘는 러너들이 10km 코스 정복에 나섰습니다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWWxpRi1qdWZtTnlLS2ZtR2xzckRWZjA0QkxYMUlWQmpQWDdCTmpoZEMzcDc5OG9HeDNHRE1xNFZJWGNNc20zOExBMlBWcHRFMmlqT3lrYTg2ZmtZVEx6S2RScnZJTFh5YWZzX19ibXEzTmpuOFlfTlgwUkthajZVUEgwTFY4d2RGbERWTnlYN0owYThoSWpuZjlSeUFNQWpsNVZlRVJVZXpUNTBXUWppNVRVMHNuUUl2ZWpkQ1ZUWm9JbGc?oc=5",
+     "published": "2026-12-12T22:31:34+09:00"
+    },
+    {
+     "title": "하노이의 한 아파트 건물 오래된 창고에서 화재가 발생해 소화기 여러 대가 폭발했습니다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNnZHenp1cHpKN2pHWE1jNkhLNkdWajg4UDVWRjJRTmxadW8xWV81Vm1lYk5vc0ZWUDJCelVOR1VJMmN0NFJHcVYzdEFhODI4dkVuT3N3U1U1T1NkX2V5TnpydS1KOHZhWlRmdXhXX3Qzdjc3QXNhUTlISXJDQy1yNXZBNHVTbHRZUUxPOHY4Y1FfVUJKRUhGZg?oc=5",
+     "published": "2026-12-12T22:23:42+09:00"
+    },
+    {
+     "title": "안꾸 마을은 2022년부터 2027년까지의 이장 선거를 완료했습니다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHdQdXRqdjZzNjNpTkphZmo3TEtCS0NSRDNUMnkya1dXRFQtc2F4dXpSWi1uSTNmMnZRQ2FtVENUVnItUlhIM0pEWWdabG9KSlpZNVRLalRydERaQmdzcWV3ektLaDRYRDY0a0xtTGJDcnM4X2d4bm4yZURTNXZjejQ4eTc?oc=5",
+     "published": "2026-12-12T21:07:17+09:00"
+    },
+    {
+     "title": "'이거 방송사고야' 했는데 일부러?…20일 만에 1300만뷰 '대박' [류은혁의 유통기한]",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XUWs5dG1qUEw0eFdyYVJzOFNjWjdwLXEzUm9IV3FfQlhQcVgwc0hUZWhJeDhval94cV9WSndaRjNGamQ5T3JmbGF4YUlXZnd6MW80YXVEVWRkZw?oc=5",
+     "published": "2026-12-12T20:00:05+09:00"
+    },
+    {
+     "title": "일본 편의점서 뭘 입었길래…48만원짜리 점퍼 전 색상 품절",
+     "source": "세계일보",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmbFFrQUczUWFCcncwWXRxWW40MF9QZXAteGRvV0Y3aDNaSWV6RlBtSGlRM2xnQzY0Tll4YVpHVlliT0NadG1CWG9OOS1jNWst0gFUQVVfeXFMTVpwYjlVT2RBSVFERGZ4a05takQ3c21ZVjZVMHpLc2VwTWc5OHVJdXExMWxIc2VJQlF4VExaNEtDZldlRXZrcVQ4YXAwcW55U3RrdjlJ?oc=5",
+     "published": "2026-12-12T19:32:34+09:00"
+    },
+    {
+     "title": "던킨 운영사 비알코리아, 점주 15명과 5억원대 '차액가맹금' 소송 1심 승소",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40bW5mcnNZSThLZGsxNm5pa0FPU0NqcEo4VEt0MmtZT2FWMDAzY0hzSUNmWUFNV2xNbjZSWDBQQ2FVTWM5U2xTUVE0elJnYlVCOThESTB1TGtEX3ppQTE2QXNkRm1DSnc5c2fSAW9BVV95cUxNZlo5eDhZeWRRWXF5ejc0UHlTN0pSdmJ2MThQeFl3cEJ2cVdabjgwRUR3SlJjdFI3SWNPZkNaa241SzM5Xzh5YlVaWkZtbVdQZTlCLTR5WGM1ODJ6NS1ia0N1SkZwVTM0YzJTVjlHLVU?oc=5",
+     "published": "2026-12-12T19:31:47+09:00"
+    },
+    {
      "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
      "source": "한국경제",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBka3hha0o4SFM5UWVBSF91SWN1Y3VYMEtWWjhhZUhNZFl2U2RBUHE4Q0w3TUFHOHJmVzdfNmZGR1d5RDNMcjltUzVhTm51eF9aSXFwSWdjc2Q0dw?oc=5",
      "published": "2026-12-12T19:20:59+09:00"
     },
     {
+     "title": "로로차이와 룽쿠 깃대 앞에서는 예의를 갖춰 옷을 입으십시오.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmZUTkRwQUN5VXhMYUZnNW50ZWhrRTJXRXhWcmNqd2VxanRfSTcyV2NUaFNlVVhiU3RGUmt3UWhvempIblN4WmY4ZXVyRGpDTWpvZ1lNdGdVRi13ckhmQ1VsYmVqZlo3Z3FBWHhIVmp4SjFldUU1ZE9VRnpNU1gwWjJ3VmdPUW1m?oc=5",
+     "published": "2026-12-12T19:13:43+09:00"
+    },
+    {
      "title": "빵·김밥 된 반가사유상…일상에 파고든 ‘K유물’",
      "source": "채널A",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95OFo3amVIR0pmN0NVM0pkMHVhT05VYXhyVFZTRmhfNmFiSUMyN0NWaE00N0ROa1EwZnB5MGdkREFVaWlmVE1idXVsSkV4TEtzdlRwREdfSm84X3hnYlHSAWNBVV95cUxOVHJpQ09BLTJBNWJzQllqMktUS2FuRS1NTGNlZEd2LU8yci1tVXo1NzByOVhTZmtIVEFtdEdnbFU1MkN0NnVxNHcwNGxqaC1FNk8xWjZsaDE4QS1VTUtEbWIyWms?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UcmlDT0EtMkE1YnNCWWoyS1RLYW5FLU1MY2VkR3YtTzJyLW1VejU3MHI5WFNma0hUQW10R2dsVTUyQ3Q2dXE0dzA0bGpoLUU2TzFaNmxoMThBLVVNS0RtYjJaa9IBY0FVX3lxTE5UcmlDT0EtMkE1YnNCWWoyS1RLYW5FLU1MY2VkR3YtTzJyLW1VejU3MHI5WFNma0hUQW10R2dsVTUyQ3Q2dXE0dzA0bGpoLUU2TzFaNmxoMThBLVVNS0RtYjJaaw?oc=5",
      "published": "2026-12-12T19:08:00+09:00"
     },
     {
@@ -120,6 +156,12 @@ window.NEWS = {
      "published": "2026-12-12T17:35:39+09:00"
     },
     {
+     "title": "中 ‘짝퉁 후지산’에 인증샷 난리…日 누리꾼 “오히려 좋아” 반색? [월드픽]",
+     "source": "서울신문",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FV3ZHMkR1aHRSNTJDZUxoNTBtUFVyTzl4dy1GbWRtMFRyeXprNUkwcDhUNGstenE1QnhUX2tRUktnMlc3YXVGNTM0c2NDWnpVUXJ0Z2tRRWZIeWR3YW9Gd2MtdE5nbTIxdVRwS0lMZ2JjZFA1WkFn?oc=5",
+     "published": "2026-12-12T17:20:41+09:00"
+    },
+    {
      "title": "[카드뉴스] 메타 '뮤즈' 한국 상륙...검색창에서 AI로, 달라지는 유통업계의 미래",
      "source": "테크M",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDMnUxOGFlNmhpaFlpYUNyYzFjU3lid2VmRFcyM2RRRVpaeEt2RktqSUQ5SU5pUU5kSHQxaFdXMlZieEJFUzE3MnptcVpxSG50amRZLXZOVzA3RlNqNWdOX3RDdU1QUdIBakFVX3lxTE80OEhJVHhfMEVYNVVYVktPOEpBcjBPajRqMHZ1R1JDZGh4VXMtd0dNeDJMS1ZJS2dqTHc1cmRCbC11cnF0a0YtR3JfUmtDRWFiQ3BraU5HRkVkQ2I0MjYtZ20zcHFST25BbkE?oc=5",
@@ -136,72 +178,6 @@ window.NEWS = {
      "source": "Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGRGUjVSWk1iTmxEUzhLU0JhYjg5ckRwaVVxcEdzazhyXzZ3Rk92NTF1ZVFOU2UzbjRjeDEydTltVzJzVlk3NW9wSUFiZzRrR2FQUDRZUFFPTVd5bjdhSkRMakxwQUtoaGJqblo0SWNZd0NmcU9KM2xKX3VjVmxQTXEwTGpROHp1d3JaX3pFLURfVjQtcEFXT2VIclBfMVRXRE9nYXNROTU?oc=5",
      "published": "2026-12-12T17:06:00+09:00"
-    },
-    {
-     "title": "쇼핑몰마다 주소 입력할 필요 없다…카페24, 간편배송 서비스 확대 : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOURuQVR2OUE3UGZuTS1qZ2dKQnRpU0JtZ0ViRGx3YTRxckI5bXB2ZVg4bkk1YUVWMkNOOWZzdE1Uc3laNWNYQXlCbGhxdnpKal9FWWJ2ampER3dxb205Y3Q5WmFnQ2Qwam5XV3hUc18tU3hlOWd6MXdUYm5pSUZlTVNiMVVYbUE4a2R4OGZn?oc=5",
-     "published": "2026-12-12T16:58:36+09:00"
-    },
-    {
-     "title": "굽네몰, 연말 결산 할인전…닭가슴살·간편식 10종 최대 69% 할인 : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR1ZKZU5DWmtuU1hKS1QxT3VEOHhHakhOUlNsX0E5YjFXTVZCLXBnNXFselloNlBzOUoxX252Y1RpS0pVSEgyVXZYLXpLVkdVeWhiZVhtRm5FaVpSZ0J6YnVURVZsVHdxQzh0empqRklXNEVReHV3WXpfLXdEMTBhaDF0dmFWUGJodDc2ZDFn?oc=5",
-     "published": "2026-12-12T16:39:46+09:00"
-    },
-    {
-     "title": "공동현관 비번까지 '줄줄'…유통업계 고객정보 비상",
-     "source": "포쓰저널",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Ya1I5SU8xbE42a0FEQUhiMVpPUTdYcUFjTEF0Z1ZvX1pDOV9xeHN4OEhuWlByWE5Sb0c3RE0tUW9JQzNYVkxMVncwWkplZ2d3NTk4WFhVUlFlTzhNb1ZIbm5tNEk?oc=5",
-     "published": "2026-12-12T16:24:30+09:00"
-    },
-    {
-     "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTFFCa2t4QnJLWUd3UURWakJjWjdwbExoQkZsQ011NU1vVTE4T3VsZmZwLW5TTEdaTXdmVTZYVlN2Rzc0U3pucDFwTUctVWM3ZHd0VV9xaDNSdw?oc=5",
-     "published": "2026-12-12T16:20:20+09:00"
-    },
-    {
-     "title": "비효율 점포 정리하고, 가격은 초저가로…유통가 안간힘[얼어붙은 유통가③]",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aRkJ4U2szOE9oRG5yWmxRUkxTT1RDd0Uybm41UjhoLW9UX1Jfd3NnSGgtVVFRN214MXY3ZW9CQzRrSW9TbE5ueWhtNmhkQVlNcFFwSnFSN2s1Qi1SM2MxM9IBeEFVX3lxTE9ZR28yZi0ydGhESDdEZ3YzZ1VGTjRWU0VxTFNiZC1wc0VBTmZ6RnlBVXBkdHVOanJNZU42QzY3enNuQ19PYXJHNERlVnRSVFFweTQybmp4TGc0S0lVUllkUS1yNUc0d19laVp6YzVHS3J6M1BydDAtUg?oc=5",
-     "published": "2026-12-12T16:00:00+09:00"
-    },
-    {
-     "title": "공동현관 비밀번호까지…유통업계 개인정보 유출 비상",
-     "source": "미디어펜",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oRXhidVZ1T0JnRldKRW9jYU1ZMXh2dUhtYUQxbUVPYWlsdzJQRXZacl81Q1VWRmJtQjhROGVNVGRJal8tZjlxZkRrbjRnU2JqZGdEazFOSULSAVhBVV95cUxPaEV4YnVWdU9CZ0ZXSkVvY2FNWTF4dnVIbWFEMW1FT2FpbHcyUEV2WnJfNUNVVkZibUI4UThlTVRkSWpfLWY5cWZEa240Z1NiamRnRGsxTklC?oc=5",
-     "published": "2026-12-12T15:55:36+09:00"
-    },
-    {
-     "title": "풀무원 고객정보 유출…주거 보안까지 파고든다",
-     "source": "뉴스웍스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jbTJIS0lRUTRzVnQ5cUYxak44aGZCa1c0RnpDUFN3ejJHT0pjTzRUUmNUUjd2Y3p1aHpRSWZMMHNBTExRVlJVZV9KTXVaazJWb3gwQWp6M0l2cXdPQWkwUHRqcVdZWXBVc0ZBLXNmb9IBc0FVX3lxTE1XZXpxM055WmRlNThERHZUMDQzSlpTa0JiRHJoRHQ3dzF5dS1zMF9nbnZMTnRka1pySmU1Tko3UUhqVE1VWXJVNXRRUW9zV2p0VVNBTjBSR01RZDExLW50a3NVMFVMUjdPR09hLVNmZTBBR3M?oc=5",
-     "published": "2026-12-12T15:50:27+09:00"
-    },
-    {
-     "title": "CU 고객센터 문의 고객 개인정보 497건 유출",
-     "source": "비건뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnb3RveWRveFBaVXY3Z1RGSWZlNkY5RS1vV0ZxdnpkTEZkS0JtMV9yNUppb2Q2LW5JVjJySi1mbUJhbHlUc2lBWW9BR2JQRmZGa3F6Nmg3dGlkNEVVQThYb3B5ZGptUQ?oc=5",
-     "published": "2026-12-12T15:37:26+09:00"
-    },
-    {
-     "title": "유통가 덮친 개인정보 유출 사태…LF몰·롯데온·CU 이어 풀무원도 털렸다",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56V2xHV0NIdGlBM0tKbUFfTElDNW50Z0QyNkJWOUZrb29DU3R4NHVWX2hqYVBHczBWR0JxbkROalp0eXBQR2pLVUpJdFUyTVRpRHpvdjV3?oc=5",
-     "published": "2026-12-12T14:58:32+09:00"
-    },
-    {
-     "title": "편의점 CU도 뚫렸다... 고객 이름·휴대전화번호·이메일 주소 유출",
-     "source": "인사이트",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zQjZnNWhxdHROUHhvY3cxdlFkWVRvM09yMWtoeEkxRVA1Z2czanRHX0hzb0Jza2hJbzBndVExTWxYcUZ4NFRkZ01obEpydw?oc=5",
-     "published": "2026-12-12T14:21:01+09:00"
-    },
-    {
-     "title": "주식시장 변동성에 따뜻한 겨울까지…소비도 위축[얼어붙은 유통가②]",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05eHlMZkJHa0ZGRnVWdVJ6OWhkQWhWWjZVbmJBT05sQjlocFNwNHlVRzNVSk9hTWwzd0lETlEtSV9oZ0dwbmVwZjJ1bVRfdEhNaXd0blhiZklUTVZ2VVNMdtIBeEFVX3lxTE10YmZGaHZMX2wyVUZ3OTNVZjg4N19ZNDJmVXVOUkprTzBMYzhnNFh1SjIyM1VuQU45Slo3eUhCT2tqdjJreHZtQWhkZ01GbFBKeEthdXhsZ0Q1QktmeGgzTjFJVGN0elVYdV9TYmdRMjhjUzFUWmQxMg?oc=5",
-     "published": "2026-12-12T14:04:25+09:00"
     }
    ]
   }
