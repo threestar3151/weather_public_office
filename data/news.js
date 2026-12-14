@@ -1,5 +1,5 @@
 window.NEWS = {
- "updated": "2026-12-14T18:17:11+09:00",
+ "updated": "2026-12-15T03:46:09+09:00",
  "sections": [
   {
    "id": "law",
@@ -24,6 +24,18 @@ window.NEWS = {
      "published": "2026-12-14T14:34:58+09:00"
     },
     {
+     "title": "무신사·올리브영 '입점 방해' 공방…공정위 경위 파악 나서",
+     "source": "CEO저널",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sUDNYZEpsbGsybDdkVXJlYUxLTWdVQU5sbmQwME1sd1dzaUNHU0ZkVjFKYlRTUlRmeFVsSXh6QmdUZ3FZYVdiaUtaeURXenY4VW5iYWloZ2ZpdWRNWVZxRnBpdGF0ZGt2NFU00gFrQVVfeXFMTmxQM1hkSmxsazJsN2RVcmVhTEtNZ1VBTmxuZDAwTWx3V3NpQ0dTRmRWMUpiVFNSVGZ4VWxJeHpCZ1RncVlhV2JpS1p5RFd6djhVbmJhaWhnZml1ZE1ZVnFGcGl0YXRka3Y0VTQ?oc=5",
+     "published": "2026-12-14T13:09:26+09:00"
+    },
+    {
+     "title": "윌리엄 힐 카지노 - 애플망고 에어포켓",
+     "source": "oquefazercuritiba.com.br",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVhMZy1KdmZRUTlGTEtGRDRvcDktaEFBTnlGcmNJRnRQWnlUQ01La2ltcDZscWlCSU9QMkt3Tmh6UF9QZ09sVGhSeG5PNExyb24tTUk3aTIxcmFoNmNRMGZUVHF6dWZMelZpenBKeU05MzN3czFZaEdwd3pDU3kyYzJlZ0I1UEJxV2NXOVdjMWlLMXRPUnYzbXZKQW5kZ2ZRM25IWjhwTThpanQ1ZDRRaGItcDZXM2lmWnBYTENIbjFJV1V1?oc=5",
+     "published": "2026-12-14T11:32:22+09:00"
+    },
+    {
      "title": "위약금 부담에 폐업 못하는 ‘적자 가맹점’ 해법 당부",
      "source": "중소기업뉴스",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsUHE5NmMtVjRQNU5PaldQMEh6UWplcDFjZVBfUnYwcXV5UmFjOHpacWZNczVxNXhpRm5nT0xUQk41VmpmSXpmYjBNN1dvWEFOc1JTUVJ1T09pR2RTYzl5eWg0TDR2cTRocmZMaGV3?oc=5",
@@ -42,15 +54,15 @@ window.NEWS = {
      "published": "2026-12-14T07:00:00+09:00"
     },
     {
-     "title": "가맹본부 “점주 30% 동의 얻고 외부인 참여 제한해야” [38만 가맹점주 요구서]",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fQmxWOVlaVmN5NFVUV0cyZzM5MFc0cWtFVWV3NjZaVDRHYVg5N1lFbHJtSWotaGlFak9UOTYxYXFhRlo2WFZzY05VRUJlZ1JwR0V5dw?oc=5",
-     "published": "2026-12-14T06:00:00+09:00"
-    },
-    {
      "title": "납품가·판촉비도 협의 테이블로⋯본사·점주 힘의 균형 바뀐다 [38만 가맹점주 요구서]",
      "source": "이투데이",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LblFMNmFtZkxnZ29RSHBlQUk0dUg2bUdySHpaVjdSa2p6MVpCeV9LcVdFeGFfOXNSX2JDME9zOEh4Zl9faDZCay1lVmJoT2tiX005YQ?oc=5",
+     "published": "2026-12-14T06:00:00+09:00"
+    },
+    {
+     "title": "가맹본부 “점주 30% 동의 얻고 외부인 참여 제한해야” [38만 가맹점주 요구서]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fQmxWOVlaVmN5NFVUV0cyZzM5MFc0cWtFVWV3NjZaVDRHYVg5N1lFbHJtSWotaGlFak9UOTYxYXFhRlo2WFZzY05VRUJlZ1JwR0V5dw?oc=5",
      "published": "2026-12-14T06:00:00+09:00"
     },
     {
@@ -64,18 +76,6 @@ window.NEWS = {
      "source": "조선일보",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU21ReFFJdE1vY2VFMEl4cWtSdnE2bENTNVNqZEdYN1R5UlZqZWFGUmJTMVhkQUVVOF9UaFhvWng4ZUhFNlVVSWlYTTFVSVJGcXRBcDd0ZTFiSDdHQlhNdi1IZWNkQ3VwR0cwdjZGNkdBWVkxRHEzc2NTdTc3TVF2ZA?oc=5",
      "published": "2026-12-14T05:32:38+09:00"
-    },
-    {
-     "title": "MFC의 확산과 골목상권의 미래",
-     "source": "브런치",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hU0R0cFZ2UTg4QXNrX25LUV9VVEUzNUNyNVJLTlJCMGJmT1VRakMtd3U2TGU2eHBXVnl2Ry1hUEd6d3hrUmI4cWhxZ3VSdVk4OXpuU2ZMQzQ?oc=5",
-     "published": "2026-12-14T03:11:16+09:00"
-    },
-    {
-     "title": "불황 속 ‘성장ʼ 이마트…롯데마트 ‘개선ʼ·홈플러스 ‘위기ʼ [2026년 유통결산-대형마트]",
-     "source": "한국금융신문",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vRUtsaEI2RU12UjdFLUhRN1VOQVpIR0llMXl2NFlVM1hhdEpzOFUxbDdyb1U0RE9wc090Zlo5TGpDRzdNbjlZMm9qOHVnb1VLQ3NYaXdSWXduUEJWWFAyQU12dVFQTnJIRmU0bXhXWUQ2RmN4ZDdwY0ZOTQ?oc=5",
-     "published": "2026-12-14T00:00:00+09:00"
     }
    ]
   },
@@ -84,124 +84,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "GS25, '신인감독 김연경2' 팬케이크 포토카드 공개... 라인업은?",
+     "title": "CU, 연말 겨냥 독일 와인 2종 출시... 가격·특징은?",
      "source": "금강일보",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iZHRiVjlXcjBUTVZ4V0ZjUmQ4alhQbGR3T2RxVkMwMkhfRTZVU0dJNkRtQkdjTWVRN21aNjhtSXpxUmZFaFF3bjFPNzVuWGpMMTVHN1RWc0ZkNVctV3pQb2tqOHVmSG1JeGc?oc=5",
-     "published": "2026-12-14T17:58:22+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1Q0xkZWdyc3dDd1VMS3hxWUNkNi1TY3Zic0ljam9lVHBBLXZ4VlVGRHhyOFF5SnNKbDl6VDRPSlRGTXIzSGxaUlJxbHVFSlR6eDRIakxmZE1tWWhHS2s4Q090NmN0Mlp0dnc?oc=5",
+     "published": "2026-12-15T02:10:00+09:00"
     },
     {
-     "title": "토카이 테이오 “트레이너들! GS25에서 만나자”",
-     "source": "게임톡",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sbUVKS0pJSWI0RkxsaFdTakdmVXZRN1ZrU29EaU5NdF9NNHd3Ui1YWWhwQmoyMC16Q1hrdG1DeHpWaTFlQ2NzaXp1QU4xejlNOHpmQ0p0eXpYQ2d4T2VkVDlsbnlJVVpiQ2xVdg?oc=5",
-     "published": "2026-12-14T17:55:18+09:00"
+     "title": "GS25, 신선강화형 매장 매출 1조원 돌파...일반 매장보다 방문객 44.8% 많아",
+     "source": "코리아리포트",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqaHFLMUJiOFRNb29fMjdVS0FINnlKYXB3ZmYyeGJuaFFUWnY4RExpcWU1R1JZbFBGRElHZVljTnZyMDQ5SWF0RmZlVk1OR2lxRnFQd3J0M01kQ2lQbFh1bUxSMmJDZ0hPTndGNnBxeDY?oc=5",
+     "published": "2026-12-14T23:35:56+09:00"
     },
     {
-     "title": "1500원 크림빵부터 DIY 디저트까지…편의점은 왜 '디저트'에 진심일까?",
-     "source": "데일리팝",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tRnBsLXNEa3FuNHhSaGtYUHZqWWtxVkNLaEtlVlZabUQxS0VWazllVV9HWW5FQWQ3UExMLVZ5VklCVGUtTkM3VWJ1eFp6elVkNkVGNE05dUFlS0J6elg4Mzd6Qm8xVFBo?oc=5",
-     "published": "2026-12-14T17:50:00+09:00"
+     "title": "정보원, ‘GS1 Korea 유통표준코드 881 기념식’ 감사패 수상",
+     "source": "메드월드뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rV19iaUU5MVFLUWh1ampfY3RCREtScHJFR20taFhhN283VVZiTW5KTG05Ui03NVcwR3ZhZVpxUHZKNGtya1JRcDJoXzQ1VVM0alNPSDhaLXBSUVQ0SlduS0hzRUlOLTdENl9NVg?oc=5",
+     "published": "2026-12-14T22:23:05+09:00"
     },
     {
-     "title": "휘발유·경유·등유 리터당 60원 인하…정부, 석유 유통시장 점검",
-     "source": "여론과뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50MEhkdFJqTUZEY1M0RkptcmZSeWs5Z0d2dHQxRGE2YnZwbGZVUjlKVlZ2NXFnbk0yUWd3Z3EtMGNhdktibllKZTZyQ3VOWk4wN3pSTktZT2tZVEYtX2VjRVBVMnhLVXhx?oc=5",
-     "published": "2026-12-14T17:45:23+09:00"
+     "title": "CU, 연말 홈파티 '플래터 매출 7배' 늘어…안주·치즈 신제품 선봬",
+     "source": "비즈월드",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKZWtQa0dzWExuaXdDS2Z4UFBfdkJ4cGt6QnVkY2V3SDZvZlZVOEd2UkZPTVg0LURZLUZJRWRVY1hNemVoZ2lZbTBVMFJwMV9sUllaUV9wYVBOV29PeG5BZVFTR25ZempZNnc?oc=5",
+     "published": "2026-12-14T22:23:00+09:00"
     },
     {
-     "title": "차규근 “약손명가, 폐업ㆍ파산 신청한 전 가맹점주 상대 고소”",
-     "source": "로리더",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZDlvcDMtWXpiS0JuSGNLOXZucW5xWTRSU0VibzVMSzZ6WmhZVDlrcVZSRGZEY0E5QTloOFFYTVBRUXNzS2cwd0pVTTZNOEZmNk5yeXk0Y20tZzNneVZhSERzdVVoQzhPY0gxX0V30gFyQVVfeXFMTTQ4ZlRvVzlsNFF4Y3lmdGRoeVlfU0FVRWR6YVZ5ZXhZOVhBVEpEdTAzVXVuaTVVOTJsR3cxX0lDQ3hUYW9HaWtGWktZVjBfWHlWZTdhWFItd18wdWl0QmhvaWppNFdVWUVzdFlxdjZseXF3?oc=5",
-     "published": "2026-12-14T17:32:46+09:00"
+     "title": "GS25 ‘신선강화형 매장’ 연매출 1조 돌파",
+     "source": "씨원뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwMVZRQ1hWNU5BZUNwRnZYQXNTSTVjUkVqTzJtaVZJZ1dTZ0U0SE4zNEFnRGR5bGx3THI3dWluZ3Bnc0lEMFE2UFNzelBVUmc2dUFPT0JORkw1LTZVQ1k0bC1zdVB1S0E?oc=5",
+     "published": "2026-12-14T22:14:05+09:00"
     },
     {
-     "title": "쑥쑥 크는 '편의점 장보기' 매장 … GS25, 연매출 1조원 첫 달성",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YaDRERVl0X211MEpvYWxUMkMzWmNuLXNHeHNoQThYRG43WXlVWGhTYnozOGVHdXhuU2dLaC1Wanh1dTVlUkowWmZQVGg4SnlKcHBGVVhn?oc=5",
-     "published": "2026-12-14T17:16:30+09:00"
+     "title": "CU, 연말 홈파티족 겨냥 플래터 신상품 대거 출시",
+     "source": "씨원뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yRUR0ZUVIVEpYTHcyNm1xYUpUcWRobUk2VS15WmRJU2V3cWpodG12VDJMUTQ1dmUtcmxicXBIRWpnVllURS12OVBQNUk0VXNyNjVUWXYxd3Fxa0RjZmpQenNNN3NiNWs?oc=5",
+     "published": "2026-12-14T22:14:05+09:00"
     },
     {
-     "title": "CU, 안주 플래터 출시…”연말 홈파티 수요 겨냥”",
-     "source": "비즈트리뷴",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KbjZEczdCVW5mSEY5aXZDNDJ5c1gtUkpHVkdxTFduLUw4TEg5WXhfLW84eGtabUpRNlNHVVZtNHRvWUNMUnFxXzlkelZDUUZJbTAzX2lKMFRvTlJIV01sRUY1ckNnX2xKaktDakRUTm4?oc=5",
-     "published": "2026-12-14T17:13:00+09:00"
+     "title": "산업통상부, 석유 최고가격 L당 60원 인하 조기 반영 점검…정유·유통업계 연쇄 회의 개최",
+     "source": "환경방송",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EWU5jSGt1NDhUbHRsX2pzRjlSWGR6VzhSXzVHUlZmVkl0NnBwUTd3RU96RUdoS04wM1VFZ3ljcVhHY2RrMXFwVWVBREJYd1I2bjZ1MlR4MWRIbU1lVHdwSVAzdzNhODltd0xF0gFrQVVfeXFMTkRZTmNIa3U0OFRsdGxfanNGOVJYZHpXOFJfNUdSVmZWSXQ2cHBRN3dFT3pFR2hLTjAzVUVneWNxWEdjZGsxcXBVZUFEQlh3UjZuNnUyVHgxZEhtTWVUd3BJUDN3M2E4OW13TEU?oc=5",
+     "published": "2026-12-14T21:42:24+09:00"
     },
     {
-     "title": "[유통딜리버리]쿠팡ㆍ배달의민족ㆍ아성다이소ㆍCUㆍ세븐일레븐ㆍ이마트24ㆍSSG닷컴ㆍ신세계몰ㆍG마켓ㆍ무신사ㆍ11번가",
-     "source": "대한경제",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EcnpWTTlXZ28wX3BVbldVa205X2dPbURvaUlPSDlUbzNxWllzUXpwV2FQQjlSNWhnaDVOOWMyS21rbWdXdl8zZWMzei1fajBpZGptUWJRaGdvR1p3YkctMXJwd2lOOTlNY3RWMkY3RmFCU28?oc=5",
-     "published": "2026-12-14T17:12:45+09:00"
+     "title": "시선 끌고, 훔치고…역할 나눠 편의점 턴 10대 추정 2인조",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zR2pZa1U2cldrZnI2TndGWENnaFc4VExYZGktNDR2RjRsS1E4SV95TEg4RXZNcUExc1VTMUtJc1hzSC1zZjQ0dGJ0RVFpM2JzREFYMXhEQzFXY1RIWEszNdIBeEFVX3lxTFBxUFBua0pXb0FiczJ4VWZ3ZjV4RXF4MV9IUkFESnpLY3hJNHFXZkh1Z0wzNXdqUHZKMVJHcHZNQVBqOVVVSUF5S0ViV2pkNDlZVFB3RTRWbjQ4Mng3ZXpFSXFBSTU3WjNOX0RmZXVuRHlPcjFrQlY0dA?oc=5",
+     "published": "2026-12-14T21:12:59+09:00"
     },
     {
-     "title": "GS25, 신선강화형 매장 연매출 1조원 돌파",
-     "source": "비즈트리뷴",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CY21GNWRGTkU5UkVFU0xwTVQ3MDBQNzJUYkM1YkMtY3RJU0N1UF9UYTJIbTRacXF3MlBldS1GdWNpZDFReGs4Q1VGVXl0UG5XQ0pzTklHZGZ0N29rZm1ndzI5dTNaY3Z6MDk3SEFRVlo?oc=5",
-     "published": "2026-12-14T17:11:50+09:00"
+     "title": "해남 화산파출소, 연말연시 대비 여성 1인 운영 편의점 방범진단 실시",
+     "source": "일간투데이",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZaExkcjFqNEFRU2wxeFk0ZU85a1BKZUNMeWFwWXR1Y3h2eDdDd3owSk5INTFHUG41dWZXNkVVTXdkT24zdVpsVGh5SVJQc0tzODIzR09PMUhVYngyeVFfMjVDZEdSQzlyN0I0?oc=5",
+     "published": "2026-12-14T20:37:53+09:00"
     },
     {
-     "title": "[신상품] CU '피스타치오 머랭롤' 외",
-     "source": "서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wVFBrTjUwYVVtNUVHbXQzWkVDMFhXdE9VN3RrWU4tQk9uaTl3Tko4MThLNmxMR1lJRGJKcFVYZ2Q2cmk3YVlaVU5PZ29BWDM3T1AtaGY3c2lVaFluY3N4d2FIVk5HYnc5b0E?oc=5",
-     "published": "2026-12-14T16:55:00+09:00"
+     "title": "GS25 ‘신선강화형 매장’ 올해 연 매출 1조원 돌파",
+     "source": "경향신문",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01QTV5Nlg4YTlvUnBPWmVkSXI1LVdfV1Y3Wkp2WTdZUWwtMFVRcDBUSk5SeDY4ckhkemtRZlZtYzBuLU4xUlFuVWtmWUY1NUoxckgtV1c4SU1wdw?oc=5",
+     "published": "2026-12-14T20:35:00+09:00"
     },
     {
-     "title": "[Weekly 편의점] CU·GS25·세븐일레븐·이마트24",
-     "source": "오늘경제",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1weDVtVWVnNEh1TWVXcHZuMGloaDNKSjFMSTVNWF9PNGxlTU9ELURVQVR0MzZWOFZRNEU4MW1Kc2RqenBjUFRfRUdrMkZWX0N5dkJQdGw0dUxWQko5Q1VlMFU3NDdoLXp6dTlQMXBWd0hUSFk?oc=5",
-     "published": "2026-12-14T16:54:10+09:00"
+     "title": "GS25, 신선강화형 매장 올해 매출 1조원 돌파… 내년까지 1500개점 이상 목표",
+     "source": "S저널",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xODgzSlB0M3BLLXFrYktqd014MmNLYUZrZHVKTDBJX3lGQ0JrY0VvWE1pYnh3LWRKVl81WkZWZWpZTUFiWkZELWNIZEdEWjhUV0FZUnZ5TE84TDZ4RDlYaUkwUXdYUjhHY1JlNkxn?oc=5",
+     "published": "2026-12-14T20:20:48+09:00"
     },
     {
-     "title": "고객정보 줄줄이 새는 유통업계…보안 투자도 기업별 '온도차'",
-     "source": "뉴스포스트",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycnQ2bGRWZHJieVhYNElHVGNGalphYXNGZFBaTzNNamJ1VHBUUDl3WTBLSGhjQ19sSHVLZXVGbU51VFZzcVhlZ0tvbWM3TjV2RlM4QWRiSnROaHN3TXl4Ty11Y0ZtenVh?oc=5",
-     "published": "2026-12-14T16:51:23+09:00"
+     "title": "엘리멘타, 실버 팰리스 PC방 11곳·CU까지 넓힌다…오프라인으로 한국 이용자 공략",
+     "source": "위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZnhJN3NZQndXMXMza1NiTjJXaE9BbFd6NUJMX1lyNmk5bHF1OUVISXFWcFRzQThtcWpCaUNhdHNiclpQRVdXd3BpS2t5RmQ1RGZhNGVB?oc=5",
+     "published": "2026-12-14T20:05:00+09:00"
     },
     {
-     "title": "이동의즐거움, '디지몬 이즐카드' 출시…연말 기념 프로모션 진행",
-     "source": "컨슈머타임스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jUzh2NDlfQ0ExZ3o3bDhmMGdFTWgxcmdXQ2Jzb1g0TnNrdHR4aWcxZWljZUtSb25PcF9hajZoS2FGZ0kxaF9CT3VEc1hoeUxCZ0Y2aHBSNlF3ZUtzQWFTaWx5WWRoZlFZQUE?oc=5",
-     "published": "2026-12-14T16:50:04+09:00"
+     "title": "“연말 모임은 집에서”···CU, 홈파티용 ‘안주 플래터’ 출시",
+     "source": "이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13bmFzdC1hbWRNYWFMNFdRT19FSV9vMDNvcU1ua3NqYjgzNy0zRnFyOUd3aXVoTVZSZ3ZMTWk1M1NNc2gwTHlZaDJGTmwtWXFOQm1Hc1lYQy1uT014OTM2c2wxUUl4OGFHNmN3anYzMjnSAXRBVV95cUxPcTVJcUNrN2xacWVMSEVjZUVjMUdYWWdCQWIzNXB6UXFDZUV6LUUyUG85dFVhTnN4ZHh0WVo3QUZnNGgwMnFMZnVwUUpwVlBBX0ZwZnhjMWxlbm1ObUZGY21pclN0Z3hhczhBcFRlY2d1QlRXag?oc=5",
+     "published": "2026-12-14T20:05:00+09:00"
     },
     {
-     "title": "세븐일레븐 ‘하정우 마키키 와인 팝업스토어’ 운영·글로벌 디저트 고객 감사제 진행",
-     "source": "여성소비자신문",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBd2RhdTBYdlBlLXBFSFZzbG9CVndqRnRhU01uRUdfb08xZTJhQ21YMk11dkNKc01IR2syMkV2OXBwQ0N2VC13M2ZSVzZvZlZYaTlENmpjbG9IQmQ5VldJUjRUSU1rblE?oc=5",
-     "published": "2026-12-14T16:49:03+09:00"
+     "title": "정부, 석유 최고가격 L당 60원 인하…주유소 판매가격 반영 점검",
+     "source": "대한일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NaFZybGlTYjRLVmNXOF9fSi16NV9Fb0k1b1ZoLTZhYnVxOFRPYWVDbEpvSlZlODRFak9XMUE0LUhIa3JWWXdleG40X1VXcllHbjkxWnVqSGZDc1VvVnlmQmtmNWZlVU84Z3NQU0Jqaw?oc=5",
+     "published": "2026-12-14T19:47:41+09:00"
     },
     {
-     "title": "새벽배송 막힌 대형마트···규제 완화 논의 국회서 또 제자리",
-     "source": "서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0elM2UWl3UkFkYXFVUEJJZk1SYWlHUFNjRUUxTjhwYjZXQlU0OE1INGpZTl9wLUdDd3k3MmtfQ0tlQUpNVHdhR014RXV1MWItTTVEUEVJTmtIcWtVM29WTUtjSk9mU2xTc0E?oc=5",
-     "published": "2026-12-14T16:39:59+09:00"
+     "title": "중학생 2인 1조로 편의점 담배 훔쳐",
+     "source": "부산경남대표방송 KNN 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCeU95YXRWaDQ2eDN3azBVRlI4Vy1Mb3IwWjQ4YTR1dnROUV9hNVF1OVVTVHhNM3NzNmlmQmRsWDJpODdaQWV0OE5FSEpTcEJyb0t5Mg?oc=5",
+     "published": "2026-12-14T19:38:00+09:00"
     },
     {
-     "title": "CU·GS25·세븐일레븐···크리스마스 케이크로 연말 수요 공략",
-     "source": "폴리뉴스 Polinews",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsSnhPYXp6b3VqcTcwR21XZ1JkTkxKOTJFTnlXNW10b1R4ZERkSEM1WDJISUZISWc1S3F5QTR0a1VZY1VDR29ld2R3UWNRemVjR2g4MmtreWs5TkdHSTJoc1JLLUhVNlpvYVl0eWtB?oc=5",
-     "published": "2026-12-14T16:38:32+09:00"
+     "title": "GS25, 신선강화형 매장 매출 1조… 근거리 장보기족 공략 적중",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aV0g2U3FrVXBXLV9kR3IxSmhCMUMwaDMtUWJHRHBwdFRZc25YOHIzemlzcnFEcnNKTDJIZ0M2VmJqUk1JYUNTWUtsazNxOTR5bmhrT2k1X210dw?oc=5",
+     "published": "2026-12-14T18:53:52+09:00"
     },
     {
-     "title": "공연 예매, GS25 콜라보... 한국 공습하는 '우마무스메'",
-     "source": "게임플",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vRTdwMHo1VlBWNGxGSWoyd2M1d1I4VEFucTJfS0dVTzR5T0k4OVVkUU9LYUo0V1dwZ1pxaVgwOHoyN2xaUDRVNGdWUS1lN0wyVVJBWU5MYUVCVFkyX0Z6RmZjWlRHdE4zLTF6Sw?oc=5",
-     "published": "2026-12-14T16:37:59+09:00"
+     "title": "세븐일레븐 성수동에 와인 팝업…하정우 신상품 선봬",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMNkJQb0lpeUpSdG55X1JWb3k0QXo4NjUwYS1zS21VajVFVzJ5eFo0aWRhdk1DRjlCeEZrUW1tUEpkMTFMZGFaQl8xOA?oc=5",
+     "published": "2026-12-14T18:40:42+09:00"
     },
     {
-     "title": "장보기도 편의점에서… GS25 신선강화 매장 연 매출 1조 돌파",
-     "source": "한국일보",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIVHF2dEFiSk9FOHJuRVhLUExVenc3T2hzaU12OVlyRVl0WTJzMmYzeDNhU1dzZGM1Q0RZSGt6U1ZOZzJQZG1KdEdOMEpTX09SN0VRRDEzUFFKOXVBOHptV0VxVU1KSE83WVdmMjAtSDBTc0nSAXNBVV95cUxQSFRxdnRBYkpPRThybkVYS1BMVXp3N09oc2lNdjlZckVZdFkyczJmM3gzYVNXc2RjNUNEWUhrelNWTmcyUGRtSnRHTjBKU19PUjdFUUQxM1BRSjl1QTh6bVdFcVVNSkhPN1lXZjIwLUgwU3NJ?oc=5",
-     "published": "2026-12-14T16:35:00+09:00"
+     "title": "[MD라이프] GS25, ‘신선강화형 매장’ 연매출 1조원 돌파…내년 1500점 확대",
+     "source": "마이데일리",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aMS04NEtqVUhEN0d2VVZtaFB0VFNseGlrb1BzRno1N0w4UG5UVjNnS0xkWXJfZFNPcDR6WmVUNlJtN1Q0Z0g1TFpxMmNFS3hQZmQ5bVpVd3JJNHcxV1VrUg?oc=5",
+     "published": "2026-12-14T18:13:35+09:00"
     },
     {
-     "title": "[2026 유통 결산①] 같은 간판, 다른 연말…두 갈래로 갈린 홈플러스",
-     "source": "프라임경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aExwYjBLQVVRRHFWRzRpb29aWTEwbVBIVXpia1F2ZFMxUFFaX0QxUC0xc2JTaXAyX0R2YnpDR25vTy1Qckd1SnkxZWtXZnp0WGtZZER2cld6a09uUmRtOEY5aWhXZlRUUkRXTA?oc=5",
-     "published": "2026-12-14T16:32:48+09:00"
+     "title": "GS25, 신선강화형 매장 연매출 1조원 돌파…점포 경쟁력 높인다",
+     "source": "미래경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oY1ozYXctNjNxSTZmaDNObmpkeldYWGMydnpMdkVhLWJoNDJGQ3ZvdHREWkxMMWd6Y3BheEViWGFON0NRelNfTVdYeXVCVkZzOC1wU3o1c3VUNDRYaGJwVkNaYWlFNHpiY1F0Rw?oc=5",
+     "published": "2026-12-14T18:09:31+09:00"
     },
     {
-     "title": "딸기도 장식도 싹 뺀 ‘민둥산’ 케이크…고물가에 초라해진 日 성탄절",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1MTXlNNW5tcllOTGpNRkpjYVlCY3BvUzJUeEVHUWZtcmI0NUh4ejJkUVlORU9OQUx6Y0JJNVFPT2JvQ2U3UWc?oc=5",
-     "published": "2026-12-14T16:18:37+09:00"
+     "title": "산업부, 정유업계에 석유 최고가격 인하분 신속 반영 당부",
+     "source": "세계비즈",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Oc25MUWpLb0FPYmZsZXo2VDE4TTlGUVNKUkRROXpmei1RYWJULWozUjdhRldHR0JpSlRvc2ZCVG9NTTRFTFA4bVlUR29ZcUFJTndCSDRlRkZxeWtG?oc=5",
+     "published": "2026-12-14T18:02:00+09:00"
     }
    ]
   }
