@@ -1,21 +1,81 @@
 window.NEWS = {
- "updated": "2026-12-17T10:40:02+09:00",
+ "updated": "2026-12-17T18:24:38+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
-     "title": "[설 자리 잃는 대형마트/①]새벽배송도 막혔다…온라인에 내주는 유통 주도권",
-     "source": "비즈니스플러스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MN0pzWHV1U2dDYTRzS00tTmNVcmZRa2tDdlF3UzRyLVJUUFVPWURmWUVTdllVaENyWDhBc1lDVG5lRjFQSEFRR3F1WGRRVnEtbHFLRkVaOENUVDNuMm5VYndlcTdSYXAwdi11dTdn?oc=5",
-     "published": "2026-12-17T08:28:55+09:00"
+     "title": "소상공인이 만드는 사회적 가치 연 971조 원… 소진공 “동네 가게가 곧 삶의 인프라”",
+     "source": "아이러브PC방",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtZGRrUkNQQXBRanVJcHVWMXRrZGRyNnRucHYyZkxtMjNIdG41bDZDVGxZdHpfWmw3MS1wMVJ4T1JpM2VuYl9fRjJnYXBnRmFYVlJ0N3U5eC1xQXJNUzlncXp4RTY2bGcxZ0ZHNmg4RQ?oc=5",
+     "published": "2026-12-17T15:52:53+09:00"
     },
     {
-     "title": "무신사·올리브영 '뷰티 대전' 격화…내용증명에서 공정위 면담까지",
-     "source": "www.ppss.kr",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CWll1dExkaFhUdnFJVTBSMDQtWmxjSy03TGtDd1Z4bDBWM1pwbFpkek1uaUVNSW15SnQ0TFJqWXFPU1JjUW5wZW01TGdONnotV2dxbmZrWjZWeDE4T1dSX2RSekY?oc=5",
-     "published": "2026-12-17T08:22:58+09:00"
+     "title": "[돋보기] 연말 ‘가맹사업법 개정’…가맹점 키우는 맘스터치의 상생 방정식",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IU1N3Um5BRTN3dEFhV3NiQ0VvMm9lQW1BdVB2WjBpa2l0VTJIdXZmOXliREQtRTU0dnlJRlZqbnBmQjZjTTVIdWZOV3F1YUZyalowVHhHM3lXTDNUVWNsTVdrOGFEOFFQM3RxMQ?oc=5",
+     "published": "2026-12-17T15:37:50+09:00"
+    },
+    {
+     "title": "공정위, 올리브영 ‘무신사 입점 방해’ 의혹 검토…추가 조사 근거 미확보",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yaVRhY1dLNkI1QlRBY0FLOW13RVhzLWNHLTdfd3VVaDNTQ0tCbFU0UjBlcjFmYks4a3pqdk05NVAyOWp3ZVRkLWJWZ2k4cDFBNlMzQw?oc=5",
+     "published": "2026-12-17T15:35:00+09:00"
+    },
+    {
+     "title": "올리브영 ‘무신사 입점 방해’ 의혹…공정위, 별도 조사 단서 못 찾아",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdENvaVJXUDdNcnRldUl6UnZrRXF4TENXQmg2Nzdla3VsY055UWRid09LaTFKNnZOMHhqVHdSbVRYaEE0NHo4V2g3d3NyaXRLa0JJeHlvWC1VTHZwbXpNaWo4RmVmQ29iNzBoRW15RGdtX1Zfc28xT3VobWdGSmh1aA?oc=5",
+     "published": "2026-12-17T14:49:33+09:00"
+    },
+    {
+     "title": "롯데홈쇼핑 본계약서 코디 대금 줄여…업체 '비용 떠안아'",
+     "source": "자본시장뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNU5HaXVVd3I5a1EzaEJWb2ZzakhBUTlkRE1PbUcwbW5PYjZOUl9GYW53bG9kTnRyZUZJWnJLaFV0WEdiTmFzNUd5a1UteThIdjVJc3hfNUthYVRrM1NpcTZtRGJRU2hB?oc=5",
+     "published": "2026-12-17T13:45:00+09:00"
+    },
+    {
+     "title": "1만원대 치즈 플래터·40% 와인 할인… 편의점 ‘스몰 럭셔리’ vs 백화점 한파",
+     "source": "이뉴스코리아",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wSWRqeTZlQ2hIYV9FYWxNUUhFTXRhbkJZOWlQNXdVT2cydWUxSnVVSUY5cDBVS2FheWlDVmhMME9zcFBHcE1FejJUd2t3NFk?oc=5",
+     "published": "2026-12-17T12:47:00+09:00"
+    },
+    {
+     "title": "[단독] 공정위, 공차코리아 ‘면죄부’ 줬다가 돌연 추가 검증 왜?",
+     "source": "센트럴경제",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3cGlaaWVvRktFSnNiN1JSWkF6bE1YWE5DeTZnbEZHUVdMcDk2MUxkTUpqUnl3dzhpbVE0SUFFV3puMmtBclp4cXpaZ1lENW0zMGpULTdfUXNTdmVlbTNoZDRpUDhvWWfSAWpBVV95cUxNY1E5MEVETU1pWEVJZ2dhM2tTLXg3cmgtbGswY0JiM0k3bmNOcHdrNVluem14aUx0ZkpfSU9SUFdKcFhhUDFlQWZaZW1PM1d4WUo0OEdza293S2x1X3JVZ0QxWGxSNmVsaHZR?oc=5",
+     "published": "2026-12-17T12:46:08+09:00"
+    },
+    {
+     "title": "올해만 공정위 조사 2차례 받은 올리브영…쿠팡부터 무신사까지 '입점 방해 논란' 재조명",
+     "source": "테크M",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84VWVDWkNad09RR2Z0MEhEa1Y0R24zVHQwV3RlNm1LYlhEU0tsYkNKOVZtbXItOVFSdGRqUnRNclVpajBucjZOR0hvY1Q2V3FMSXVKSmRHUlhmRDBZVHF0bTRXWEllUdIBakFVX3lxTE5uTDY4bGthM0pVcmZ6TjJJWC12RmM2SmtFTU5wSko2N2dmMEdCSG85YjdNSjhMeDNtenRjTURMR2JkSFNwNEZJNHhSX3F3VHFCa2ZmdUxEbVJDYU9ZRzZVSHNaNW51aUF2blE?oc=5",
+     "published": "2026-12-17T12:41:38+09:00"
+    },
+    {
+     "title": "매일 1시간 일찍 퇴근 vs 월급 10% 인상…직장인 70%는 ‘이것’ 택했다",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wN3dNeHhaQ1ZkMUFubkh1VTlFaEJiTkpWNEFTQzNuZHpSUU1oSWh4MFRwQkI2NjhIek9ocEVydFhwVWF4bmVZay16OG81dldpalHSAVNBVV95cUxPT3NkT0hvX2JHVjhES3pocWp6eGEzVWw3SFQxb2k3Tnh4SEZqVkhyeEF3U2ROc1lZZjduMGNQZXNDZmlGY2d4b0pqLVVRWEJoelFWUQ?oc=5",
+     "published": "2026-12-17T11:26:10+09:00"
+    },
+    {
+     "title": "올리브영·무신사 입점 공방 일단락…공정위, 추가 조사 안 한다",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95MVUxVnFWNDZyMDlsZ2djcVNydWdtblkxNzBZSThfMUw2RFZrN3pOd1ZFbkhWRXFObFo3aVBHLUNWcW51QzJCQXVFTFcxQ2ZhTzdHcFJjOTg5dGx6M05MYTZ0ZzdKd2NsY2cyRm16OVU?oc=5",
+     "published": "2026-12-17T10:48:21+09:00"
+    },
+    {
+     "title": "새벽배송 야간근무 제한한다",
+     "source": "중소기업신문",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NV0VtdWlkVW5zN3lxSlBBYVFuRk5OdkFhVVV2eGdQM0I0bkk2MU1qS0pzWHEzdkN1QUx4UmlDMmFMYjI0MEtILXBRNEwxa1hXWXlESzM5UjFmZTVwRWtSVVFvbEk4alZVakpndkZn?oc=5",
+     "published": "2026-12-17T10:25:40+09:00"
+    },
+    {
+     "title": "[설 자리 잃는 대형마트/①]새벽배송도 막혔다…온라인에 내주는 유통 주도권",
+     "source": "비즈니스플러스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XTUVWNDNlSEs3Zlo3bFIweEhnM1lmVEtiZS1KNmVFTlFPZ0RESkhVdV9kT2NhUVVSQ1l4OEs5bDQ2RWgwNnc2WUJEZk5FSGF2WlF6RVVjemlNcUJyRks2WjRGS2dwN3hkSFY2azI0OA?oc=5",
+     "published": "2026-12-17T08:28:55+09:00"
     },
     {
      "title": "경기도, 상수도 관리업무 평가 결과 6개 우수 시군 선정",
@@ -64,66 +124,6 @@ window.NEWS = {
      "source": "폴리뉴스 Polinews",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hamxXUXNyZTc5NG1fWm05UnVtemZVbEczQTNoekdHb2lNUW96T19WRFE3a2xNXzRYUGNNRzl2SXJHbE1vMVVidDMxTUwzaW5KWDJvSzFsWnRtXzc3YWtXWHY2NGZ2c3QxcWtjcmV3?oc=5",
      "published": "2026-12-16T21:50:28+09:00"
-    },
-    {
-     "title": "프랜차이즈 본사에게 뉴 노멀이란?",
-     "source": "브런치",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40T2ZzUG1WcEZkRk9iVjJxUUU1bW5XN2NNWVk3QkwwNHhMbFYwbTFLSHhPdld3SlByZjFTLXo2eGhqelYyazZuVUZSVzh3WEZzQXc?oc=5",
-     "published": "2026-12-16T19:59:44+09:00"
-    },
-    {
-     "title": "최두현 가맹거래사, 전국가맹점주협의회 자문위원 위촉…가맹사업 공정거래 질서 확립 나서",
-     "source": "녹색경제신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVC1QMFJJWDVXT1M4Z3hZTFR5R253RzY1akRrTXpWNlp1eGZ0ZUVuaTd4Zk1GWmU5VXNhUkZaaktENHhRdkJkclBldUxCLWktWm1JbDhwNDVmVTBCcE1fMGY0c2FpcFlE?oc=5",
-     "published": "2026-12-16T17:31:48+09:00"
-    },
-    {
-     "title": "이선정 CJ올리브영 대표, 수수료 업계 평균 2배에 공정위 또 조사",
-     "source": "CEO저널",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yWjdsWDlVS1VkR2poQ2pXQmVzUVliYmJsdnBLRHc4enM1bzRmOVlSUmlNZVJ3UnVZM29Id3FULWFCZEN6TFVYSTFPM1VpbmhqX3dobmR4LWhjbk5SSEJaa0FZVkUwNzTSAWtBVV95cUxOT2dLV25JZFY5cnEzVWduRDh3WXZkYWRibksyWUVPazNENlpONGlsLUJxVUJZWTBjWklBemJPNU5uZ3ZHcndMaTZYVEpxNHFlZkRDSElLd3J6akpLQ3RZNUVpWVQ0M2F3anB4WQ?oc=5",
-     "published": "2026-12-16T17:25:00+09:00"
-    },
-    {
-     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 19일(토) 대형마트 영업하나?",
-     "source": "한국강사신문",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhSWxqQUFrVzY3cXc3eGh5VGFQUkp1OVRadTJDalNqZjFPblNfdnotVXVFcjFnYkdKcG84ZngzTUxfTWQ2bTJIQUlOZEd0RlBZcDg5eDU0V0Y3NUhxZVFhRXhVVG1VLWhLNm9hb0xsVUo?oc=5",
-     "published": "2026-12-16T16:53:47+09:00"
-    },
-    {
-     "title": "가맹점주 단체협의권 시행 코앞…본사·점주 '온도차'",
-     "source": "뉴스토마토",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsaFJ0S2JMTHJyWUlFZGNiMnIwUXoyMXRMWk5WUkN5dW4yQV94eWx4aGJxN1pObWhFem9CUVRBYktRYzFDX2xreGVMQWtmZ1lqY2VXZm5xY0pJRmE1LXJIOA?oc=5",
-     "published": "2026-12-16T16:41:13+09:00"
-    },
-    {
-     "title": "탑마트 경산 출점에 골목상권 반발…반복되는 갈등, 상생 해법은",
-     "source": "매일신문",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02eW1teWZXM3g0RHZNTWd4aDVCTlNiblo4dzZKX2Ftd2pZbF9zeXZZWmsyaTVONm14UnI0dEplVnpPaHp1V2VCU2dLc21wZzB6LWhqcWIwWDlGeDl6eXdoZ0ln?oc=5",
-     "published": "2026-12-16T16:32:53+09:00"
-    },
-    {
-     "title": "배달앱에 올라탄 SSM 4사…장보기 주도권 경쟁 본격화",
-     "source": "스포츠한국",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1veFRwdUdoZGc3TWdpUkx1SnpndVh2MGw4WG1wV3JRSjZNczBnSnBxR1ZRSmQ4ZjVfeUR5MGViWkpxTFdMYk1jMjJrRDM5N052ODBKLTdMVHFpTGxVLU1qYzVYVFEycm8xNk5fV2k5UmvSAXRBVV95cUxPM2pLQk1WeUNhNUItZDM5RHp5cGRhQXR6UUtTZlFPaXJPNFJMZmRQODBiTFF1Q194UWJReWdYdmdDZ0xSYmlkRi16aFJwWDVoaVZ0ZFE3dnBIajZCWjNzU3p6U1hhdjl4NTlRMGxKVUE3SjlOZQ?oc=5",
-     "published": "2026-12-16T15:52:11+09:00"
-    },
-    {
-     "title": "캐나다 | 아마존 캐나다 물류 노동자 시급 1달러 인상",
-     "source": "밴쿠버 중앙일보",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmw3LWRVMjJHOHdiM3Z1MEN0ZmUtNk1LdlZ0NTBmekEzc2xGV1RiNE1yRnpwVERwZWQwYkpIdUVUUWNVaWlLTDZKaWZSN21DQlR5RnRuZnZ0R3ZvRThNV3dQRXIwWVF2d0paMEpnNVZkYkdOQXBSLV9MdzFvTHFoX3h2dnY?oc=5",
-     "published": "2026-12-16T15:33:45+09:00"
-    },
-    {
-     "title": "식자재마트는 확장, 이커머스는 독주...해 넘기는 대형마트 규제 완화",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQ1dDY3dxU2U3bEl1WGpQZEdjTzdzQy13UFVBNThHWHZDVXQ1YmloTVlXSW5RT0ZBNzVXTEFmLUVUZXlBYWl5SXl4TGVOZlY1bW50V25wRkJMdmI1N2JtX3NoajFGTmRQLXfSAW9BVV95cUxPbzd3ekdUdDRMQUVPbS1ONlJsZnI2Tk0tRklkZkFQRUYyelVFSWdIX1hvUXMtdERoZG0xLTBIRE9EMk5LS2tZT1Z0V1dlVy13WkFsdDBEZlozeFlKaTRJTlc1eVhNYl9sbTl1RVlBdWc?oc=5",
-     "published": "2026-12-16T15:12:26+09:00"
-    },
-    {
-     "title": "평택시, '2026년 행복정원 우수 조성지' 현장 점검",
-     "source": "와이뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxY3hFelo2UDJvNk9LRVdjQ2RLcGFMUzFBd3hWRzR5VVpPeTRubXcxcG9qQTZzQ1FTMzFRdVlGbi1UbmkwVW5CaVFfSjVTS09WU2poeXIwbERnS2otb2pXQk93NA?oc=5",
-     "published": "2026-12-16T12:30:14+09:00"
     }
    ]
   },
@@ -132,124 +132,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "KB국민카드 바로할인 14만명 돌파…GS25 전 품목 20% 할인",
-     "source": "뉴스퀘스트",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LRFRaamZ5NzZBeThXUW1kdkFoOHNuaEZzTHIxVzU2eVc3MEgtUHBLdnUzQUpzQVAxOEdLR3hiY2pVdG1sdk9WaHVxRmsxTUt5YzZfN0plV0dURklkME9MS2lUUzBFWUdxQi1RR21IVQ?oc=5",
-     "published": "2026-12-17T10:31:39+09:00"
+     "title": "KB국민카드 '바로할인' 5개월 만에 14만명…GS25 전 품목 20% 할인",
+     "source": "시사매거진",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96X2JFbTdwWFNPRktsQXhkX2tmOC0yZG5DQXV0WlkxTTZnWmtDOU5MMjFMSkgyYXEtMkVUOFV2ZGJXcFAtTkU0aFV3QWw2QVBqakhXY1pOOC13eXVuSzVQbHpR?oc=5",
+     "published": "2026-12-17T18:10:29+09:00"
     },
     {
-     "title": "KB국민카드, 바로할인 가입자 14만 명 돌파…GS25 전품목 할인 행사 진행",
-     "source": "스페셜타임스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2Vy1KRFotR3BMU1Vpak0xeHJIbktZVGlUODE2S0E2VDZOVHRWN1B2Y08zWm9MTGRDTjJ4Xzl5azJkU1RVTllwaGc2eVh6Y0xnMUVxRXgzek03RS1ldE5hNkFlMTFKT2hya1ZlTjB4RF8yUQ?oc=5",
-     "published": "2026-12-17T10:31:12+09:00"
+     "title": "명품 매출 30% 늘 때 500원 우유도 불티…양극화 더 심해진다",
+     "source": "서울경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1X053Umh0eTZ4WHJ2VjBFcTdLeTh2Y0RpZnJxYlViZnpoVHhyX0lLRXp6YnZ0Q2JwN2EwUDBFQkYzNU50OGt0Rko4bWxhWkNqekHSAVNBVV95cUxPeUI5THFGb01yRU5aN0dnV0hqUlRhUWNqZlRRalgzTUUtSDRDeUJka2NLSTZiWE9TWi1BbkUzTGhiMktrT19zQWttNXJmSzlDYS04bw?oc=5",
+     "published": "2026-12-17T18:05:06+09:00"
     },
     {
-     "title": "KB국민카드, ‘바로할인’ 14만 명 돌파 기념 GS25 전 품목 20% 할인",
-     "source": "비즈중앙",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yNUMzSEZYejRxZlh6Q1pLR1Z1NF81eWloOXcyM3ZvUzNsV1htaTE3UExhT3Blei04c3JaSnhuSXg1S3JtVm5ILW8yRmh5ZHNZbHl0bXNYdmU1MFF0VE9kRG1jaG9nWGhUOVlEZWlxcTk?oc=5",
-     "published": "2026-12-17T10:30:56+09:00"
+     "title": "신세계 강남점 첫 4조…정유경의 ‘에루샤·식품관’ 통했다",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FcTBrQlBfbWd5WFVobDhzcnpKaE92MnB4WmRSMUpoUDJsSTlWVFdQb2RJcUNZakJIYmFEZzY1dFYyODJNa2cwSmE2ZGo1OWF3Tm1QTWx5VENXRVlsWjdHb1d1cUVra1ljTzh5Y253?oc=5",
+     "published": "2026-12-17T18:00:59+09:00"
     },
     {
-     "title": "“라면 먹으러 오세요”…지자체의 고독사 예방 실험",
-     "source": "이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzJjVkpCajh2cGZ5QXpaX3ZMZVZ6SWtDLVNnWi1LZFNWeGN4NENVWHhfMWg3Q2VrbmZ1WGRzdXd2WHpLaXlKTmxXaFlVcmJ5OV81SU1kbkpYcHAwZnhGTEI1RzFFTzZkYTJreGJmTWZfNnAtak04Z2ZBdUVMZlM1bA?oc=5",
-     "published": "2026-12-17T10:30:03+09:00"
+     "title": "KB국민카드, '바로할인' 가입 고객 14만명 돌파...GS25 전품목 20% 할인 행사 진행",
+     "source": "위키리크스한국",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nTHJwNDNKeTJQdy1HeE1OLTVXU0hGd3ZsYmdWZlNrZ2k3WHVhZE1sa3F3Tkkyek0xaW5nUkxNY2pBU3lmMnQ3ZERodkRkSkdIYjAzUEhZSktPa2R5Yjd0QlIwelZOZTdfQlhMVEFfa3A?oc=5",
+     "published": "2026-12-17T17:58:35+09:00"
     },
     {
-     "title": "“다치면 약국으로, 무서우면 편의점으로”…용인, 온 마을이 아이를 키운다",
-     "source": "용인신문",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hb1A1SV9nQVNFSU5Eelo1M0JkUGtlWlM2MXY3WWZQSTJ2elZESE9zQ3QtcmQ1TGFCel9qUnduQ0N0WkZQSmc0eG5QdWpIVUlvQmhlZ05Cd0JZQ2E4anFSME5WVW0?oc=5",
-     "published": "2026-12-17T10:25:51+09:00"
+     "title": "“편의점도 AI 비서가 검색·주문”…BGF리테일, 글로벌 AI 표준 ‘포피’ 합류",
+     "source": "마이데일리",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QeTgxSGRBX1g4VVZUZFo1d2RXbmZSaTJnM01kTmtOMm1EMk5TWjlZMmtpWGhJS3NkbUxkMkdoQkItZHh6endTSkQ1R1JNUTFPY0xQUHdYZmlFX21jeVZfSA?oc=5",
+     "published": "2026-12-17T17:56:53+09:00"
     },
     {
-     "title": "현대카드, 일상 소비가 여행·공연으로 이어진다…NOL과 여가 특화 카드 2종 공개",
-     "source": "이코노미사이언스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZRERJbXNsaFVHUWRCblJ1bFJQZnZBQnVLQW5KRHoxRHZHVVczLXhkZjNjdW5GWHlrUzBlTzhLUkswWE5lLXBRbFY2M041NTRJR1c5cDVYUlB4ZFRuR1p2Nmw0Mm1RUjR3Zm05QzU5VQ?oc=5",
-     "published": "2026-12-17T10:21:49+09:00"
+     "title": "외식 물가에 예약난까지… 시니어 연말 모임, 집에서 즐기는 ‘홈 미식’ 뜬다",
+     "source": "뉴시니어",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zdGhBSURVbTJZazYwbDVoSWsyVjVybElyR2F6ZzRBeE50Tk5ZQ2d1Um5kVXRNb2hJZ3pLdFlvVlFXcFhsb0k2d2haQjM0eE05eWloUE1JWmx0YWFsamNCbWlPOA?oc=5",
+     "published": "2026-12-17T17:53:18+09:00"
     },
     {
-     "title": "CU, 외국인 고객 4000만명 돌파…매출 전년比 50%↑",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TcFdiTmpYdmJZZXFSd1A5WjcwQ1p1RWhJUDdJbjUzV2Q2dkphMlN4c0dlMnhCcUhXd1dHa3hTMk1hbTJpZXZ3MTdya0xxQQ?oc=5",
-     "published": "2026-12-17T10:20:59+09:00"
+     "title": "KB국민카드, '바로할인' 14만 돌파…GS25 20% 할인",
+     "source": "뉴스락",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySHVydkE5a01FTm45TmU3dlhfRjRWQlVPLXgwTkJoeTJIcHFwWVVrdWQ0TjgxRGhrTnJ2TXRibXVjRVNTR2dVS0NSRWFVRFowREQ4TEhiWmMtNDVaNEg4a3EyaW1FMVRWMGh1bA?oc=5",
+     "published": "2026-12-17T17:43:56+09:00"
     },
     {
-     "title": "KB국민카드, GS25 전 품목 20% 할인 진행",
-     "source": "경인매일",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PUWN1QUs4dUpsUTVic3podHE3UlpTVVJNVE9pUzhVVFZrM0UtTzJwN0JNbUtmd1FzNWFZblJ5TThQcUd2SnhORmZJd0paX2xrN2tYalc1WlFsOGtoTlhJTEdoTEtReXdF?oc=5",
-     "published": "2026-12-17T10:19:14+09:00"
+     "title": "배달앱·편의점에서 쌓은 포인트로 여행 간다 : 현대카드, NOL 특화카드 2종 공개",
+     "source": "Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBucndKakYtWThnZGlGWXRJWlVuc3BLdnFZZkx0STF4TTYzaVRzM01FM1lEQ0dKckJoMFFB?oc=5",
+     "published": "2026-12-17T17:43:24+09:00"
     },
     {
-     "title": "KB국민카드, GS25 전 품목 20% 할인",
-     "source": "PRESS9",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kYl9SWVQ3WmxheVdlNXlPYjNFNkZocDFkMTJvaXZBTUxWSHpQQmgyTnducEJKUGh6Q2NqMVdPLUtRODM5T21mTTdDTlVYUUpLTXd1bkcwNDZNeDBuWS1rSVJHRm9WUQ?oc=5",
-     "published": "2026-12-17T10:15:52+09:00"
+     "title": "현대인들 없으면 안되는 건데…GS25가 새해부터 가격 낮춘다는 '이것' 정체",
+     "source": "위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wcmhPRk1saWlGMDhrTnBqU21TbEs2VjViSG5ueXcyTXpfcWVjdmhRNVZrc0JGa0QxVDRtRG1jVFI3TDUwSXg5Q1QzZTFuOFZkU0ZPZkx3?oc=5",
+     "published": "2026-12-17T17:36:00+09:00"
     },
     {
-     "title": "페이퍼아트로 표현한 비빔밥⋯ 세븐일레븐, ‘비빔밥 AI 광고제’ 시상식 개최",
-     "source": "브릿지경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WV2tCc0R1eWJ1NFBPX1FqOW9sRVVyRDZrdDRGS3NuRzJmVDhzbGRKVGhyQTJVOEpiazNiVVc4MHA5UmZfcUhaN01RRndRc0ZUMFNtbHAzdVZRUQ?oc=5",
-     "published": "2026-12-17T10:15:00+09:00"
+     "title": "30분 낮잠도, 5000원 편의점 한 끼도 ‘잘 쓴 공강’이다",
+     "source": "시빅뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOeWRBZjVsVEFQUzJvUS13WC1nUTFEQmo5T0pUcFNCb3p2RExOZVQ3Y0lCaFMxdjBwOUQ1UU0yWTBTOFJBMFNKcjN6T0RBLVFfaThxSVFuSkZYb1FqUWlNcmJUSFg2bWVsVXdr?oc=5",
+     "published": "2026-12-17T17:34:46+09:00"
     },
     {
-     "title": "KB국민카드 '바로할인' 14만 돌파…GS25 전품목 20% 쏜다",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hZ2pEUGw2YW9mR3FkMVRIREZTWHNMYjN4SlowbTFaS2N3aWdNSURUNmtHbUVmUXFiQjFSS21GX09iZzFYOVc2LWdETDRKSWxLSDZVQzVqUTF5eWJPajlnMGd4Q08?oc=5",
-     "published": "2026-12-17T10:09:58+09:00"
+     "title": "지방 편의점 외국인 특수…부산 매출 두 배로 '껑충'",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQ0xlVnkxU19zUEdrbTlxQVV0M2ZRNF82bmFsRzQyaXBiM3UtaDZGWXdjZ1p6YU1yeFdscnFZR3JDcXVNRkN1R2EwcVF0Tm9Kb28yeHo0Y2N3UQ?oc=5",
+     "published": "2026-12-17T17:34:30+09:00"
     },
     {
-     "title": "CU 외국인 고객 결제 4000만건 돌파…매출도 50% 증가",
-     "source": "뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xTllzVUw4dkduRjgwM24xM2pUWU04Z29EWExCMlBKM3JIbTV3bm5Sb2Rpa2pyRkNRZVNnWHFXZUtKWGRMbkMxUmJJeDdsQVJpMzRsc1JCQTZHQVdsZXc?oc=5",
-     "published": "2026-12-17T10:08:00+09:00"
+     "title": "\"5명 중 1명, 고령인구\"…식품·유통업계, 본업 연계 시니어 일자리 확대",
+     "source": "굿모닝경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51RWQ5eGhYMTF2ZlR4YWc4Qkh5VUtzbGlYc1lnUWZpWDRSTXYtSkg4d3R5R05ZYkZwVGNJdHVPdVVaVzJPZ1R5NWs3RVJGakRrWEwzOENmajZMOTFzU29hOWhJV2s5Yi1mMWwxTQ?oc=5",
+     "published": "2026-12-17T17:26:17+09:00"
     },
     {
-     "title": "[유통포커스] 프리미엄 장보기부터 1000원 생활용품까지…SSG닷컴, 초저가 시장 공략",
-     "source": "뉴시안",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NVWQ0ano1SlVfRnFtOXdORlU0YmQ1MkJ2QXBrbDJXR20zaEFOY19PWXZyYWJsWHFVbnpPbHR5amlXcmpOV0psN2FwZzN1Sk5hRmhwMExrcE1XcjZ0ZTRuT1JULUU0NEFZYTRoVw?oc=5",
-     "published": "2026-12-17T10:07:43+09:00"
+     "title": "경계선지능 청년 속도 맞춘 '달팽이상사'... 편의점 16곳서 일경험",
+     "source": "느린인뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmeE96VmhwWXk0RUh1b2NSSDAyNjZ0MEsxcnAwdHR5VWpvYzVIWlRXVWw0TWE1MmJMR0lZVEcwMm5Ca0l3RnFOamJRWWFkZlVBUWJxSWtMXy1zOEt0RkxwU3A1MnRpSFU4eksxaFlzVlFhQQ?oc=5",
+     "published": "2026-12-17T17:23:12+09:00"
     },
     {
-     "title": "세븐일레븐, '비빔밥 AI 광고제' 시상식 개최…K-간편식 알린다",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOeVVfSVZRUzZUTWtaSUxKZVY2OXQ3TkhZZE5pUVctZ1JhMlFCRWFVNnFyTGdlY1M0czZONHY0UVl0V1oyMWZaSW95ekRwZw?oc=5",
-     "published": "2026-12-17T10:06:59+09:00"
+     "title": "CU보은삼승점, 경로당에 검은콩두유 100박스 기탁",
+     "source": "보은신문",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mbnBXcmhpRXNuTWozWHNHV2FaQ18tRHFzaW40UWYyM0hFTG85aWFXM1hidE1iaHlYdXk2M2s0Z3B1LVA4YjhGdWY3X2lDNW1MbV9VbUpIVTgzM2FyYXRiU0xnQ0pFUQ?oc=5",
+     "published": "2026-12-17T17:22:03+09:00"
     },
     {
-     "title": "CU, 외국인 결제 4000만건 돌파...매출 50.3% 증가",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yTVpSeDJiRHR4blpPeXU3ZGtSVng2SmllcV9nUUtReldObkFVV2kzUnVTcjJmVGpZMzhDRi11SW9uUUZxMDJGTmtKRU9PZVdrYzY0UFl1WkYySmtzb000aUE4REswSHIxZlHSAW9BVV95cUxOOEZBc3RyeWVNeUVGR1ViUWVjVjlDWHBqc2V4OUp3VG9oV0xHYU5aQ2lNV3g4dUdRTnRHdFZlT3M4aFhhbFphZ1pWVVZ6RTVjS3Q2VkJVTHNhY0FQb2EwN2ptS2lyV1JsdUZlaHpEQXc?oc=5",
-     "published": "2026-12-17T10:01:48+09:00"
+     "title": "CU, 외국인 매출 역대 최대…\"미국 고객 매출 전년 대비 179% 늘어\"",
+     "source": "뉴스포스트",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vd2ZOY3BkQWFoX05qNk9WTXlDTlFBUEMtV1RRZlR2Sml0SVpHZjdZQUdwUkVTaWxaeEFDV09TcVEtT2VubGJRN3lqMWFuemxwVUJfbnFHbDhETFFzMWNGd1VQUFZWZThf?oc=5",
+     "published": "2026-12-17T17:12:57+09:00"
     },
     {
-     "title": "CU 외국인 매출 50.3% 증가…역대 최대",
-     "source": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41cllqdEd4elJmdzRHazk3aElSQ04xUXBYWFFZRUFRNlY1YmVpRWh5MG1nRmhkY0RfcEhoS1ZPR3ZtTlFaV0dQUER2MA?oc=5",
-     "published": "2026-12-17T10:00:40+09:00"
+     "title": "점포에 상품까지 줄인 세븐일레븐...흑자 유지할까",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13bUdJSzVkTmJTUEhoWjZNT3J6Q1lIT3d3STB5M1NzaWhJYktIbnRBLU52blNNNC1JYTZnWWdnU00xa1N6emF4ZHd1bmZ6VzBtMy1GZkp3?oc=5",
+     "published": "2026-12-17T16:59:13+09:00"
     },
     {
-     "title": "쇼핑부터 결제까지 파고드는 AI 에이전트…유통·카드업계 지각변동 예고",
-     "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91dkcwTzQ2Wi1NY0FCMG5EOVAwYi1HZDBMMlRLTnF3WHFkbDIzRkFKX1h4Wl96dDZtWVhWTmlXX2ZhTUd2YzdLemJUTDdmVzVzQ1dNYlRVYjJzZ9IBWEFVX3lxTE80TWh4NGMzOUZTcW96QjhnY1JyWDFPV2phaFBnc0gyTXpKVkRPNExfbHBDcTkyZlBYRmxJT19RdUlMMHgxSjBvQVhzRVBXelRBWkllYW45cUk?oc=5",
-     "published": "2026-12-17T10:00:00+09:00"
+     "title": "바나나우유·두쫀쿠에 빠진 외국인⋯CU, 외국인 매출 50.3%↑",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85UG5ITmxrdTNIdWR3ZWNiejg1Rkx0NUxkRXd1c3M0ZHhkOHFCZy1YaG9zVmtqQnJkQ0Z0ak1jNTU2Tk9Rc25hMzdvQU5ybEV5QUd1Rw?oc=5",
+     "published": "2026-12-17T16:54:00+09:00"
     },
     {
-     "title": "백화점 연말 실적 경쟁 본격화···핵심 점포 중심으로 투자 재편",
-     "source": "서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FZ0RnV1ozYUhhZDN1NGppQUxCU1VHd3R6bUNCMm5JaW85V1pyLVk4WERTQ1JGWW5GX205Wmhvb3hnZEZFQktkUTF5RVU5aWxPUXF4OHJWWU9zd3ZyX2JxMGRoZU0yREc0Mmc?oc=5",
-     "published": "2026-12-17T10:00:00+09:00"
+     "title": "인생아구찜, ‘2026 우수프랜차이즈’ 1등급·3년 연속 선정",
+     "source": "서울경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkdTJkQWtQdjhiSU9UZTQ2dVIydHJUVTlzN2p3VU1SRHlPbjZTT21Ud2RsOFZjQ3V1X28xTGhTdW9aSEEzY1BIMEhxbi0zN0JSemFVcEdyWktTNWh5ZHVWSE1pT0k?oc=5",
+     "published": "2026-12-17T16:34:57+09:00"
     },
     {
-     "title": "CU, 외국인 고객 결제 4000만건 돌파…매출 50.3% 증가",
-     "source": "중앙이코노미뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fVzRWQWdmdWF4dkw1YVoxOHkxNnhMcTBNUEpWSGJkSUgwVjAxOFZqVmEzQ2MxcWVjQ2t1SEhBZ2Z3M282SDdOZTdtSTR1RFJ4RDUyMHIzT3pmU3VhZ05BUDlHTzZyNm80TkhjcjRPbk5sQQ?oc=5",
-     "published": "2026-12-17T10:00:00+09:00"
+     "title": "KB국민카드, '바로할인' 가입자 14만명 돌파…GS25 전 품목 20% 할인",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRC1yTmtVMFNCOVBaUHYzYjYxUks2S2ppR0FocVJjbjRUZ25pRTZ1R1RqbHktemV2aVRnbWZ0WnhxYWk1SGlJOUZIXzRxZ0hlN1MxUWhIWTM4YVgt?oc=5",
+     "published": "2026-12-17T16:27:00+09:00"
     },
     {
-     "title": "세븐일레븐, AI 광고제로 비빔밥 알린다 … 고객 참여형 마케팅 확대",
-     "source": "워크투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SYUdudHltYVFtcTYtY0pLV2lwUHU1RnFNVmNGT1FoTDBOa01kbzNHUnJ1UG5BLXNJUVV4aDVCVDVXUS1vckl4WTZIOUNnOVpCbWxqVFR6Tmh1N0hUU19lVTJ1TkJteFlCbXNLRA?oc=5",
-     "published": "2026-12-17T09:57:19+09:00"
+     "title": "KB국민카드 '바로할인' 쓰면 GS25 전 품목 20% 할인",
+     "source": "브레이크뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9xUGVBVVVuc1VId2ZzTWhvYkhiRjdaVW84ZGphMndzalo4Qmt5WHZqMm0wZnl2ZmR0R2Z6X25IUnIzdw?oc=5",
+     "published": "2026-12-17T16:27:00+09:00"
     }
    ]
   }
