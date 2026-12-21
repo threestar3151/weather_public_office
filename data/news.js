@@ -1,10 +1,52 @@
 window.NEWS = {
- "updated": "2026-12-20T18:07:06+09:00",
+ "updated": "2026-12-21T09:03:40+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
+    {
+     "title": "[기업 DNA 대해부] 무신사 ② '10조 IPO' 문턱서 멈춘 시계···'라펠·직매입·보안' 세 겹의 숙제",
+     "source": "스마트비즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6Um14R1l2QS1XajNwMk5mZHIzLWhhWmh2LTg5ZFdySjVZRlNiWmRPU3NKWER5U2xISkRLTXE3bldjaGo2SWdrVUdmNDExWXdFNGI0aDNSOUQ0aUNKaUg3c0pWeDdPU0RvZTRndQ?oc=5",
+     "published": "2026-12-21T08:00:00+09:00"
+    },
+    {
+     "title": "[2026 결산] 외국인에 웃은 백화점, 홈플러스에 흔들린 대형마트",
+     "source": "데일리한국",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rVmJHa3l1RHVwOTlfQk1FQnNmLXZWVHlfRUZSMjRKX0tMdU9ndm00RGNUNXhCa2liMXRGc0oxbGdxNXBER2s5Y3NHWDlhSkgzeUlYZE85THZ3bkFsel9VWFFSRDVQZUhqUmZsY3d5d9IBc0FVX3lxTE4zVHdjYWF6T0hiUUctZEdxdWZ0emZHZHhCbUlMTnRBTzA5RE9WRjJsbU10T2M0TjB6ZXh5OWpJQVQ2eXp2bFY2UUdLWXZXbU53ZGxRRFBqaVZxQ2lIdjd6TjNDQUNYS0JIOGJKM0RkZDNBTGs?oc=5",
+     "published": "2026-12-21T06:00:00+09:00"
+    },
+    {
+     "title": "시행령도 없이 설명회 연 공정위…가맹본부 ‘전전긍긍’",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlRwVWE2TjA0b1ZnZUlKMkVYcjlNcC0xNnBpVlJXenhnblBibUJZS2hEbnhVSHMzZ1JhNlhiZk1Sd2xMRlZoelhUS19EdlVKZkRWSnY1Z2hneF90UW1DT1JhQy00WFVlSXIzUmJVZkdkQkxaelhyLXFiM1pXUG9hdg?oc=5",
+     "published": "2026-12-21T05:10:12+09:00"
+    },
+    {
+     "title": "[사설] 국회 정쟁 탓 '시나리오 경영' 언제까지",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50QzFIUGZZbl9LMDhtLW9iUW85SnBDcHN5dW1LQUtCamQtWGxKQVpZajVWRFZleU5LVDZ3THhSc0w2d2ZsUjQ5RW9zdkFXVktjVVp3ckNIN3cwNUgtaVZSd0VNNHBpUUotdnRB?oc=5",
+     "published": "2026-12-21T04:00:00+09:00"
+    },
+    {
+     "title": "\"동네 슈퍼인데 의무휴업\" 매달 -1000만원...SSM 사장님의 눈물",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90eGozMmZDOXhuYk1ld1EzZ1RmbzJua2lXOE9vNmdmcDZBRVNGREw5U21iU0F1Q2pMRUZ2TTV5RUpRRm9COURKXzVtUzJrVml1aG9hbzh4UjFLdjh3VDZiWXI5eFNBbEdvR0HSAW9BVV95cUxNRlNvSTFGdHJ4VF95dGtidHRHanFiQnlvYXFyaGhyMGFLNlp3R0lhejhRQjB4cjlDYURvRFVwdXVyc2Y4RUxVM211NUE3MmlUcnZSVWtfNi1ESmhkZ0NYVE03NFVXTVZKSkstUmF2anM?oc=5",
+     "published": "2026-12-21T01:44:52+09:00"
+    },
+    {
+     "title": "청년 취준생·치킨집 사장님·급발진 피해자도 '입법 지연' 희생양",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yMGlqUy1sYXNpSk9manBUUC1sNy0yY0NLVTBQY0QzeV9Sb1c2RHNxQkt2VWFmNHJMSVQ2WFdtZ00tRHhTcmdxSk95OFVOaG9uTG9jN0JfUUtDa05yUmVOTXJaUWY4Nmd2b3E2StIBckFVX3lxTE5SbXBjcWdvQk1Vd2hYTHF1OU9pOUxmOFFmRmJxOHZaWnpPWWJTa0IwOG1oT3dQZm5YS3ZacGtRM3l6azlIdF83dXpxRENhOHhDZW82WWp2QWVyS1NGQ0NkZE11QjJzM2xUR2tqbDZ0cWxoZw?oc=5",
+     "published": "2026-12-21T00:56:49+09:00"
+    },
+    {
+     "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xYWlYenBjTXFhTVI4QS1wSm9LZzZzQmtRZU9NbVFMYXp0cWJLNW04d1lfcjZGUGpRXzZRdTZ6NjJtd2FlZHM1eVpSdGtiREtZQmVRQnBJUWdNdw?oc=5",
+     "published": "2026-12-20T21:23:14+09:00"
+    },
     {
      "title": "기분 좋게 산 케이크 기프티콘…매장에선 \"2000원 더 내세요\" 왜?",
      "source": "머니투데이",
@@ -25,69 +67,15 @@ window.NEWS = {
     },
     {
      "title": "오늘(20일) 이마트 롯데마트 등 대형마트 문 열까?",
-     "source": "국제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oRWlHV3R1WGhKSlRSLXNNelM4dUQ4NFZfWTJUVU0zejlTOXB0b2dkZ3VTbHhQQ0xXRFE2bXA5VXpiUUhhWjVlZm9NT1pxRFNPTmhVWFliYk9WSmdqRUNabmFGTi15VU16N0FnWW5n?oc=5",
-     "published": "2026-12-20T10:06:47+09:00"
+     "source": "갤러리",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVVNEUzJ5UDNPN2FGSHFBTFM1Z20zWHBvSjBfclE2SldmcXRiMU1FUFNMYkVXTmF4Z0NfcWNCdU9nT0JMTFowNU5XdmFZQTcxZklQS3hCVjZTaGlJY3hmbkxYSGcxOUxKbEhxN2hSU3hOcEVW?oc=5",
+     "published": "2026-12-20T10:06:49+09:00"
     },
     {
      "title": "액상형 전자담배서 유사니코틴 검출 반년…정부 관리 대책 해 넘기나",
      "source": "마이데일리",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vdDJoZmx5OFU1OHdrcVB0ME15eEFvVjVFV3hvTEhJMF8tOExKU0NqcXBielJ2cWg2Wl9QajJnY1dPZDFqM21QUVMxYUdRQTdveVFmN0lNWmhnOF9MMFJxaw?oc=5",
      "published": "2026-12-20T10:00:00+09:00"
-    },
-    {
-     "title": "정진욱 민주당 의원 “탈세금액만 16조… 전자담배 앞에서 국가 기능 정지”",
-     "source": "주간조선",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYmZ2UkczRENUcXMyZUpsa1dzcmtueERySEQ2ZkNZT1Y0RVFJYkNCNUN3SjFub241Z0Q5M3JfVGFVVW1xTUt2THcxa1M4WlJjRnp0M2M5OFkzZFd5RWRZalJnY29fVmp2czEw?oc=5",
-     "published": "2026-12-20T09:00:00+09:00"
-    },
-    {
-     "title": "[초점] '유통공룡' 올리브영의 두 얼굴···시장 지배력 어디까지",
-     "source": "서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12TWR1dzBCTjB2S2ZvM2hzLXF5LVloWGJMRlg2OTAwSDN5Q0E3NzRRN2pUT096NV9vN21IdHdoNHQxS1ZNX2VqcWJjaE9Dd0Vid1E1NjU3VkRXZ3lfMXlrOWlxV0IzLXJMZ2c?oc=5",
-     "published": "2026-12-20T08:00:00+09:00"
-    },
-    {
-     "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(20일) 문 여나",
-     "source": "싱글리스트",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZWJIclA3NWtWOERiazRleV9XWEd5eVRUVGFDWmgxd2RFYUp4QzgxX3h3LU44NmNGY3dCSnM4MEh4eWs3WUdNYlRETzYyeXdZTE9sOXBBaWtoOV9LWjlfU1UtRUxjdw?oc=5",
-     "published": "2026-12-20T07:13:57+09:00"
-    },
-    {
-     "title": "청년 취준생·치킨집 사장님·급발진 피해자도 '입법 지연' 희생양",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yMGlqUy1sYXNpSk9manBUUC1sNy0yY0NLVTBQY0QzeV9Sb1c2RHNxQkt2VWFmNHJMSVQ2WFdtZ00tRHhTcmdxSk95OFVOaG9uTG9jN0JfUUtDa05yUmVOTXJaUWY4Nmd2b3E2StIBckFVX3lxTE5SbXBjcWdvQk1Vd2hYTHF1OU9pOUxmOFFmRmJxOHZaWnpPWWJTa0IwOG1oT3dQZm5YS3ZacGtRM3l6azlIdF83dXpxRENhOHhDZW82WWp2QWVyS1NGQ0NkZE11QjJzM2xUR2tqbDZ0cWxoZw?oc=5",
-     "published": "2026-12-20T06:30:00+09:00"
-    },
-    {
-     "title": "\"동네 슈퍼인데 의무휴업\" 매달 -1000만원...SSM 사장님의 눈물",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90eGozMmZDOXhuYk1ld1EzZ1RmbzJua2lXOE9vNmdmcDZBRVNGREw5U21iU0F1Q2pMRUZ2TTV5RUpRRm9COURKXzVtUzJrVml1aG9hbzh4UjFLdjh3VDZiWXI5eFNBbEdvR0HSAW9BVV95cUxNRlNvSTFGdHJ4VF95dGtidHRHanFiQnlvYXFyaGhyMGFLNlp3R0lhejhRQjB4cjlDYURvRFVwdXVyc2Y4RUxVM211NUE3MmlUcnZSVWtfNi1ESmhkZ0NYVE03NFVXTVZKSkstUmF2anM?oc=5",
-     "published": "2026-12-20T06:00:00+09:00"
-    },
-    {
-     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 20일(일) 대형마트 영업하나?",
-     "source": "한국강사신문",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQ3R0S1NUUGFLd3JoQ0RjdjREaU1NNkVmVGk3ZTlfcTB4U3VUNEhFdW5TMUF6NGM0N1dkZ2ZldXo2dzJWVFgxbWI0cUNYbzFjMHg4SHBOOVJCZVF2b0V1Zmc5SW9zbGdfT21zMFRYVjg?oc=5",
-     "published": "2026-12-20T05:57:00+09:00"
-    },
-    {
-     "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '설 선물 준비'",
-     "source": "bnt뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kdlhyWEJfSnBCaFluQ2h2VlFSNUF2OWFHTnlnWm5FR2RVN19LN2hRcDZncGRkbTRHLWk0WEJMa2lIblNERUNYZEx5TkpVSmpmZzZoU2h3eW0xbms5VTVmZjBhQk0?oc=5",
-     "published": "2026-12-20T00:01:03+09:00"
-    },
-    {
-     "title": "대규모유통업자 상품대금 지급기한, 직매입 60일·특약매입 40일을 넘기면 받을 수 있는 지연이자",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41ZENiT0dEMTh0Mk54QVFOUzVaTzhidGg2RWZwNXU4aGVESG9WVUhzQkthb0hrY3VXNHFnREo0SGpyeElQQjVTd0dFT25DQ3c?oc=5",
-     "published": "2026-12-19T21:40:53+09:00"
-    },
-    {
-     "title": "군인 단톡방 음란물 유포, 군사법원과 일반법원은 적용 죄명이 가른다",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCbFNhaktXQkNSYmZDb2FkZUg4cVVCUGVwaEJZT3duc09kRkNKeEFuYk1jTmk1RXFKZ0locnJLdE5CYXJtY0VqNUJCdGZsX28?oc=5",
-     "published": "2026-12-19T20:14:31+09:00"
     }
    ]
   },
@@ -96,124 +84,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "[ 2026년 12월 21일(월) 프랜차이즈 뉴스 ] : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdmlHN2dRQUp3Q0c0YmhNNHhlMzFCSDhjYVIyWjBuemJfa0JBVXR4YWZRdm1STkt5TDM2azJkOXJUMFpKb2lwRFF5N0ZBbXBOck5NUGc5NXkzb2JNbFpvNnNWUHBLSmc0cklPam1yT0VrNEoxaWRUQWg3QkFqWUttVGVCVGhjbGM5R0ZmbVV3?oc=5",
-     "published": "2026-12-20T18:02:58+09:00"
+     "title": "호텔신라, 사옥 건너편 주차장도 부속토지 인정…추가 과세 3천219만원 취소",
+     "source": "청년일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnRkg1ZG40VmwwZ0E0aGRGcTZHVnFrM0dmYk85YkVNTExjZFhwcXA5SDRjcVpqUnBDTTJ2SWVqUzlsVFpxYnc4ZEY3dWNUZE4yLVdXYWpjcDQzRkk0UFpySm5oSElQeE5nb2c?oc=5",
+     "published": "2026-12-21T09:00:31+09:00"
     },
     {
-     "title": "'한 장에 190만원' 난리더니…포켓몬 카드 '이상 신호' 포착",
-     "source": "블루밍비트",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10VWo2VGNfTjFLckc3NGlfSlhFUHktbFpIWUhRdGlyaTUtTkUwNk1fQ1ZieEdiN3pPTWtfaF9aZTRoTlpzLWRXUk5lYldzUW9v?oc=5",
-     "published": "2026-12-20T17:48:09+09:00"
+     "title": "[스마트컨슈머] 크리스마스 시즌 인기 상품 혜택 강화 세븐일레븐·버거킹·듀먼",
+     "source": "한국정경신문",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80c18zVEtfeVRoM3EtTUlxRWFrY0stR1kzUXJyUlVFRDRsX3VkRVprTjVaX0VSbllsNmx2Z0NkcjNWeW1UNk04OTZVRjhyUkk0QVE?oc=5",
+     "published": "2026-12-21T08:59:23+09:00"
     },
     {
-     "title": "'한 팩에 2만원대'…비싸서 못 먹는다던 '겨울 별미' 반전",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BZnB2d1VkYWFjbWE1ZFR6dzNpSVJiVURtMDZ6eEpibFV1MlVsMVBhTU41SjZyODNEalI3OWdaemRoeTg1VzF0bWFVS3R2ZUhrN1FuUDdoQjhRQQ?oc=5",
-     "published": "2026-12-20T17:41:18+09:00"
+     "title": "60세 넘어 편의점 배달원으로…GS리테일 시니어 일자리 확대",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91SkJQVnh3SXBVcDlQWkQ2aUFDZHRvdXFlSFBDNF9jVjh3TnJlNkNuR1pmVGExMTk4YkwwaG8weTRaS2dlWUh0THdMWFBzNHhzWFFXQk54YXF5LVpYZ1dOQw?oc=5",
+     "published": "2026-12-21T08:55:11+09:00"
     },
     {
-     "title": "롯데마트 임직원 끝전 기부금…취약계층 250가구에 난방키트",
-     "source": "자본시장뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mWTVqX3FjSEx1RTZRcTN2b1VoNWMtWUdVcmQtWEpVQ2Y4MGctWjVpTVJUTkdtMnJWVmIzNFFwWGNraktuak9LQ3BhdlVGS0ZmTkl1OFBEN1dPYmkwMXdCNFI2OC0wSWZT?oc=5",
-     "published": "2026-12-20T17:30:00+09:00"
+     "title": "'편치족' 잡는다…세븐일레븐, 31일까지 치킨 1마리 8900원",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSEtxMGtIOHJPQVlnVjlDSmVSOUdTM2Vra1YtQkYtS3VrbWYwWlR6blpSVVAyR0tfQmZSYUdlSXlyVTBQWlo3WHJfNXlLcmJLYkQ3ek43Nms1T1lxbWVUNw?oc=5",
+     "published": "2026-12-21T08:53:16+09:00"
     },
     {
-     "title": "샤넬지갑, 日보다 면세점이 싸…환율하락에 내국인 수요 회복",
-     "source": "싱글리스트",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45Nk1KZy1uRUYyY0pPLUlLc1N6OEkxdU8xSlZHendiVUdJTnFPTFhkR3JGa3JEZ2VvYjgzUG0tMEtmdDktYU8yTi1UTEg4Q3lCbnBrMnZWbEdvMWxXQ2ZKMk44SjR1QQ?oc=5",
-     "published": "2026-12-20T17:21:56+09:00"
+     "title": "동네 배달 나선 어르신들…GS리테일 ‘시니어 우친’ 30만건 돌파",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWkVhZ1AwQUJHYnZ1c3pkZkFWWDUwN09IRldjSm10Y2hVWHBJa3VMS29YQWg2NVlhQWc1cTZiWGRUVkZFZVJ1ZkI2RmdJelhrOVRTY0E4bnVLR0d6R3FpNE8yaW0xRzJpSUNzYTllVnJ4YXgxRE5SaXpSMUZoODJXSw?oc=5",
+     "published": "2026-12-21T08:49:54+09:00"
     },
     {
-     "title": "고물가 속 ‘알뜰 소비’로 눈 돌려…중고 시장 ‘북적’",
-     "source": "대전일보",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zaFR6WER1dlNhVVBacU0xaXpmT202UHlua0Q3R0Z6NWRCdVBmd2hKLXpqN25DMG5oZ2cyLVZFQXk4QmYybWpISjJPd0ptdXF3LU8tQk9Xal8tNS1CeVpSdkl1V1NJLURLYzdnZ2tnb9IBc0FVX3lxTE9jd0trTFB0ZTRDRDNxTjNfYms1TkppaE1TTjYyak1qN243NUVVZVpidV8tbE5ET1hxejRidTdnaUJGaUVOR1dULTc4SWNQMkhBTmFOeTM4ZzcwU2Q0ZWZMRVNGYjhscjVMVHVTSzk2TGVublU?oc=5",
-     "published": "2026-12-20T17:18:00+09:00"
+     "title": "광화문점 문 닫은 스타벅스, 세종문화회관 옥상에 새 둥지",
+     "source": "Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFFRUUpvbW8wNWFicDAyZVZld2lESEFpTko5R0NpZEtleTYtcEV6RjN2ODQ1MnRFWi1WVnBUMU1hTlVsZ0JGVHlxaFdseW9rbWNXSG53Yl9FQVg5Ukt0Z3BDckppNk1feGItN19RZ1BZdlJxaExJYmZvSF80YnFZbktvUW5ud9IBmgFBVV95cUxQVzhXZU5kLVhnenRhdkVsWDJGdVYzUFMzUTdBdWFETXZEUVpUN0pJM3VhMGZ0VmsxMU5HaVFlLU00ZW5remdERzhNandEMEttY3lPQzQzM3NUSEpIeXNUY1dTZ3U4QTNqTGxDUDVCQVVyY3k4M2lrRjRwRzE5bmxSZ2JkU2dEN3ZsdXZZeTBONUNXam5CRXlPeG5R?oc=5",
+     "published": "2026-12-21T08:46:00+09:00"
     },
     {
-     "title": "그냥드림사업 전국 최우수기관 선정",
-     "source": "안산뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTUWNFaHlOdUM5LTl1NEJlOFllNnVoUEJyRkVtREpDd2R4NVJnb1lEa2g0R1ZyOFQ0TDFrSGpHZjBuSDRsUmhCX3BDaS1RaWFPYVZkZ180dV9hdUFUcThMUmFsOWFyZnFhNTZrNg?oc=5",
-     "published": "2026-12-20T17:16:32+09:00"
+     "title": "배달 대신 편의점 치킨…세븐일레븐, 크리스마스 '편치족' 잡는다",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YOEV2a1lidmlwMHZGZmRmLTJVZmNyWVI2Nk5GdVpvVnVPdG1QN09GZ2xaUlJfeHJSTGJCdUE5MTAtbWVCTkNBWnpyZnZqVk81bWhIUWNwclBBUW9wN2g2dNIBeEFVX3lxTE42eGlwb0QyalNDN2JxbVlfR19KdERVdGVSd2o5aktycDVUUURJa3NXZVBJcDk4QnQzT1FBVzZ0N1RXb2kyNGFYU0VPclYtVGZrQmlOUS1YS00zVFlkMm1hUnVZNTNkNGs1Z3k5LU9RYUY3OGVrTjNVRQ?oc=5",
+     "published": "2026-12-21T08:40:37+09:00"
     },
     {
-     "title": "[2026결산/유통] 매장 밖으로 번진 유통 전쟁…AI 시대, 누가 고객을 잡을까",
-     "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TUwzRGctQkhQRWprRWZWM0g5dUluOFM1aVRRQ2FkdEs4OVc5MDQwWFhpMFBtMExYMS04Z20zNTNTeVZKZWxTcERuRC0wdl80dHJtSFNKY0J2czQ4c1VOd0hRZWU?oc=5",
-     "published": "2026-12-20T17:00:00+09:00"
-    },
-    {
-     "title": "뉴질랜드 소매업계 사이버 공격 확산",
-     "source": "위클리코리아",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUzBHOGpIMmZPVEd1Wl95NVdhY3FLX3pEamEteTdaYVJnTmdvS0U2YjlwRkdmMzdOcnNpN09fSTV0aXE4MjIxc2EwdE84LW9ETkFnYTRsX1E4OEhjNUlXby1lc05EU0d0TTF6WEhuSDE5VnpKX2dkSl9SV2Fmb0YzeUtHZzF4ZHNsZTNwdkNmeWs3VkRZSEV3UV83VTNoTWhwcEViSXJPQV9iUUQwbUtiZGdGNG5Gd09kcDZfQWw0LWVBNlFvbzd1TFVPMzU5WGd1ci13bWdjblpZa1FUUmVEZkM1cmJSTS1fT2M0dGlPcXBNYXlyNXFsM2M3SmRfYkVQemdvag?oc=5",
-     "published": "2026-12-20T16:51:05+09:00"
-    },
-    {
-     "title": "세븐일레븐 로스카츠산도 매출 1위…구매자 61%가 남성",
-     "source": "자본시장뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zc2dnN0s0Um1UUDJsX2N6RFpHZDRpdThPSVNDOG5tLVJReGQ3TDNjY0R1RFpmY0N2RmYwczlIOURuVUIxeXBPVGFRUlJJZUU1LUpMX3N0cDFPN1R5RkRoa3ByME4zZHBX?oc=5",
-     "published": "2026-12-20T16:30:00+09:00"
-    },
-    {
-     "title": "GS25, 유튜버 협업 '떡볶퀸' 시리즈 누적 판매량 150만개 돌파",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9feUhLNk1JNXFycWVPOEs1YWtOZk1jeVVLVUVwZ21vTkNxOHJjWEdPOFAwV2szNXRrN3FxTTRpOFhRREJPYXNpWXBLbTdQRXFSMDgzejY5WUJ5YnhO?oc=5",
-     "published": "2026-12-20T16:28:00+09:00"
-    },
-    {
-     "title": "CU, 리센느 협업 상품 800만개 판매…먹거리 14종 추가 출시",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wdWJmTGZJZHVlWHdtTTJSWUdBYkR5eGNqRXk5cThaZ0EzOV9TYmktNFY1bWZPWHpQazdDYWdCTDIyZ2ZqRXI3X0VaNklDZG9pRG12YlBwM3l5MUhS?oc=5",
-     "published": "2026-12-20T16:02:00+09:00"
-    },
-    {
-     "title": "CU, 리센느 협업 상품 14종 추가…'800만개 판매' 흥행 잇는다",
-     "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmSUJ4M1gtdm5FWDFxMTdfTEVyT0RBc2NTX2FiaGFlaXBzUUhzVmtzWDEzbTd3UWg3S3l6RzBUQlJNT3BtUldOM01PVQ?oc=5",
-     "published": "2026-12-20T16:00:39+09:00"
-    },
-    {
-     "title": "기분 좋게 산 케이크 기프티콘…매장에선 \"2000원 더 내세요\" 왜?",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DSHVZTUR6NXFYdVI4aFFud2FDRWl1YmoxSVcwQ3JyRHZYelkzVUFfYlhHeDg4dXZjUUpVWHMtczY5MmszTlUxMlJkWlFkN0FyLWZxVlNlTjZRdkJxT1J4X0lrTmZtanBHbnfSAW9BVV95cUxPWmdxOG1TdFJiajVmVDFyRFJpVy0zSG1vbjVOcUlrMm83cF9vSW4xOHJCN3ZzWkh4d1Q0WmwzTmRObk1qeXVleTY4ZjRhbXM5QXJqdW5kUHNhemZnWTM1SGRfSlBPZ2JwcFItQlBaUmc?oc=5",
-     "published": "2026-12-20T15:58:20+09:00"
-    },
-    {
-     "title": "그 많던 분식집 폐업, 폐업...\"김밥은 편의점, 떡볶이는 카페로\"",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ycy1Ld3NYVWszY3l0Q1NGbkNDZnFRZTFLZ2l0TXBTRW5yZkV4cS1VcENSUkF1c2VTSXhmNDh1WnZyRXFSbFF2ZmZyZEpKZmtCUkJuTE5KMFlkQWI4Z2FTRmVkQ1MyZ2t5UWfSAW9BVV95cUxQTVMzaEJ1dnAxc1NPaElRX0FoSWNaeGZ0aHh1MnRqNzIwRVpRMzBlYm1XdmpPbFRsNDM0QnFyTFBtZThBd3NpUkhhTzdWWDJ0d0cybjBvdVlhVmlOZ2NIbXBGUU5tcHdiVmpOdklmQ2s?oc=5",
-     "published": "2026-12-20T15:54:41+09:00"
-    },
-    {
-     "title": "세븐일레븐 '로스카츠산도' 샌드위치 카테고리 매출 1위 달성",
+     "title": "[유통 다이어리] 신세계푸드 임형섭, 케이크 '투트랙 전략' 통했다",
      "source": "신아일보",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXbXBoa3VLd1RhMS1NQjgyTUJlNVhMODc5c1J3bHRlMFlnQ0lzWWJQMi1xUmY4cU1Ed2IwSG9fbzBSYUUyRllhMDRrRnJCWU5tOXVNM2I1Q1RRN0hBalNTUjFDelYyY0lKTHRMckFNc1Y?oc=5",
-     "published": "2026-12-20T15:48:10+09:00"
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWRjRreUl1Z0Fxci1CMmRrQnJLSDNUMU1uQnl4bGM5WVBOX1h0VUNPeF9GakF0czVCZUVMU3M1RGpzSXFkVG9CRGdRWUtLMC11cDM0MEVrM1E1MF9MNFBGOW5uTnlJUHVKY2dBZE1MdUs?oc=5",
+     "published": "2026-12-21T08:40:10+09:00"
     },
     {
-     "title": "호빵·삼김·스낵까지... CU, 리센느 협업 먹거리 14종 추가 출시",
-     "source": "인사이트",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FUUtKU0tGb0p6MUVJTHVJMEIxLUNwQ05QRk5FdzFuN3Q4N0NUNXVSRG81aXVqM0RhT0s4STV0b0R3ODREdkV5TGZUc2liUQ?oc=5",
-     "published": "2026-12-20T15:39:25+09:00"
+     "title": "GS리테일, ‘시니어 우친’ 누적 배달 30만건 돌파…2471명 참여",
+     "source": "싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xaUFHbjd0X0VoT2N3X3FfUXVNM2tHTTUtRmZ4X3hfaTBMZnVYc3lkbGJ0cExlSTQ1dUgzeXJ0V2dMSDJNeDJ4Z3c0ZEtrUG9XSGY3dFByRHpVV1RnX3Zsdy1tRGZiUQ?oc=5",
+     "published": "2026-12-21T08:32:52+09:00"
     },
     {
-     "title": "“라면만 먹고 가지 마세요” 운영 2년된 서울마음편의점의 ‘진화’",
-     "source": "경향신문",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmNzlSSXhocG5VR0hoTlNZaHJXVW1Td29EM04zcDJCLU9YZXdiN3FBNjRSYWpJbXZ3TWJEYzh1dXk5b0RuUHZHWnBUSGludExhY2N3N19jcWMxUdIBX0FVX3lxTE5nSG8ycmF2Zy1WYUJhdm41OVphRmozaTVQWDRucHV4eF8tS1IzQUZLMEhhWEFTampqU1ljLVdOWGFIUlQzNUx4Umx2c3ZpRG5hNm1TaFRHTHdMdVhkUFBr?oc=5",
-     "published": "2026-12-20T15:27:00+09:00"
+     "title": "[초점] 7년 불법 촬영·1년 은폐에 “가맹점이라…”…롯데리아 본사 책임론 확산",
+     "source": "알파경제",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFcE40U3NwRURfZGZUb3ctcnpBU1A3YVE0VWlRM0tFeFdQRUdKMXByZXRzbGFCTmVCQk1TZWxIR3g2emJ6RmR0cFpoeXl2MExKM2hSamljUG1uRjJjaXU3SUZScmZhOXBnUllSMWZR?oc=5",
+     "published": "2026-12-21T08:30:47+09:00"
     },
     {
-     "title": "“식빵이 웃고 있어요”…태국서 인기인 한국 디저트",
-     "source": "리얼푸드",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xQzJpNkx3NWxxdVpSeTJGQzJ6eHhKX21aOTZ1UU5zUnp4Q3JBU1RYakdSYWxGQ1dvY21WcjN1WElyWnl1U2FuVW5IUDluNUNmRW1oZEZHRQ?oc=5",
-     "published": "2026-12-20T15:14:01+09:00"
+     "title": "GS리테일, '시니어 우친' 누적 배달 30만 건 돌파…일자리 창출 성과",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvMTVaeFJ1QkxVV2VGcWN1SHYyNXlPV3hiWWlsVXBUWGhYNE9INkZ2dDlqT2lXU2VpYWhSdkdKMEQ1ZmFaRDFjQ3RwemtXbm5ua0pJOVdWRlhVMTMzbVRz?oc=5",
+     "published": "2026-12-21T08:28:33+09:00"
     },
     {
-     "title": "CU, 리센느 콜라보 800만개 팔렸다… 호빵·삼각김밥·스낵 먹거리 확대",
-     "source": "비즈트리뷴",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SUHFmX3hCc05SRUhvODllT2FTdS0xbVBVVmxhZzNFcm9RWEtVOXdFcVpMS2pGYU5CN1NNeHg3RlJkb1Z0ZFQtOE9tTWFtdnlSTXhlMC1jWkpWakdSeUo4LVVmQVdTeGVfck16M29LYVc?oc=5",
-     "published": "2026-12-20T15:10:21+09:00"
+     "title": "\"요즘 누가 드레스에 하이힐 신나요\"…달라진 연말 패션",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uYjhrUXUzcDB4eU1kMkNMSGhwSWJBZTR6UHdNeFVhSGRlWEtrNGQ0dlRwamQ4YUNpZlVZS0UzMl8xUE1MZUszYl96dGd3SUx1cWZPZzVYTHR6dw?oc=5",
+     "published": "2026-12-21T08:26:50+09:00"
+    },
+    {
+     "title": "세븐일레븐, 연말 대용량 치킨 수요 증가…즉석치킨 매출 21% 늘어",
+     "source": "로이슈",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52dTYxaXRTckQ5eTZWQVdlYy1KcTF1V2hldUo1OGVMc2pBWEcxN0NObkM5aEFoeEk4RUFsdWtmN2RjcjM3anJvUFJyak9ab3FxTm8wWG8yVGdKNjJPNTAxVnNSWG5JR0h0bUN5RlRDdVlqRE5BTUdV?oc=5",
+     "published": "2026-12-21T08:25:31+09:00"
+    },
+    {
+     "title": "세븐일레븐, 연말 홈파티 '편치족' 공략…치킨 할인 행사",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wbW82RHZpbW1JLWxWM015QUZzOHlCS29mVE9vVUZCNm9HaHM4MDhURnR5VWlmYkM5eTlvdmJGYmpMeW1jbm1yTnh1d3lSLVFUeWlpMEU4ZVNZVDJhcFYw?oc=5",
+     "published": "2026-12-21T08:17:54+09:00"
+    },
+    {
+     "title": "이마트24, 연말 홈파티 수요 잡는다… 먹거리·와인·맥주 할인 강화",
+     "source": "브릿지경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQSWhydHZxNEFFZGFndkZEa29hLThGV0kzajBvN0wzbzlCazV4RFNwX1R2dlhtRHZaUzhiNy0wQk53ZEZBSmNLc1c3RHNQUGk1cTFmZ3F1UTN1UQ?oc=5",
+     "published": "2026-12-21T08:04:00+09:00"
+    },
+    {
+     "title": "도보 배달로 年 1800만원 번 60대…GS리테일 ‘시니어 우친’ 소기의 성과",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ROXI5NXhxQUZGQVZ3Q3B6SmNmZm5Sd2VCTnJ2SGlfSU9Tbm03dmxfaUZlTnpxQkZpMlhkM1ZRYzR0dlBPb1F1SXVCZzdqbHNmeGhZMVhSNl96N2RZMjd6Z1NuWVp0bFVJVjhISw?oc=5",
+     "published": "2026-12-21T08:03:25+09:00"
+    },
+    {
+     "title": "건기식 넘어 명상·숙면까지…유통업계, 웰니스 영토 확장",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aSHo0eGE1M1Nza1MzdzlwT2RlYzZtUk9rRjl3OUdNa2xZc3NYX3k3WWJqYVo0SFpiUEhzWlVXazN5WEJVUkRTTV9KNA?oc=5",
+     "published": "2026-12-21T08:00:00+09:00"
+    },
+    {
+     "title": "6시 이후엔 디카페인이 더 팔린다? CU get 커피로 보는 웰니스와 상황 맞춤 마케팅",
+     "source": "오픈애즈",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43YVE1SXZHbVplX1dxdkZZOHhGSXZPUmJWSlVtbm52bEtNdk9kNXIwM1dqa1Y4Mi03UjJfd2c2a0t1aFZkRUVGMG5pZ0N1RDMzeWU4UUdFeVRjeU9JN0lfQ0FmWU8tdTJWa2JzX0tR?oc=5",
+     "published": "2026-12-21T08:00:00+09:00"
+    },
+    {
+     "title": "\"이쯤 되면 마트 아닌가요?\"…세븐일레븐, 치킨 한 마리 8720원",
+     "source": "키즈맘",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KZDViREJQQm5iTEJVejkyc0VXTFg1cEhFRXQzSUg2Z1R1U0tVblRVb2VGNU5QdGkxSWtSLTJMZjJWOEhBVEZXQ2JkZWthZEtMTEhTTEN3VVMxVVVHU1RvM0I1elRLWk1B?oc=5",
+     "published": "2026-12-21T07:57:31+09:00"
+    },
+    {
+     "title": "GS리테일 ‘시니어 우친’ 누적 배달 30만건 돌파… 시니어 일자리 모델 안착",
+     "source": "브릿지경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LMFZuejdHMnNCdmd6SkQwSTBoUy1udmlDb21yVGtiMlg1OURhQlVyY0RnaS1aTEhuT1ZCeXlreW9rdHY4YnlSZlo4bl94S1VqQUZ4Xzh5VVp1dw?oc=5",
+     "published": "2026-12-21T07:55:00+09:00"
     }
    ]
   }
