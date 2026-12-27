@@ -1,15 +1,45 @@
 window.NEWS = {
- "updated": "2026-12-26T18:32:34+09:00",
+ "updated": "2026-12-27T09:16:44+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
-     "title": "물 들어올 때 노 젓나...뚜레쥬르 2만9000원 케이크가 배달 앱에선 5만8000원",
+     "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(27일) 문 여나",
+     "source": "싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9scVhGR0kyenhPa2U0dVpHMDkzQXV1SXYtSjRQQWRTdFBmelRRWkhqSzFaSDdleF9EemRWZm1OU2JLQ0VnaWk0dVRFblNpZ1V4SndZby1MVFNrYW9EVnNGQ1JhaTRVZw?oc=5",
+     "published": "2026-12-27T07:02:40+09:00"
+    },
+    {
+     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 27일(일) 대형마트 영업하나?",
+     "source": "한국강사신문",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1POHdXcmx3elNHZVhYY29QVTRQdnJBTEFlbUV3VHYyd09YblZ0S3FESkdlSDFpaENqbnUyR0w2R2pZSjNka1c0cVUybTh1clR2U0FrT1I0cUl3S0pNdUJGVmVmSXloLWw3cFdFc1o3eVc?oc=5",
+     "published": "2026-12-27T06:00:00+09:00"
+    },
+    {
+     "title": "가맹점주 협의권 강화 D-4…업종별 셈법 복잡",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SRnlDMkgzSnhLazNxU2FJSjQyWnRXZEdCNkpjM1dRTy1NYVFueDVJMnR4U1NqVkVfZzNXWWg5bkpaSDFFN2ZYQUNSNA?oc=5",
+     "published": "2026-12-27T06:00:00+09:00"
+    },
+    {
+     "title": "[약관#12] 유학 취업 컨설팅 계약 해지 환불 불가 약관에도 불구하고 승소",
+     "source": "로톡",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ekhueDdFRXgzN2VDZkhTTXNKdWI5UGlLb3lTUVYyYU1MTFRpQUVhVUZsbW1UcGU3TnBpZTdTSTJZUFJQN0x1cXlsdTVlN2c?oc=5",
+     "published": "2026-12-26T18:23:49+09:00"
+    },
+    {
+     "title": "2만9000원 케이크가 성탄절 되니 2배...가중된 소비자 부담",
      "source": "월요신문",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhdXBwV2JPLVlKMktSaVRIU3JxQm1CWVBqN1NzSHZRZ0FueVBVY3hBVnNLSHhQcTg1VWcxSFFCVUhCaE5vQ1BQMTFDLUlBZlRsNHBXQ0N2NzY0NzQ1S1lCM1JQaGxBY0E0MlE?oc=5",
      "published": "2026-12-26T18:10:11+09:00"
+    },
+    {
+     "title": "[대리점#7] 아디다스코리아 대리점 불공정거래 과징금 2억 5,500만 원 부과 받아",
+     "source": "로톡",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZVVGaHRoWWdfZ0M0NURmdjV1a1d3ZUZ3YWhOWi16OG5SUlZhRllvWlJvLThCS3ZLMWZLTzlURXpkb0lkRWEtTUprektsbzQ?oc=5",
+     "published": "2026-12-26T18:06:12+09:00"
     },
     {
      "title": "문영주號 투썸플레이스, 순이익 3배 694억 칼라일 펀드로…점주는 케이크 주문 하루 1~2개로 묶여",
@@ -40,42 +70,6 @@ window.NEWS = {
      "source": "한국소통저널",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUWV6blhDdXFYM0xVSFRHVWd2RGoxeGV2VW1FQy1Ma2x5Ykl6REhFTnMxdjhnbWZrWkRQTDNIcmRLeXBBclByVjN4ZndwcmkxbE56TGg1ekNOeWdFX05WeGRMYTQwZEdO?oc=5",
      "published": "2026-12-26T09:19:49+09:00"
-    },
-    {
-     "title": "이마트·홈플러스·롯데마트·코스트코 휴무일, 12월 26일(토) 대형마트 영업하나?",
-     "source": "한국강사신문",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11QTNyLV8xVVFodGttdEhYaklxU0VhOGs2cHlLZUlFUEo1ZTRfVzIyOXljbEQ1MHJKbDI3MUxHRmRNVTU5RW80RmFGamM2WGRUTjlHbEdzVzJPOVJmM1JGYmszckxTbzhEbmxIdlBKejQ?oc=5",
-     "published": "2026-12-26T06:00:00+09:00"
-    },
-    {
-     "title": "롯데마트 이마트 대형마트 휴무일 올해 마지막 일요일은?",
-     "source": "뉴스클레임",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12VXFVUGg3dUJmS2d6NUg1QVV5WTJSemg1RldlbDVwT1lUaFZOQUZGRWpCRWRMN3RWWGE2T1dUWXZiVTRnMEVmdjNUUzhXalkyREx2MGhUQjJ3czZlaGR0MWoxREpFRHd6X1dwQTRfWWLSAXRBVV95cUxON1Zzd1pHbmJHdjRyQWw3ZDd0eVNBQ2p3cFRkT3lrY3NyZzg3dUEzY0lUamNHeWZHUUNUVVBqaHhESlVmWEhMVGJiR0RCMlN5czdFUjBhU1c5ZHZockZORUhpWGMwa09Hc1JUVzFjS0J1OFNOLQ?oc=5",
-     "published": "2026-12-26T02:40:39+09:00"
-    },
-    {
-     "title": "원도심 마트는 닫히는데… 신도시는 대형 할인점 기대감",
-     "source": "경북도민일보",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tZ3lTLXc4WmxkaUxEVHpEOGVTSUhrUldnbTdtYUJXbEFHVDhoUmFlOEp2WVI0cmZYSzJzSmpQWXBYVm1wdXFuNElzSHBVZTROMGs5ZFRQR0hzUEU0aXY2MkNicjRndVNpbEE?oc=5",
-     "published": "2026-12-26T00:47:00+09:00"
-    },
-    {
-     "title": "대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '홈파티 할인전'",
-     "source": "bnt뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TOE01S2hTZ0VlaVJ4T2Z0UTN5d2ZLbGZOcnoyc1g5aDBOY25kYVFSaGN4ZjdaVXlzNUdQX0FCSEMyTlFTZEpvcVpwUzVzT2VnWlQzb0hVVi05dThEVnhCMWNzMHM?oc=5",
-     "published": "2026-12-26T00:01:03+09:00"
-    },
-    {
-     "title": "기프티콘 추가금 2000원, 36년 전 양복점도 그랬다",
-     "source": "브런치",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FTGpkT0JuZUg5ZENGMGFsbHdpcm1BYjkyY3UzTDd2ZHZYRjh1bXlCMEdSeW5naFhuYlBfWTg5VENveE1ZcXQyMEZ1OF9JWlJTUmc?oc=5",
-     "published": "2026-12-25T23:00:40+09:00"
-    },
-    {
-     "title": "[대규모유통#7] 대규모유통업법 위반 농협유통, 과징금 42억 3,800만 원 부과받아",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbldLRERsNEd1SllPdm9heUxzR0FMZlJ3b2pRbXFfWVFkLVk4OHdQUkFVY1lja0UtWUEtT2g2ZWFQRTlQRTBLNTNFQmZVMEU?oc=5",
-     "published": "2026-12-25T21:16:14+09:00"
     }
    ]
   },
@@ -84,124 +78,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "물 들어올 때 노 젓나...뚜레쥬르 2만9000원 케이크가 배달 앱에선 5만8000원",
-     "source": "월요신문",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhdXBwV2JPLVlKMktSaVRIU3JxQm1CWVBqN1NzSHZRZ0FueVBVY3hBVnNLSHhQcTg1VWcxSFFCVUhCaE5vQ1BQMTFDLUlBZlRsNHBXQ0N2NzY0NzQ1S1lCM1JQaGxBY0E0MlE?oc=5",
-     "published": "2026-12-26T18:10:11+09:00"
+     "title": "\"챗GPT에 머랭롤 재고 물어보세요\"…CU, AI 쇼핑 시대 연다",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4MGFybkZoUWtRRGVmc1JuZGRObVR2ME42LTZPelJnbUdSMUVuZUNTbEFRWVdTRFZZcmQxaUJ4aG5xemtpekFTeWpLZVFfOUNMd1N5S29RZHJhV29qdmtV?oc=5",
+     "published": "2026-12-27T09:10:37+09:00"
     },
     {
-     "title": "\"감기약 먹고 진통제 또?\"…편의점 약 '이것' 주의",
+     "title": "\"근처 CU에 머랭롤 있어?\"…챗GPT로 재고 찾는다",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBcVhwdUI5UWp0bzRWMmwtaEQ1UEtGaEJGYzdBRVJIRHlUb0V6MURsVTV4SlUwbTBMQmNvTzFnaXVwckJWX0NoSWRIYTlaNmRldnI2Y0hR?oc=5",
+     "published": "2026-12-27T09:10:32+09:00"
+    },
+    {
+     "title": "\"머랭롤 있는 CU 찾아줘\"…CU, 챗GPT·클로드와 쇼핑 연동",
      "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZeXFMVHFMVHJKWXRNeVdYbmk2N0lQa2o3ZjFOdV9hZ0pvanJ1MGI1d29oQVR1b3prQWFtQ09ObE1mdUhfT25SZzdtMU9sazUzMkpqOGNwN1Iybk5nWTRJRdIBeEFVX3lxTE8yVzFHQUl4MnBOQndxdzQ0WERKc29lNGh5M3k1eE1RN0FMX2pMVXZIWThrWm9PeV95a0U2RE9ET2JFME1XNVM3cHk3U0lnMFUwYWVsUEpKME9vbmFCSUFWa0JQWjdrS2FLVjFpWU4xTkVXLWJhT040Rg?oc=5",
-     "published": "2026-12-26T18:01:00+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VUHRNbXVhLWxkUlFVUHRNSWktczEzYVdqVDY5U2h5TmU3WWI3YzJhZ1Z4cVNjMndVSlR0a2NRdlY4TUh4bEtZcFJyUnh5dWVyNWtoN202TW9IQkVaaFNXLdIBeEFVX3lxTE1ST3BSUTJFOFpfZ2ItdXN5VFhoUUJWMlBjeVc4V0ZPWEtmdlNzRWY3M2FNZEwzYkhIRWZnVi1Ca2s2ZXNfeVJ1dkRZTUo1SVFzSzlvc3JyR0kzZWNIalFPOHNtdDY4NXR0SW5lc1k1dm5rNTNlQVo0Rg?oc=5",
+     "published": "2026-12-27T09:01:57+09:00"
     },
     {
-     "title": "고객의 안목에 돈 거는 유통가…'큐레이터'가 바꾼 판매 공식",
-     "source": "블로터",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuaXNLSDExS2FVYU5NWjliQnI2OW85RGsxaDNzeU1aeXRlcm53YU5VbU5Ga0Fkak41TExOQ3liMmFRX1JJTFMtSnlxSGVjVGhmNmk2Q05RR1VsSFJsMzhUeTZlQlpXcmdI0gFsQVVfeXFMTTRvYktzaGMtTlVvR1Q4UUg1aXhhbk9oLTM0RnFCU0JwTWk0NmZrRGRfTjF2TFE2NlotTVUwNUhJSzFwdURPQ2xwZ2J3SFNObk0xUzZxU0Y0MVdiQTUyR3RKMFFFdkpMbmhEVWg5?oc=5",
-     "published": "2026-12-26T18:00:00+09:00"
+     "title": "이삭토스트 매출 71.5% 급증…유튜브 영상이 가맹점까지 흔들었다",
+     "source": "스페셜타임스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6NExoSXBFRFhRTHlPNnVGb3JJYlhiYVlQM09VeEptNjEwcjJTUGZuUV9hRFZralNtUF9DNmp1akM5aHBCaHRaQS1IV3A4djg4VHRhQ1NPOEFxeDVzVGFVX0pEMlRMdXFRQUMxWkljUGJUdw?oc=5",
+     "published": "2026-12-27T09:01:02+09:00"
     },
     {
-     "title": "[속보] 편의점서 돌연 쓰러진 외국인 여성…점주와 고객들, 달려들어 살렸다",
-     "source": "www.dt.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sT3B3cHAtZWdUXzE0QjhabkZsQlg0R0tCRFVMRk84endFOXd4NnVFQUJqdlE5QXNPc3ZMeGZKMmg1c3hmTXdFaDRfLWVIZjh4SXluZG9fbWprZzg?oc=5",
-     "published": "2026-12-26T16:46:09+09:00"
+     "title": "[오늘의 유통가] 신세계톰보이, 성수에 첫 플래그십 매장 개점 外 : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakZsVll4VXJoMlFHRjQtZ1VTck1UcTI4eXYzRFg2U3QtRFVzNmxPTktKbEZXb2pEdm11YjdrYlVvaENJR0c4el92LUc5Q1l5OWd1ZHJ0U0FtNk82Vjg2a1BJTFQ1blg1Ui0xMUR5bnBIWFFHREp1cDVSVGFrTHNzdi1Sc2xtTG91N1BYYXpWOA?oc=5",
+     "published": "2026-12-27T08:52:09+09:00"
     },
     {
-     "title": "홈파티 먹거리부터 명품까지…연말 쇼핑 혜택 풍성",
-     "source": "애드뉴스인천",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWWWg5OTNCWjRrWDJUTVBDbFltSURRbFJaN0pidzUtTTJMYW5FTmFybzlGWGZPS0toc2R3NnNVdmhCN1BRYlZiZ2dpRUVpX2FzUFFXN2VROExoSk4yeHFKemcxSktxQUdvQ25V?oc=5",
-     "published": "2026-12-26T16:37:00+09:00"
+     "title": "CU, AI 플랫폼에 쇼핑 심었다…상품 추천부터 재고 조회까지",
+     "source": "스트레이트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tTVFQa3ZKczl5Q25DVTJGMjVSWXJlcDUwVGpTOTBzVTktOWN0djRnaElQRWgzTHlrcU15c3hNM1lfQ3ZXQlBad2ZGanFpT3JNNW5WcUdETFoxRzZlcWFveDNTRHU5RE9hLUJSVGJGb3k3QjDSAXdBVV95cUxPaXJoMGVxcmZXOTQwTlIyX0ZScmFqNW1kcUlsQU8wRldhMDcyTkIwVTNLRjBobnJpOHlPNVhvY0F3OUZ6elRTaU5WV2M4QkJkZWtiYkx6WWhsN1R0RDU2Nm5XS0xhZlp3NG9tQzJ3UEdtRjVBUUQzdw?oc=5",
+     "published": "2026-12-27T08:50:00+09:00"
     },
     {
-     "title": "외국인 여성 쓰러지자 점주도 손님도 달려갔다…기적이 된 크리스마스",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MV3g3bG1oMHdXQXZVbmo4eUVSNld3MElvTkZLVUxzVXlwVk9iaFRaRWhTd2ZRMWxyNGN4alhHUVk2eVBpc2UwZjA0anVDQQ?oc=5",
-     "published": "2026-12-26T16:30:00+09:00"
+     "title": "그거 속옷 브랜드였어?…제니·카리나도 입더니 '대박'",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IVkgzVnRGWWxZYmZiWjhzOEFoX2xuckpnUlFjdVZaWm5DdG0zVmtRYThBbjAzLXNCZkY0RGJNOFpkb3Z6ZmpUWUs1LXMyQk53azZFU1g1aGk2QQ?oc=5",
+     "published": "2026-12-27T08:46:00+09:00"
     },
     {
-     "title": "성탄절 저녁 쓰러진 외국인…CU 점주, 심폐소생술로 구조",
-     "source": "미래경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fQ2QzQVo1dlQ3LXY1Zlg4cFlsd2ItazRWNkM1U2EtTm44enBaeHlQYzlQWVJhVmlpdUMyTjZuTGNDSEgtNjJydmM2d050ZEdOU2pPc2ZqaGN1M3NjOGtZSHNFTmJnbGkxbVFTVw?oc=5",
-     "published": "2026-12-26T16:00:00+09:00"
-    },
-    {
-     "title": "“지갑 꺼내기 무섭다”…겨울 간식 호떡·핫도그·고구마 가격 줄인상",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XcktzRHNEOWpCd045SlVGY0xVd1B2UzdYRFZYcllWQXVBNFZTTkd1aDd3NjhrbXJPV1dseEtQTnYxeE8zMlVWVnBnQjJFajhYOVI3SA?oc=5",
-     "published": "2026-12-26T15:55:41+09:00"
-    },
-    {
-     "title": "크리스마스에 편의점서 쓰러진 외국인, CU 점주가 살렸다",
+     "title": "백화점 4사, 설 선물 사전예약 돌입…최대 60% 할인",
      "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1acmhYWW5SeTdtRVpDVFJDWklXaE5TX0lmSEowbXNSLTl0a3pLOFJtNkJLWHJoQW1mTUREMFdNWGdqcTR6dG95V01vWVpjcHctdUllUQ?oc=5",
-     "published": "2026-12-26T15:50:00+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kVlV3VTMtSDRsVmpfenpNQkFZZUpUY0xZRnNiWXJrSXRVSVVrMEZLWkw5NTBEblE0eUdpSHNlSURjbjAtZUNnLVVueGRMbjhXU3lPXw?oc=5",
+     "published": "2026-12-27T08:46:00+09:00"
     },
     {
-     "title": "음주운전 신고 당하자 술타기 한 50대…징역형 집유",
-     "source": "데일리안",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOUp3WjNkSHJFdGszUTZncnRERHNRa0s0Q3I3aDR2c0dVMEY3Ul9JRzluVFpCckJrZjlMbkVBSGdEYzZ0QXhyUmJrN1Q4cnNPLW1oSjlTc1EwSzNLNWtKemVXdnRWeXYzT3ZTcmxYOUpwMUhDT2dYWGdwOWk0S2ZRcDJvakdJZUZJSHpOdXQtTDJZZGEwRXI1bmlQamh2bHUxMVdTcWd5aW1abG9IQVpkUHRIclNqUGNOZm15RWNYbzZrTGRjM2JrbV9GekxFOHJtamhpRGZjek1HSFdJQWNSRmNsaHN1dHd2NWwzM2VlNHFRdWN5dVZBWW1mRmlMUDZEWW84?oc=5",
-     "published": "2026-12-26T15:50:00+09:00"
+     "title": "추위가 깨운 난방가전 시장…롯데하이마트 매출 34% 증가",
+     "source": "스트레이트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmNndBem4zb2xBMjBjdUFXM3l0WGhiSmJBdEpWM1Y5S2NDR01rbXI2SExjV3kyemFzZGEtMVpPV3lqazZ6SG9jbnpxaWdkRHhfUEtqQ3RkVWduZVdYXzlEdkd4SFRVNFZVRkhNQ2w3TFhDLWPSAXdBVV95cUxQUzZVVTRCVUVrNmM0VGM0X0hsNE9zQnFMS21vZy1EdkpmWnBuemNsalRVdF85eGp6a3BqSEhNMzh3dzBJc1p4UzhPY3liNnprTUxycV92TXg5U1l4NlF1VUhJVzYzMlhpbmlFNWZxcW9ubmRoNnZsVQ?oc=5",
+     "published": "2026-12-27T08:45:00+09:00"
     },
     {
-     "title": "크리스마스 저녁에 편의점서 쓰러진 외국인, CU 점주가 살렸다",
-     "source": "아시아경제",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LSGpYaXBKdWtRQi1TUjdtZVdPem1GZ3VQM3RoVGZCcTlhV0ZsQkZCR0NxcnExdVpXeXBzWi1nbHBCQlVWQWlMVXgwQnZjTjV6TWhaMDQwX1R1SE96TDBkSw?oc=5",
-     "published": "2026-12-26T15:37:02+09:00"
-    },
-    {
-     "title": "편의점 제친 한식 프랜차이즈…점포당 매출 9.1%↓ ‘외화내빈’",
-     "source": "푸드투데이",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96bXpVMk1OSEN0c1RzaVRobzRxVHVWaXlrekpVVFJMQ2dCSTVObHQ1cDl0S01CcnFWZFM0UmI2dy1mYllVc3JWblFtZjJwN2JOSWYtazBHLTNLdXh2Y3Jya0VJcGV4QQ?oc=5",
-     "published": "2026-12-26T15:27:07+09:00"
-    },
-    {
-     "title": "성탄절의 기적…쓰러진 외국인 여성 살린 편의점 점주 “오히려 감사”",
-     "source": "주간조선",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBESnd3WFZtSFZtUmhRRlVKRTYxOGVFR1hYV3lPMF90QmtVQzQ5Zkt4RXBDcmw4Q0FxS3BySGY0eWVNd0JOSWxDaHZTa2dNaTk5WjhsTVY1UTcxZXRhWXdBVTJ4bGVmSDdDV2p3?oc=5",
-     "published": "2026-12-26T15:22:02+09:00"
-    },
-    {
-     "title": "맘스터치, '옛날통닭' 출시…골목상권 흔드는 대형 프랜차이즈",
-     "source": "동행일보",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90R3hQN0pyZ2JaLU1YZDZSV1Y2b2JZZ2loM2VUQXhVSkd1MnlhVUtGMzJfRDdtbHlSMVVsVjBLUEx2SHc3dHFoMERMYzdxTlEyTDlRVGFSczhBdlVQZHFGdVk2U2ZKejB6?oc=5",
-     "published": "2026-12-26T15:09:06+09:00"
-    },
-    {
-     "title": "겨울 간식도 '금값'…호떡·핫도그·고구마 줄줄이 상승",
-     "source": "마켓인",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5anBDUlRYNEdtdGhSRGFDcmFMWU1jclM2Nnk1NUhPU2JrSGdwZ0Y4UU9yS0I3azBITGFOV1g4WTc5NkVjN0E4YVVOTThoLS1WZmsxdEtVb0FERVdOcUQwdXIteTV1ODUtVlc3ckx1YUhOaFk?oc=5",
-     "published": "2026-12-26T15:02:06+09:00"
-    },
-    {
-     "title": "함박스테이크 반값·크림리조또 4000원…유통가 ‘연말 특수 잡기’ 할인전",
+     "title": "“카자흐스탄선 김밥, 베트남선 떡볶이”…올해 해외 K편의점 효자 상품은",
      "source": "서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uRU9QS1VvVkRsTmp5VWtUUlhNQ055cTMtTEFTdWk2Q05RSWNhd0h5S0xkLXA0QUNsVV9kcmtidFFjdi1zLThxVUtKT0dZVnpGSWfSAVNBVV95cUxPckJ0YWhfYUVldC1IaHU3RkR6MlZoQWhNSk1FRHZBbjFvYWdEMWtSWG5OZ08td0tIMExrb1ByRkxoeU81WmpMWnNNR0hrQ1d4OUpHUQ?oc=5",
-     "published": "2026-12-26T14:54:41+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTk8xQVRwU2UxNDdUV2lqMnloT0xHMUljcDFfNDQ5VGZRZHZxLUhRLTJON1BCT0FKS1JpQ3RubnI1M3ZtZjNjWUJLaE9ZdFQ5cWfSAVNBVV95cUxNTlMxYlRZSGtLVDdBalI4VEhCTjk2MXhpS2ZYSlJnZGJjQW1Dcjk4SlVxUUk4RXJmOEZralhVLWNNY1F5YUhHT184bU9GT0piM2RtYw?oc=5",
+     "published": "2026-12-27T08:42:00+09:00"
     },
     {
-     "title": "호떡·고구마… 겨울철 대표 간식 가격도 오름세",
-     "source": "부산일보",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DaHU5aVlEbElrMlp1eV9XQVBSSUxoUTRjX1IxZGJCWm14cWRFa0xoM3loSEpFOU9DSVR4Sl9TQVVTLW5hLUdVc2tmcExXRlpFanZIQVNtZGFDSGFaVF9HX0Q0VGhhZ25MVGczM2VCQXlBX0kw?oc=5",
-     "published": "2026-12-26T14:52:44+09:00"
+     "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+     "source": "매일경제 마켓",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBONFNONjdrRGxicXhaaWhyOFBCZkgwOTBaeEFmRjBpMDVBbFdvSWRGZDlqeUlXMUZfWDhRN3BnQmo3azY1SEJ3YzE5Uzl3NkpuYUE?oc=5",
+     "published": "2026-12-27T08:35:52+09:00"
     },
     {
-     "title": "편의점 점주는 심폐소생술, 손님들은 119 신고…외국인 살린 성탄절의 기적",
-     "source": "경향신문",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85NUlIMW9CTXZfYk5vUnViZlJBdDdoTzBJWldTQWdrOWp6cVdjTmFxV1lIZ2pPYk4xdjlhd1RFdllGdXpUZ2NEWUlXTk00TzhKWHdPVk5pWDNkd9IBX0FVX3lxTE1SWmY1RWlacVYxX1FfNG5VUVJOZFBBR04xd2dGREZSOE9MRzV2ZHdrVlZ4TDAxTlA0aEVCYVIzaENaQV8yWHRuZE81NUlPcWFPc1Y3YWxFb3M2c0FONkFF?oc=5",
-     "published": "2026-12-26T14:43:00+09:00"
+     "title": "[2026 리와인드] K쇼핑 열풍에 올리브영·무신사 관광 특수…면세점은 한숨",
+     "source": "스트레이트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ORWV3R2VyUkt1NEF6NnQ3Wi1GaE81NnUzaUxfY2djeHh3TGctbmdGY1JHckExVTJJbnhsOUJoTVh4eXltd1RaWGxabngwTWEyQkN6bFFVakw4dUFHbjJJMzI2bDF5NWVIa3Iydy1SOHp1cUHSAXdBVV95cUxQdnNCYWEwQW9VTjR4Nlg5VWVScndRd3JzclZFaXBCTC10Sjg4M2tWbm5jRWVuQ2tKcjJMNmxoSmIxeFNoN0Jwb3ZCRk4tdkJfQlJHT2xRODRNYW95OHFTUFlFcVdIdENoQ0hvSXhvdEpuOFNJOG55Yw?oc=5",
+     "published": "2026-12-27T08:35:00+09:00"
     },
     {
-     "title": "크리스마스의 기적…CU점주, 심폐소생술로 외국인 구했다",
-     "source": "연합뉴스TV",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yMWFxeXRMM1ZwX0pwVTFxUjM1NUh2VWc4UWM0enBUSGR0TDR6Ni0tMEs1UnNBNjJOSEVBZDhEUzdHdy1QUXQxakZhaHlLZTZwanNKZTJibTQtWXFjcUd5ZGdwRjExWHc?oc=5",
-     "published": "2026-12-26T14:43:00+09:00"
+     "title": "성탄절 CU서 쓰러진 외국인 여성…점주·손님들이 생명 구했다",
+     "source": "파이낸셜투데이",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3a1NtOGNqQV92em9jNG1JMW85TUZfSzUwaFI1dFZxY1BGTFNPNkd2bFFpUDkxRFlkZFhKV2RDalA2bklLR0h5Z3VDZ3N5OTdnUlNFamQ2R04wVDRlX3FLTVFxRzNvZ240RVHSAW5BVV95cUxQUkZJbTJySWp2MklZTV9YOHU0QS0tb0VQeXBHamVwcHVfTEx3dUphc01sbVZmQmJleXpWYkI0MGxYTUxYSjFlOE11SjY4M2J0aEhJYlNaX1U3V1NGblR4U21icS1MZ0pnOWg3aWpzdw?oc=5",
+     "published": "2026-12-27T08:25:47+09:00"
     },
     {
-     "title": "심폐소생술로 외국인 살린 편의점 점주…\"생명 지켜 감사\"",
-     "source": "KBC광주방송",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvd0RXeTFQZjB4UWVHeUp4SG9KZVJ4Y096U01QRXJJZXZXSTFkcHZlQnN3V3Noa2FVOTZtWVhaS3lHNmlnUlFxc2pzQnpsVThadGt1ejVpQ2pCSVI3LUZmaQ?oc=5",
-     "published": "2026-12-26T14:34:21+09:00"
+     "title": "CU, 챗GPT·클로드·카카오툴즈 AI 연동 서비스 오픈",
+     "source": "싱글리스트",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVE5RR2hlTWtMSGEtUTkwc3YtbmxyQlRNZWVmajhUTDBrUjdObWQyT21UWVNvZnJycDhDeHJmeVB3d1NkbW5ybXNTdk1YZ1liclVLaElRNWMyQS02QkNGMmR6LUdPZw?oc=5",
+     "published": "2026-12-27T08:18:34+09:00"
+    },
+    {
+     "title": "대화창에서 끝나는 편의점 장보기…CU, 외부 AI에 점포·재고 데이터 개방",
+     "source": "팝콘뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JLUw4SEVNR2JGZ3FCUU5JM0hPSUNNVEdNWFlBN2toWlVoanJSWWdXUEtKQVU3dEZkYWtOaUJ1Z1VwMnFvME8yYW9panFOUERVakdfYW93OEdMV1dhb28xMGVhTkNzY1NOX2hXYk9ZMNIBckFVX3lxTE9QYXN1WHVseHZKSV9xRk9rZlQ4engzekdJeUdobmcxU2ZxY1lWVk9VZkdzeWtTVGw5dTBRcFpjdG5ENmdQQ0RpUVhyTkNqNEI3cFRGRDhqcnlSdFl2TFN2b1BYQkZZUXBUZjUtSXRjNC1mdw?oc=5",
+     "published": "2026-12-27T08:16:21+09:00"
+    },
+    {
+     "title": "3만원 통조림부터 3880만원 위스키까지…대형마트 설 선물도 '양극화'",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13WDY1bjdwTXA2ODUzOTVSOGZENXVydjk1Tm52cWdTNGcwZFpaeUpQRkE0eEVpUHEyWXdBdjFIbmRETlMtMkt0OEVFS3E2d0J6UVFlOE14LTV6d3hPbW9F?oc=5",
+     "published": "2026-12-27T08:15:00+09:00"
+    },
+    {
+     "title": "크리스마스의 기적…쓰러진 외국인 심폐소생술로 살린 CU 점주",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMGxNUFNMQk5rVjBrVkVzSS14c2ZiX2wtbkJBd01wYV9ZTGhlU2lTWWRFX1ZjdWpQWDVPRThuV2EwV1lWeDViU0R0c292aldaZTNSSGNKMjJxQzdXb2xrOdIBeEFVX3lxTFBMTnhfcmFRZVRHZjNwM2pwOU1KcnRRV2Zhc1RJZlM0c2R4Q21aYk5jUjVmMDRfOXlVSjVLS1JXU2Y2bFVTVVJjc3o0dVp4Y3E0cWJrWmJQXzk2d3BoMDF6TTZOOFFxWV9JOWpZQXVfYlJFUjFoNUdCeQ?oc=5",
+     "published": "2026-12-27T08:04:41+09:00"
+    },
+    {
+     "title": "[집중분석] 프랜차이즈 1만1551곳 늘었는데 일하는 사람은 8만명 줄었다",
+     "source": "더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41SHdTLUNncTdoM2ltZTB5eU1rRjRyeEp1LVlabGMyTEJReTlhb015NDBrUER6a24tRElhdTQxWFg5QTBHcmxnS1RSTzNuYWRWRWZoODJxMXRjMi1RUl9WaUROa3BxOU8wM2cw0gFvQVVfeXFMUG5tbGVRM0FpeXktUkZ1WGgyNDd1eklMOUstRm5aQ3NMM2NWZ1VqSUsxb0tqRFlqTEd3d3ZhR09jWWpBNjlmeTBDZ0hRYy1SWDhENlBqUUNmUWN6dUJsTUZ4cXh0N0FJNVFFTWVhMFRz?oc=5",
+     "published": "2026-12-27T07:53:57+09:00"
+    },
+    {
+     "title": "연말 대목에도 문 닫은 홈플러스…재휴업 한 달, 밀린 월급만 넉 달치 육박",
+     "source": "동아일보",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNU84dy1jZE00a2Nqd3NvOWFPRWo1RFQ0cUducDlhNGtDSng0M1psdkY1UFFaRUdvX2xOdEIyU0hGcl9OQi1vbE5wYnpPb2E2bk9RRFVuRzhSdWdXa2pMY1VJUVFTazA2dVNXVUpuY2NOS3NvaHfSAWZBVV95cUxOQXA3akk2ZmNkVVJZUFpyMm50UUVydnNmTm1ISnRnQ1pLdkxjNUFiSFJfWGFqdTJSaDhDYTVUMFJvT0ZVQU9ZQkdTQmFIOVg4QmpOZHoxZFNSX2dUSFhwTmdZdlU4bkE?oc=5",
+     "published": "2026-12-27T07:36:29+09:00"
+    },
+    {
+     "title": "국민과자 제치고, 하루 매출 1억 돌파…출시 5달 만에 ‘1000만개’ 팔린 한국 과자",
+     "source": "위키트리",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PMGV3cFoyOXEwNFo4eUhqMlpBc2hPTVJmQVJzTzdTMzVNdVdsZzRWV3hWMnNBeEZhZ2dtS0o4dFpRdVJmRDFWS1AxUUgtdzd4dm52SU1B?oc=5",
+     "published": "2026-12-27T07:30:00+09:00"
     }
    ]
   }
