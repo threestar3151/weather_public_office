@@ -1,10 +1,40 @@
 window.NEWS = {
- "updated": "2026-12-27T09:16:44+09:00",
+ "updated": "2026-12-27T18:55:56+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
+    {
+     "title": "2027년 최저임금 1만700원, 내 월급은 얼마나 달라지나",
+     "source": "강릉뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjMEM0NGY5Ukh5b05lNHl6WE9mRW9nWWVKRy1odVkzTnFqb2ZfN1ZYX3NWWi01UTFXQmZHZUFUTnNTc1lOd0VhdmxjRTlpcWVVWE1kZWdiajlEVzNNZXN2b3RtLS1YdjF6bm5zU1Nodw?oc=5",
+     "published": "2026-12-27T17:47:19+09:00"
+    },
+    {
+     "title": "환율과 원자재 부담 창고에 쌓였다…식품 가공사들 출하가 재인상",
+     "source": "센머니",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FTlRETE9GMm5jQmRndTN3ZVFxRVJHZjg3ZWR1R2ZTWXlvR08zSlU4RXhJUlAtQ2VqNXZOQzBZUGphMnBxLTh1RkxqTDBWMGM?oc=5",
+     "published": "2026-12-27T17:12:01+09:00"
+    },
+    {
+     "title": "[약관#12]유학 취업 컨설팅 계약 해지 환불 불가 약관에도 불구하고 승소",
+     "source": "로톡",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jcWs3TFRFSTBWYTFaUWtlR0JPek5oS3k0Q0ItVmZqX2VlZDhIallqa21CY1RSU0szSUlwZDF1di1pYVdOM2dGNzhXVFVHclk?oc=5",
+     "published": "2026-12-27T11:52:42+09:00"
+    },
+    {
+     "title": "[대리점#7] 아디다스코리아 대리점 불공정거래 과징금 2억 5,500만 원 부과 받아",
+     "source": "로톡",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZVVGaHRoWWdfZ0M0NURmdjV1a1d3ZUZ3YWhOWi16OG5SUlZhRllvWlJvLThCS3ZLMWZLTzlURXpkb0lkRWEtTUprektsbzQ?oc=5",
+     "published": "2026-12-27T11:48:24+09:00"
+    },
+    {
+     "title": "대형마트 안 매장도 권리금 회수를 보호받나요",
+     "source": "로톡",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vNDkwWDd5QmhyRHRpVEpfbEJXOGNjelF0RllDMlF0Mm1oYWs1cS1Ib2xJOVJuQTZCYXRmY245Y3czcl9QUlJqRnFkNDdwSHM?oc=5",
+     "published": "2026-12-27T08:31:08+09:00"
+    },
     {
      "title": "[대형마트 휴무일] 이마트·홈플러스·롯데마트·코스트코, 오늘(27일) 문 여나",
      "source": "싱글리스트",
@@ -24,52 +54,10 @@ window.NEWS = {
      "published": "2026-12-27T06:00:00+09:00"
     },
     {
-     "title": "[약관#12] 유학 취업 컨설팅 계약 해지 환불 불가 약관에도 불구하고 승소",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ekhueDdFRXgzN2VDZkhTTXNKdWI5UGlLb3lTUVYyYU1MTFRpQUVhVUZsbW1UcGU3TnBpZTdTSTJZUFJQN0x1cXlsdTVlN2c?oc=5",
-     "published": "2026-12-26T18:23:49+09:00"
-    },
-    {
-     "title": "2만9000원 케이크가 성탄절 되니 2배...가중된 소비자 부담",
-     "source": "월요신문",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhdXBwV2JPLVlKMktSaVRIU3JxQm1CWVBqN1NzSHZRZ0FueVBVY3hBVnNLSHhQcTg1VWcxSFFCVUhCaE5vQ1BQMTFDLUlBZlRsNHBXQ0N2NzY0NzQ1S1lCM1JQaGxBY0E0MlE?oc=5",
-     "published": "2026-12-26T18:10:11+09:00"
-    },
-    {
-     "title": "[대리점#7] 아디다스코리아 대리점 불공정거래 과징금 2억 5,500만 원 부과 받아",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZVVGaHRoWWdfZ0M0NURmdjV1a1d3ZUZ3YWhOWi16OG5SUlZhRllvWlJvLThCS3ZLMWZLTzlURXpkb0lkRWEtTUprektsbzQ?oc=5",
-     "published": "2026-12-26T18:06:12+09:00"
-    },
-    {
-     "title": "문영주號 투썸플레이스, 순이익 3배 694억 칼라일 펀드로…점주는 케이크 주문 하루 1~2개로 묶여",
-     "source": "뉴스필드",
-     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNS3VxcThEY0pqem5pZ0QyLWtISEdweDJ4T0dWMnR6TkFHNklXSERRSEZrS1dpcXNCaU9VSkVOVGtrUGhRS1Y0LUhXNVZxam13VnBrcU0wN3hnRTI0ZEUyaWRMb2FlTTJfeUROMjNnVTdWSjlJSWlVOWhBY0tzUDB4X1gzQ2gyS3oxU1RXRTZYdXZxdXEzTU5GOVc4MEs0TVBFMEdmRXVPVi1RTFpVUnpyaVF4eEU1ZHE5bDNkQlVpSjYxbkhtMklVRENvZEx0SU8tb2pFM0FfbFRFczVjV1prX1FPMU1qMWtuOG1FSHIwd2x0OXQ4emJvWExnaVFsTk05cTFkUmdIcUM5UHlFdzZhdmw1eDlWdGpoZXNpY3QtOU45OGgwOFhMNUg0Nl9VdGVlT3N0VVNIU1BlZEI1cEVCdlJvbW0?oc=5",
-     "published": "2026-12-26T16:09:05+09:00"
-    },
-    {
-     "title": "프랜차이즈 가맹점 35만 8천 곳… 점포 늘었지만 점포당 매출은 줄었다",
-     "source": "아이러브PC방",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zNEU0c1pxNVJYLWZLU1hnN0FCNjFSaENZYzVxOFZfT2ozTXJLMC1ncWo1Mm9yNHhjODZ6cE83NmIxNGgxT3pWczNKSldRNUNzbWt5SWRudDZrQWpfUF9YQTE1MXZQUUxUNThNYkk2TQ?oc=5",
-     "published": "2026-12-26T14:30:00+09:00"
-    },
-    {
-     "title": "2027년 전국 확산보다 한발 먼저! 대구 북구 노인일자리로 금연문화 확산한다",
-     "source": "OMATE 시니어",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbExPYWVPQmZxbWRFdF9reWstZGctQ21jdFZweHQ0VlA5aDVBWC1sdXVxUlprVzRBUnB5MEZIa3Bud0wzdUxBUXdYR0poVjNSb3lTSDdDM3FQMW5Vblg0WGtMUDg?oc=5",
-     "published": "2026-12-26T12:16:51+09:00"
-    },
-    {
-     "title": "[경제풍향계] 하나로마트, 납품업체에 대금 미리주고 '선지급 이자' 떼먹다 공정위로부터 철퇴",
-     "source": "https://www.climatepol.com/",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XN1d4MXg0WVE4THpyTVBIem1RblF0emNVc1hKY2w5SUx1NjlzTEp1RGt1cHhEQW1vMGVPN2VFN2hEQm16OGxab3VaYXo3Q2RtaWl4eDZoNGhSUEY3Q19RNTlMd3ZySmpPUWJ3Tw?oc=5",
-     "published": "2026-12-26T09:32:09+09:00"
-    },
-    {
-     "title": "(최인식 AI경영이야기) 36년 불패 신화의 종언, 편의점은 ‘출점 경쟁’에서 ‘점당 생존’으로 넘어간다",
-     "source": "한국소통저널",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUWV6blhDdXFYM0xVSFRHVWd2RGoxeGV2VW1FQy1Ma2x5Ykl6REhFTnMxdjhnbWZrWkRQTDNIcmRLeXBBclByVjN4ZndwcmkxbE56TGg1ekNOeWdFX05WeGRMYTQwZEdO?oc=5",
-     "published": "2026-12-26T09:19:49+09:00"
+     "title": "대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는날'",
+     "source": "bnt뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzNXltQkVKcjIzdk1yN1J1Wm4xY1VLcW15YjBvd0ZiVS1Zc1dBNW1aN2lGbmp0RjlndVZvZWEyaHpDQV9scjRxa1ZvcFFlcEdWWG1vdUhDS1M1bUhseXJJTlZlSDA?oc=5",
+     "published": "2026-12-27T00:01:03+09:00"
     }
    ]
   },
@@ -78,124 +66,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "\"챗GPT에 머랭롤 재고 물어보세요\"…CU, AI 쇼핑 시대 연다",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4MGFybkZoUWtRRGVmc1JuZGRObVR2ME42LTZPelJnbUdSMUVuZUNTbEFRWVdTRFZZcmQxaUJ4aG5xemtpekFTeWpLZVFfOUNMd1N5S29RZHJhV29qdmtV?oc=5",
-     "published": "2026-12-27T09:10:37+09:00"
+     "title": "CU, 챗GPT·클로드에 편의점 연결…AI에 물으면 상품 추천부터 재고 확인까지",
+     "source": "이코노미사이언스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xRFpFd2lKdnRMOTFVYzJ0MGRybWtEZmtFYTdVTThkTld5eV9EUGtkQWs2OGhUZ0I1Vkg1UGxVY3d4UjBWRmREdjhoY3VHb3lFam1UcDVCdlVrd0t4bzZCY0xXZUlJUXpqMzF1RTZCaw?oc=5",
+     "published": "2026-12-27T18:38:49+09:00"
     },
     {
-     "title": "\"근처 CU에 머랭롤 있어?\"…챗GPT로 재고 찾는다",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBcVhwdUI5UWp0bzRWMmwtaEQ1UEtGaEJGYzdBRVJIRHlUb0V6MURsVTV4SlUwbTBMQmNvTzFnaXVwckJWX0NoSWRIYTlaNmRldnI2Y0hR?oc=5",
-     "published": "2026-12-27T09:10:32+09:00"
+     "title": "상품 물량 15배 늘렸다… ‘해돋이 명당 편의점’ 손님맞이 분주",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WNFBqRjVQQUxxX1UySS1tMllmTWVrZ3dOdlVJYXpfdmp0TDlSOWtNY0ozRVB6ejNzMnl5eUVFSmNxcW80cnE5UUhOQUZCT3dWMklHX0tYZUg4dw?oc=5",
+     "published": "2026-12-27T18:34:48+09:00"
     },
     {
-     "title": "\"머랭롤 있는 CU 찾아줘\"…CU, 챗GPT·클로드와 쇼핑 연동",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VUHRNbXVhLWxkUlFVUHRNSWktczEzYVdqVDY5U2h5TmU3WWI3YzJhZ1Z4cVNjMndVSlR0a2NRdlY4TUh4bEtZcFJyUnh5dWVyNWtoN202TW9IQkVaaFNXLdIBeEFVX3lxTE1ST3BSUTJFOFpfZ2ItdXN5VFhoUUJWMlBjeVc4V0ZPWEtmdlNzRWY3M2FNZEwzYkhIRWZnVi1Ca2s2ZXNfeVJ1dkRZTUo1SVFzSzlvc3JyR0kzZWNIalFPOHNtdDY4NXR0SW5lc1k1dm5rNTNlQVo0Rg?oc=5",
-     "published": "2026-12-27T09:01:57+09:00"
+     "title": "“챗GPT야, 편의점 간식 추천해줘”…CU, AI 쇼핑 서비스",
+     "source": "전남일보|진일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPMExFLTA5amhsUmZ4M1lWSkZ6NDRyZ0V6M1RDYnBIdzE0dGViRnVkMXVqMXJJNFlxTG93alQyMmk4a3FJV043SUxnT29yeHByYWhmVmZXZk83eHRSOWtjbVl3MUVlYVpqWlA2LU1lbw?oc=5",
+     "published": "2026-12-27T18:03:30+09:00"
     },
     {
-     "title": "이삭토스트 매출 71.5% 급증…유튜브 영상이 가맹점까지 흔들었다",
-     "source": "스페셜타임스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6NExoSXBFRFhRTHlPNnVGb3JJYlhiYVlQM09VeEptNjEwcjJTUGZuUV9hRFZralNtUF9DNmp1akM5aHBCaHRaQS1IV3A4djg4VHRhQ1NPOEFxeDVzVGFVX0pEMlRMdXFRQUMxWkljUGJUdw?oc=5",
-     "published": "2026-12-27T09:01:02+09:00"
+     "title": "CU, ‘포켓CU MCP’ 오픈...챗GPT·클로드서 상품 추천부터 재고 조회까지",
+     "source": "코리아리포트",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5COF9UZFB0WGJKc2NEV1lCRE9kVEJ2RkxKaWY3U0oxQmpfX3IzWDh2SWhfdGxqd05wZnY4VlI2ZGc2LVV5RmtFTERKWHJxVndJZjc0YjV0V1JuaFVBM2lmX1RNN3lNM01ydHpBYnN3VjA?oc=5",
+     "published": "2026-12-27T17:43:14+09:00"
     },
     {
-     "title": "[오늘의 유통가] 신세계톰보이, 성수에 첫 플래그십 매장 개점 外 : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakZsVll4VXJoMlFHRjQtZ1VTck1UcTI4eXYzRFg2U3QtRFVzNmxPTktKbEZXb2pEdm11YjdrYlVvaENJR0c4el92LUc5Q1l5OWd1ZHJ0U0FtNk82Vjg2a1BJTFQ1blg1Ui0xMUR5bnBIWFFHREp1cDVSVGFrTHNzdi1Sc2xtTG91N1BYYXpWOA?oc=5",
-     "published": "2026-12-27T08:52:09+09:00"
+     "title": "올리브영 다음은 편의점?…CU, 외국인서 찾은 성장 돌파구",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4YWtSVzJFZzJGVV80SW1ZS3dDa3FhZGNsaXVPTnE5NWJDVWNxeU9td0RjRzVfcXk5Zm1Yd1ljWVRid2JFVmlSUDJGVExlaEw2eUF1QkNfVktQbGx6ODFWU3N1cFBfeWRnNXE5TUFn?oc=5",
+     "published": "2026-12-27T17:22:15+09:00"
     },
     {
-     "title": "CU, AI 플랫폼에 쇼핑 심었다…상품 추천부터 재고 조회까지",
-     "source": "스트레이트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tTVFQa3ZKczl5Q25DVTJGMjVSWXJlcDUwVGpTOTBzVTktOWN0djRnaElQRWgzTHlrcU15c3hNM1lfQ3ZXQlBad2ZGanFpT3JNNW5WcUdETFoxRzZlcWFveDNTRHU5RE9hLUJSVGJGb3k3QjDSAXdBVV95cUxPaXJoMGVxcmZXOTQwTlIyX0ZScmFqNW1kcUlsQU8wRldhMDcyTkIwVTNLRjBobnJpOHlPNVhvY0F3OUZ6elRTaU5WV2M4QkJkZWtiYkx6WWhsN1R0RDU2Nm5XS0xhZlp3NG9tQzJ3UEdtRjVBUUQzdw?oc=5",
-     "published": "2026-12-27T08:50:00+09:00"
+     "title": "부산 유통가는 지금 '외국인 모시기' 경쟁",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51V0ZsNmRMRXZoQV83VW1UdU1uYW93a1NBNnhRNHZPR3pBVGppOXRTSmJ1dGZhWUZQazNXYUJTY0F4MDNsX0dOQTJVZ2ZzNW1UazBhelFR?oc=5",
+     "published": "2026-12-27T17:11:54+09:00"
     },
     {
-     "title": "그거 속옷 브랜드였어?…제니·카리나도 입더니 '대박'",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IVkgzVnRGWWxZYmZiWjhzOEFoX2xuckpnUlFjdVZaWm5DdG0zVmtRYThBbjAzLXNCZkY0RGJNOFpkb3Z6ZmpUWUs1LXMyQk53azZFU1g1aGk2QQ?oc=5",
-     "published": "2026-12-27T08:46:00+09:00"
+     "title": "연말연시 성금 기탁·먹거리 기부 등 '온기' 나누는 유통업계",
+     "source": "한국일보",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PaDE5OEpBbTlNU0xKVUl4OWxPUnZGVm9VVkM1QzlUMWx4QUVvYm9RX1Q1ZjhGam9kVC1UbDE1S1RkVEhHTW9uWmRGY3RLUWJzU0JMRVBSQk9yNjVKc2xFaHdJWmFiVllWZlB4M09ra2VORFnSAXNBVV95cUxNT2gxOThKQW05TVNMSlVJeDlsT1J2RlZvVVZDNUM5VDFseEFFb2JvUV9UNWY4RmpvZFQtVGwxNUtUZFRIR01vblpkRmN0S1Fic1NCTEVQUkJPcjY1SnNsRWh3SVphYlZZVmZQeDNPa2tlTkRZ?oc=5",
+     "published": "2026-12-27T16:50:00+09:00"
     },
     {
-     "title": "백화점 4사, 설 선물 사전예약 돌입…최대 60% 할인",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kVlV3VTMtSDRsVmpfenpNQkFZZUpUY0xZRnNiWXJrSXRVSVVrMEZLWkw5NTBEblE0eUdpSHNlSURjbjAtZUNnLVVueGRMbjhXU3lPXw?oc=5",
-     "published": "2026-12-27T08:46:00+09:00"
+     "title": "BAEKHO(KANG DONG HO)社群貼文 - 아!! 동호한테 도너츠",
+     "source": "Weverse",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XSXdhTEV6TGJlWk1pcUJka3FwYWppMW05TWd5cmJxNEZrcGY5Zm0tSHRXZDBEcXJRbEk0cEhyMG9aR0w5U0dqN2JPdklLRFUyYUZmMVdiWlZPeFg4TVdmX3JnOUI?oc=5",
+     "published": "2026-12-27T16:49:03+09:00"
     },
     {
-     "title": "추위가 깨운 난방가전 시장…롯데하이마트 매출 34% 증가",
-     "source": "스트레이트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmNndBem4zb2xBMjBjdUFXM3l0WGhiSmJBdEpWM1Y5S2NDR01rbXI2SExjV3kyemFzZGEtMVpPV3lqazZ6SG9jbnpxaWdkRHhfUEtqQ3RkVWduZVdYXzlEdkd4SFRVNFZVRkhNQ2w3TFhDLWPSAXdBVV95cUxQUzZVVTRCVUVrNmM0VGM0X0hsNE9zQnFMS21vZy1EdkpmWnBuemNsalRVdF85eGp6a3BqSEhNMzh3dzBJc1p4UzhPY3liNnprTUxycV92TXg5U1l4NlF1VUhJVzYzMlhpbmlFNWZxcW9ubmRoNnZsVQ?oc=5",
-     "published": "2026-12-27T08:45:00+09:00"
+     "title": "윤승아, 편의점 나들이서 아들 향한 애틋한 한마디",
+     "source": "톱스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92Y1g1ODlVQUs3YWVmLU83XzRTTUZGa192dl8zQkJLa19HMzBnZTVWUjFXRk4tLXNxWGY0QkZBTlNxdE5OTWI4a29UM19YanN4YTlvV2tSLTlzRm50S0VUZXladFJhRG8tU3A2ZTlvbWR2QQ?oc=5",
+     "published": "2026-12-27T16:45:06+09:00"
     },
     {
-     "title": "“카자흐스탄선 김밥, 베트남선 떡볶이”…올해 해외 K편의점 효자 상품은",
-     "source": "서울경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTk8xQVRwU2UxNDdUV2lqMnloT0xHMUljcDFfNDQ5VGZRZHZxLUhRLTJON1BCT0FKS1JpQ3RubnI1M3ZtZjNjWUJLaE9ZdFQ5cWfSAVNBVV95cUxNTlMxYlRZSGtLVDdBalI4VEhCTjk2MXhpS2ZYSlJnZGJjQW1Dcjk4SlVxUUk4RXJmOEZralhVLWNNY1F5YUhHT184bU9GT0piM2RtYw?oc=5",
-     "published": "2026-12-27T08:42:00+09:00"
+     "title": "호그와트 마법이 생활용품 속으로…LG생활건강, 해리포터 한정판 출시",
+     "source": "전남일보|진일보",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ya1h1aTlWTDhkX1plYTFfMHA2YTBVSzVnSFJzQlpKUU51TkhRSTZpSlVYdFpPZ3F3VldUM3Mwb2QyU1JYM3NqaHFUdHI1YmE3aWFLX3Z4NW9vU3lWblNhcWVWYlpSV3hnZTZUUGpBNA?oc=5",
+     "published": "2026-12-27T16:44:52+09:00"
     },
     {
-     "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBONFNONjdrRGxicXhaaWhyOFBCZkgwOTBaeEFmRjBpMDVBbFdvSWRGZDlqeUlXMUZfWDhRN3BnQmo3azY1SEJ3YzE5Uzl3NkpuYUE?oc=5",
-     "published": "2026-12-27T08:35:52+09:00"
+     "title": "크리스마스 지나면 새해 '카운트다운'…유통업계, 새해맞이 집객 경쟁",
+     "source": "스포츠한국",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pSUFXZTI2ZE1JSFVmNWtCbVNDU20zbFhkemdRdjFRVHltNF9LQWp0QU1IZTJPbEZIV19MeGFJOHJrQjdCTFk4SEEzNFJRVUt3UV8tSXRHckJRRVJSM1dqaGloWWxpS3BxbWVTNFNLOHDSAXRBVV95cUxQZWR5aERFWjhnTU0xdzJHSzZWZkoxdEpHNXZlbk1KNHdXa0xocGtBNHFpZ3MySUc5Y1FrNGFaMGNfNlFPTkxGLWVpRWtSMEJuWXRHZzdlS1NIUThKOGtBWGJmdjdhSVNFSWVZX210a2dsR2MyYg?oc=5",
+     "published": "2026-12-27T16:15:00+09:00"
     },
     {
-     "title": "[2026 리와인드] K쇼핑 열풍에 올리브영·무신사 관광 특수…면세점은 한숨",
-     "source": "스트레이트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ORWV3R2VyUkt1NEF6NnQ3Wi1GaE81NnUzaUxfY2djeHh3TGctbmdGY1JHckExVTJJbnhsOUJoTVh4eXltd1RaWGxabngwTWEyQkN6bFFVakw4dUFHbjJJMzI2bDF5NWVIa3Iydy1SOHp1cUHSAXdBVV95cUxQdnNCYWEwQW9VTjR4Nlg5VWVScndRd3JzclZFaXBCTC10Sjg4M2tWbm5jRWVuQ2tKcjJMNmxoSmIxeFNoN0Jwb3ZCRk4tdkJfQlJHT2xRODRNYW95OHFTUFlFcVdIdENoQ0hvSXhvdEpuOFNJOG55Yw?oc=5",
-     "published": "2026-12-27T08:35:00+09:00"
+     "title": "산안법 보호구 등 미인증품 유통 차단",
+     "source": "메가충청뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LVjBuc2J2QnBuUVkyVzloNzNIRWJfOEpablNSYUpSV2x4c2I4OWZEZlo5cTFVc3VmMHhGT1dnd0h4eFRfbDQ3MEFUaDdHYWNCVGRxSDZfSDJKSGxXdWYxVzRKNTdCcE45Z25LZA?oc=5",
+     "published": "2026-12-27T16:02:27+09:00"
     },
     {
-     "title": "성탄절 CU서 쓰러진 외국인 여성…점주·손님들이 생명 구했다",
-     "source": "파이낸셜투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3a1NtOGNqQV92em9jNG1JMW85TUZfSzUwaFI1dFZxY1BGTFNPNkd2bFFpUDkxRFlkZFhKV2RDalA2bklLR0h5Z3VDZ3N5OTdnUlNFamQ2R04wVDRlX3FLTVFxRzNvZ240RVHSAW5BVV95cUxQUkZJbTJySWp2MklZTV9YOHU0QS0tb0VQeXBHamVwcHVfTEx3dUphc01sbVZmQmJleXpWYkI0MGxYTUxYSjFlOE11SjY4M2J0aEhJYlNaX1U3V1NGblR4U21icS1MZ0pnOWg3aWpzdw?oc=5",
-     "published": "2026-12-27T08:25:47+09:00"
+     "title": "\"5000원대로 뭐 먹지?\"⋯AI가 CU 도시락 골라준다",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kSi1kdGYwV29lSmpsQWdURnZBX0JqN0JNbjVYRGUxeU5kN1U1S05PdmYtZ09pdXFPcnBNQXQyOW44NzJSQzlUZDF3NA?oc=5",
+     "published": "2026-12-27T16:00:40+09:00"
     },
     {
-     "title": "CU, 챗GPT·클로드·카카오툴즈 AI 연동 서비스 오픈",
-     "source": "싱글리스트",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVE5RR2hlTWtMSGEtUTkwc3YtbmxyQlRNZWVmajhUTDBrUjdObWQyT21UWVNvZnJycDhDeHJmeVB3d1NkbW5ybXNTdk1YZ1liclVLaElRNWMyQS02QkNGMmR6LUdPZw?oc=5",
-     "published": "2026-12-27T08:18:34+09:00"
+     "title": "‘백화점 재고’라더니…SNS 패션 라방의 두 얼굴",
+     "source": "시사저널",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81a3dpblhNd2dXWDd3VWFyV09adnVaTWVfZVZ2QURjcFFtdENUSnFwNjVyNzRWRlN0R2RYSUxiQmk5MUdLS1dEaVdEeGhXTEVRYllmZTBzeF9ZRElQVnd3T29KN1RLRk9yazdUc0JDRdIBc0FVX3lxTE9QTFNDYzFiUUYzWXR4czRrUjQ4YzVQQ3dVcDdsOE1CaUt5UEdueDlsWmpmN0NtY01RYUVjY1RrUlpJUXMyemlpRlUxVkotVDdaeHpjS0x0UmxwaXBJbWRoQmdPQnI0RzRHVHpremM0VXFVMUU?oc=5",
+     "published": "2026-12-27T16:00:00+09:00"
     },
     {
-     "title": "대화창에서 끝나는 편의점 장보기…CU, 외부 AI에 점포·재고 데이터 개방",
-     "source": "팝콘뉴스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JLUw4SEVNR2JGZ3FCUU5JM0hPSUNNVEdNWFlBN2toWlVoanJSWWdXUEtKQVU3dEZkYWtOaUJ1Z1VwMnFvME8yYW9panFOUERVakdfYW93OEdMV1dhb28xMGVhTkNzY1NOX2hXYk9ZMNIBckFVX3lxTE9QYXN1WHVseHZKSV9xRk9rZlQ4engzekdJeUdobmcxU2ZxY1lWVk9VZkdzeWtTVGw5dTBRcFpjdG5ENmdQQ0RpUVhyTkNqNEI3cFRGRDhqcnlSdFl2TFN2b1BYQkZZUXBUZjUtSXRjNC1mdw?oc=5",
-     "published": "2026-12-27T08:16:21+09:00"
+     "title": "CU, 챗GPT서 상품 추천·재고 조회…AI 쇼핑 확대",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PT0N1S3hhTVREaE8zSzFqc25xQ0pXNGdWSFJtY3NVVkk4RWhydnN3cjlzYnlfdHVVSHJvRGlNNzBiUEY5MVB0aXFyS3ktT0ItejFmNDBCUGFScEtH?oc=5",
+     "published": "2026-12-27T15:55:00+09:00"
     },
     {
-     "title": "3만원 통조림부터 3880만원 위스키까지…대형마트 설 선물도 '양극화'",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13WDY1bjdwTXA2ODUzOTVSOGZENXVydjk1Tm52cWdTNGcwZFpaeUpQRkE0eEVpUHEyWXdBdjFIbmRETlMtMkt0OEVFS3E2d0J6UVFlOE14LTV6d3hPbW9F?oc=5",
-     "published": "2026-12-27T08:15:00+09:00"
+     "title": "한우는 200g씩, 굴비는 순살로…설 소포장·간편 상품이 대세",
+     "source": "한겨레",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hckp2MnFVUFlqMUpQcHBLUlNQZGhkXzNNNjVSR3cwX2JNT21JN1FGandtOXJLb2N1YVJrSFJZYVQ1WDhwS0t6NC1TUFFWMGpnd2w0dzlDT01udWdPc3pEc25PZno0Z1RrVzhDLTA0S3BSZw?oc=5",
+     "published": "2026-12-27T15:48:00+09:00"
     },
     {
-     "title": "크리스마스의 기적…쓰러진 외국인 심폐소생술로 살린 CU 점주",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMGxNUFNMQk5rVjBrVkVzSS14c2ZiX2wtbkJBd01wYV9ZTGhlU2lTWWRFX1ZjdWpQWDVPRThuV2EwV1lWeDViU0R0c292aldaZTNSSGNKMjJxQzdXb2xrOdIBeEFVX3lxTFBMTnhfcmFRZVRHZjNwM2pwOU1KcnRRV2Zhc1RJZlM0c2R4Q21aYk5jUjVmMDRfOXlVSjVLS1JXU2Y2bFVTVVJjc3o0dVp4Y3E0cWJrWmJQXzk2d3BoMDF6TTZOOFFxWV9JOWpZQXVfYlJFUjFoNUdCeQ?oc=5",
-     "published": "2026-12-27T08:04:41+09:00"
+     "title": "크리스마스의 기적…CU 점주, 심폐소생술로 외국인 구해",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PWUZBcktGTE5fWDFhOHYwRUNHQ2RBV2FudHVvVjk2Z0VYeXFKSUtRRVJrcDJ5NXpYbFI0aFFfWEUwblZHMjBqWFVua1pTSlNIY2VDNjM4cTZLaExK?oc=5",
+     "published": "2026-12-27T15:46:00+09:00"
     },
     {
-     "title": "[집중분석] 프랜차이즈 1만1551곳 늘었는데 일하는 사람은 8만명 줄었다",
-     "source": "더퍼블릭",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41SHdTLUNncTdoM2ltZTB5eU1rRjRyeEp1LVlabGMyTEJReTlhb015NDBrUER6a24tRElhdTQxWFg5QTBHcmxnS1RSTzNuYWRWRWZoODJxMXRjMi1RUl9WaUROa3BxOU8wM2cw0gFvQVVfeXFMUG5tbGVRM0FpeXktUkZ1WGgyNDd1eklMOUstRm5aQ3NMM2NWZ1VqSUsxb0tqRFlqTEd3d3ZhR09jWWpBNjlmeTBDZ0hRYy1SWDhENlBqUUNmUWN6dUJsTUZ4cXh0N0FJNVFFTWVhMFRz?oc=5",
-     "published": "2026-12-27T07:53:57+09:00"
+     "title": "먹고 싶은 것 물으면 상품 추천부터 재고 확인까지…CU, AI 쇼핑 확대",
+     "source": "스포츠서울",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kQ2x4TXozMTVUR2FBck5tZDVoUTU2d3EwR2lOTVNfMndCUW9hMG9TbjJiTnJDNFRZSzFxVkdhZWN2ZHdhS1VaVkQ2ZHFYMkYtS2czUzRISFA?oc=5",
+     "published": "2026-12-27T15:45:35+09:00"
     },
     {
-     "title": "연말 대목에도 문 닫은 홈플러스…재휴업 한 달, 밀린 월급만 넉 달치 육박",
-     "source": "동아일보",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNU84dy1jZE00a2Nqd3NvOWFPRWo1RFQ0cUducDlhNGtDSng0M1psdkY1UFFaRUdvX2xOdEIyU0hGcl9OQi1vbE5wYnpPb2E2bk9RRFVuRzhSdWdXa2pMY1VJUVFTazA2dVNXVUpuY2NOS3NvaHfSAWZBVV95cUxOQXA3akk2ZmNkVVJZUFpyMm50UUVydnNmTm1ISnRnQ1pLdkxjNUFiSFJfWGFqdTJSaDhDYTVUMFJvT0ZVQU9ZQkdTQmFIOVg4QmpOZHoxZFNSX2dUSFhwTmdZdlU4bkE?oc=5",
-     "published": "2026-12-27T07:36:29+09:00"
+     "title": "가맹점 늘리는 슈퍼, 신선식품 키우는 편의점…근거리 유통 전쟁",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSk9xTDRyYWJHOFlYRkpod1d2REw3enYycUdCdmpCcjl6cFY2VUxTME8xSEYzRC1QWTNid3I5Q0NTckRnVW5UbzM4VXNVSGc3QV9TWUR1Rk9WMEF5VG5ldjVfaVVXb1A0RDhEMGRHeHVpeWJ1Z1dFLVdZNUdWUUpJag?oc=5",
+     "published": "2026-12-27T15:36:28+09:00"
     },
     {
-     "title": "국민과자 제치고, 하루 매출 1억 돌파…출시 5달 만에 ‘1000만개’ 팔린 한국 과자",
-     "source": "위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PMGV3cFoyOXEwNFo4eUhqMlpBc2hPTVJmQVJzTzdTMzVNdVdsZzRWV3hWMnNBeEZhZ2dtS0o4dFpRdVJmRDFWS1AxUUgtdzd4dm52SU1B?oc=5",
-     "published": "2026-12-27T07:30:00+09:00"
+     "title": "제주 프랜차이즈 밀집도는 높은데 성장은 둔화",
+     "source": "한라일보",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YQXlFbURCUnBjYjFvMUl1OW40b29iU2FBY0xLcDdwU1VhemRnS1FOdjEzaVJPbzRXaTgzWXVVYUx1RTFlTm04S21pNWczTGZRRHloXzI3OWh1NDJHRzh4N0JiZFVWZjA3S3c?oc=5",
+     "published": "2026-12-27T15:36:19+09:00"
     }
    ]
   }
