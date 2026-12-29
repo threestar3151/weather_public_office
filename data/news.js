@@ -1,15 +1,93 @@
 window.NEWS = {
- "updated": "2026-12-28T19:58:45+09:00",
+ "updated": "2026-12-29T12:22:31+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
+     "title": "방송 협찬 규제 풀고, 온라인 폐차 중개 허용…‘경쟁제한 규제’ 20건 개선",
+     "source": "한겨레",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yUzFoVDltdGRoZW1kZFVWSWdBbE5wVFE5U3V1dnhsUEM4Q1BSTnItYnhCb2hNUFJPTW45NnVvSEsyUzY2TFQzSFo5YVRkM1pyazg0Yl9aZVRnUDFEd1YtYW1vc2RLSnNMb3pJMWdIcmlYdw?oc=5",
+     "published": "2026-12-29T12:05:00+09:00"
+    },
+    {
+     "title": "편의점 상비약 늘리고 폐차 가격 비교 허용…규제 20건 손본다",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NZEh2RTJBQmU5WXlQUldUaXZ4QVZTYlFjTnhRX1NUVFdtRUFSYkhsdW84dXhvRFZKRmNTOXNMQVZXUjM4QlhoZTJlYmNEZ0ZkdTVvV3VEczlCNEdXa3Q2ZA?oc=5",
+     "published": "2026-12-29T12:00:00+09:00"
+    },
+    {
+     "title": "편의점 상비약 품목·판매처 확대…온라인 폐차 중개플랫폼 합법화 추진",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXOVNyWE9IMVAtUThJR0RLQkxjWE1oQ1o3RTdzS0tjTVNGclVPV1NraktMOFBYX2Vyd3h6M09PYXU4UFo3TXNaenJrTlc2NGRDLXdPS0FaclVSQQ?oc=5",
+     "published": "2026-12-29T12:00:00+09:00"
+    },
+    {
+     "title": "오랜 숙원 해결하고 미래경쟁력 기반 다지고… 뒤돌아본 ‘2026 중소기업’",
+     "source": "중소기업뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QSHJVcFBhMXRFbTZRVTV3RTRURk4yd3ZGNzl0dW5NZURVQmswdHRqRkxSLXNOdnJETks0QzUzenJrU0lVYkh4RjE4WWlSZjJmZEF1RTdTNVU4UlhTUUNxNFQ3UmVvQnRJWHRMa25R?oc=5",
+     "published": "2026-12-29T11:42:06+09:00"
+    },
+    {
+     "title": "\"뚜레주르 케이크는 시가?\"…판매처별 지나친 가격 차 논란",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NaGtRVHR4b0NFMzM0c1JOZ3dHWU14T1FMOFF3NHp2T2FXZ3FQVS04WUdnV3J5b2JFYU9zUi1ieGM0THdPNGVzYl9LZFpUOVp1NDZxUnBn?oc=5",
+     "published": "2026-12-29T11:17:37+09:00"
+    },
+    {
+     "title": "노동법보다 쎈 가맹점法…점주단체 난립·스파이 우려 '봇물'",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MaFhfbnhxSzVuaEo4UDdkLWI3OEVnZ2EzdkdrX1U1YU56b2FqV3RlS0ZXTl9pNy0xbzZ2dURkWGZmbzU0X3ZOUGZzdE9UeXAxSVUza2xkbnZyRGRWWkxrVQ?oc=5",
+     "published": "2026-12-29T10:18:56+09:00"
+    },
+    {
+     "title": "주 14시간 이하 183만 명…최저임금 기준 15시간째 1시간 4만 1,280원",
+     "source": "사례뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTcjV1TDllTm9DYlA1cTFxUXBpMXJqYk0xalR0NDFuNnV0cnNWTkhoZVNCMHhucjRicHNZZjBWTDAwQm9qelN0aDFxbmFYQkVGVTgzQVh2cHpfeEFkaFJNeVhqMC1xNFdPakpN0gFvQVVfeXFMUEEzYTk1ellGRmx4R2VxOC0xcDV2TkpnRWotZXpzS0drY3ZETlNwRHd3eHFVUm5iRzdGSlZJYkxhRFdMaUpJRk1XZWx0WlpNSm50clRLX3ZYU1R3T3N6WkZPXzJSNE5kWVQzaHhxbFNF?oc=5",
+     "published": "2026-12-29T10:02:02+09:00"
+    },
+    {
+     "title": "2027년 새해 달라지는 노동·임금 제도",
+     "source": "용인신문",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6RWdsekgtMWxEa0dmVGoxNmYxUEV3ODZ0S2J6cUJfTGF3cXJUMzlpdWRPQ1NhQ2tWUExxenE3OC1id3MxYVhXSGEyYjVlbHJGX3lseVl1ZXZVLThRMXdILU5sNkM?oc=5",
+     "published": "2026-12-29T09:57:52+09:00"
+    },
+    {
+     "title": "배송 경쟁은 더 치열해졌는데...새벽배송 규제 논란에 물류업계 '셈법 복잡'",
+     "source": "팝콘뉴스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GaUR1VjhhZGhnYUQyVnQwVUg2NkdONGJra3VvZlNsdWNRc01HZTBSQkRIRmp5UnlPWktURlRKbUI2clhtWC1EN0VselN4al9majZFcklfWVJZbW82a3BkU3ctbjhaOWw5SmdmRGJNWdIBckFVX3lxTFBfNUhZTVR5bk5EYUcxeng3bUhBSEtLckFaTGo1Uk00YmNQcldRaFk0TkZSd3U4cDNJNDNkVHNVYjRTZC1VQldQUGVJOG9WbWFVV3pETTdXYzNMYUJmREN4aXFsRU10MjBZcVNFNkhRbGZFQQ?oc=5",
+     "published": "2026-12-29T08:00:00+09:00"
+    },
+    {
+     "title": "[P.O.W.E.R 리포트] ④ E - 식탁ㆍ매대까지 넓어진 감시(Enforcement)",
+     "source": "대한경제",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HVk5HMUkzeUphcnZ1di1KeU9OSTczeThQdmE4SWw4WG1wMG1wVFdfOUZCNTdhNXNMajMtQlFBUU5nelE2dElISHBVeG4tR3lRekNYQzNzaXpzeF9VU1lMV21rMnl0b0htdE5LS3BBQ04xUU0?oc=5",
+     "published": "2026-12-29T05:40:18+09:00"
+    },
+    {
+     "title": "대형마트 안 매장도 권리금 회수를 보호받나요",
+     "source": "로톡",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vNDkwWDd5QmhyRHRpVEpfbEJXOGNjelF0RllDMlF0Mm1oYWs1cS1Ib2xJOVJuQTZCYXRmY245Y3czcl9QUlJqRnFkNDdwSHM?oc=5",
+     "published": "2026-12-29T00:18:15+09:00"
+    },
+    {
+     "title": "강원 부끄러운 ‘쪼개기 고용’ 1위",
+     "source": "강원도민일보",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oN1oyX3NnQ3kwSlFpcXNGeGJTUVRPSkxoODVJLWR5T3V4SWMwckctaldCazlCX3U5TUtHWWh2eUJpYm1OSW1uX3FWQWlpeU9sMTZmdVhWSksxMmxVeFNnbUp0N1hpT1ZC?oc=5",
+     "published": "2026-12-29T00:05:00+09:00"
+    },
+    {
      "title": "[기획] 직원 3명·재고 ‘0원’ 벤더가 5년간 170억 납품…GS25 ‘통행세’ 의혹 쟁점은",
      "source": "알티케이뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91X1cwQ3dfN2RwLTc0eHR1QVJxU3YzUU9XOE9ILWktY1Vfd2VRUlk2bDJ5TnFqNWRVdk9mcHRjUWx2M0hDcTVXU2lYcl9KS29xbG45X0RYY1ZYVjB6clJfUmRRZk1zcVlFRXN0Tw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ObjNnWGktcS1jY0dRSmJHek8tX1dPR09EWkVWQ3FtbmV0MFJtV09tX01rR2lJTHRheWhNWllQcjB1YzFIYXhROGEwZXpId2xhYmkxa1VVV2Z5WFZLQk5aZnNLZ20zeEowdHZSTGFR?oc=5",
      "published": "2026-12-28T18:48:01+09:00"
+    },
+    {
+     "title": "대만 편의점, 계산도 커피도 '셀프'로 – 세븐일레븐 셀프 서비스 연 2,000만 회, 브랜드가 볼 4가지 - 마케팅 - 정보공유",
+     "source": "아이보스",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhMHBIbnEtbXBpOHdQU3YwRDJqeWhjc3U3bEItQ0hjMmFSYkpmMk82X0JscmF2SEJxYVlzT0tidjBCMXFBU2Q2UHNNLXVrZGM?oc=5",
+     "published": "2026-12-28T18:18:48+09:00"
     },
     {
      "title": "‘1조 몸값’ 맘스터치, 본입찰 해 넘긴다…관건은 가격 눈높이",
@@ -46,84 +124,6 @@ window.NEWS = {
      "source": "인천일보",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQk5SN1RyYjR4dUMyOWdGMmJ5Vmk0akNyWk1yMFpYMzl2RnVicUNVT2pNbV9GMnB4Ylk4OTBnSWVmQTBnbDhNN0hXV0Z0dWV2VjFJNmIwWHROZU5IQTFUamZfUTdsUTdlX2dXM1RqNFY?oc=5",
      "published": "2026-12-28T16:02:00+09:00"
-    },
-    {
-     "title": "[이슈플러스] 담배 자판기부터 온라인 쇼핑까지…전자담배 비대면 유통의 '빈틈'",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02ZXhKSVpvN2xETTVtNHpPem92Y3NvSlhuUXNYcXJfSTFfenZCZVZ5MEpfSEIxQ3NCc3VZZHoyUjdFRmVmVmNROWtORWp3dw?oc=5",
-     "published": "2026-12-28T16:00:00+09:00"
-    },
-    {
-     "title": "메가커피·에듀플렉스 꼼수 막는다…판촉 동의결과 공지 의무화",
-     "source": "한국신용신문",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xOF84cnNxcDJqQVM4TG9rOFRlRmdfcEMwVk1aSS1tU1poZ0YxWFBmalNMcVIyUGlOTHFoYjM1NDZKaXdCNWdac2JjYVdveXFCNHNVZndnMFBCQU1DSVRabnVOVmI4WV80SldV?oc=5",
-     "published": "2026-12-28T13:49:00+09:00"
-    },
-    {
-     "title": "대형마트 안 매장도 권리금 회수를 보호받나요",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vNDkwWDd5QmhyRHRpVEpfbEJXOGNjelF0RllDMlF0Mm1oYWs1cS1Ib2xJOVJuQTZCYXRmY245Y3czcl9QUlJqRnFkNDdwSHM?oc=5",
-     "published": "2026-12-28T13:05:01+09:00"
-    },
-    {
-     "title": "“본부만 배불리고 점주는 죽는 구조”... 38만 가맹점주의 현실",
-     "source": "한겨레",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1paWxTbjNjeVlnODlqTkYyVGdIQ2xZNEt4LXpsaFpKU3Vud3NNbEkxZVVLaXp4WjdMUkVSN09WRnkzYkZ5bVlYWGxybHJMWTA0a3R3OGF5OG5pdjVPdFhMZE94MmM0UUtvVnB0V3IxNldKdw?oc=5",
-     "published": "2026-12-28T13:05:00+09:00"
-    },
-    {
-     "title": "올리브영 천하에 뛰어든 무신사…막 오른 ‘뷰티 패권 전쟁’",
-     "source": "시사저널",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUNTBhRm5WMnJObVBEdTJnb196eUp2VjJ6T1pLZm1VdHEwRDFGNGZzc2NFbEI0RDJQcEtTNWV1dl9sb2hMMDA0R3UzTlVpNDZ5dzZkQjVLSjF5RnpJQlY0TWNNeWRjN3J5aTg5M2V1Y9IBc0FVX3lxTE9ENHJVYzR0b1J5by1qVGdUeGt1MTZtSVFWa2c4V2xxaFJ6VFk5WEJRNFdfSkE0a1llaGRyWUlWUmQyd1RGVk05WWxCS09rQnlEd3RGcS05VjFWTHo0ZXV3aTNoR0pRVEVVVFZCZGdfcjV3Nkk?oc=5",
-     "published": "2026-12-28T12:00:00+09:00"
-    },
-    {
-     "title": "“편의점 뚫거나 댈구 해주실 분” 게시글에…이 댓글 수두룩 [법망 비웃는 ‘유사 니코틴’]",
-     "source": "문화일보",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52eXMyNnQ2SzBMLXRzZXc1V0ZzQ2c4enliRWhzbHZWOGdVdkJ4U3FmTVJKenpabW1pLXhZMVhGMzU2dGNsLTZqU2lUYThXbGpw?oc=5",
-     "published": "2026-12-28T09:19:14+09:00"
-    },
-    {
-     "title": "투썸 인사시스템 해킹 피해···주민번호·급여 내역 등 유출",
-     "source": "서울파이낸스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jZWFKNEpnX2VadHRiOXIxVG13NWNpVVRNckpNekVNek1wM21UT0JKQlk0dkl5TTRSRGh4aEpVdzdZZ0ZJM2RTNVdvRE5UdHdxeGFDQjRKNGlmLWVrSUNXY1J6OEttaEczREE?oc=5",
-     "published": "2026-12-28T09:10:47+09:00"
-    },
-    {
-     "title": "[대리점#7] 아디다스코리아 대리점 불공정거래 과징금 2억 5,500만 원 부과 받아",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GeVFjZUd1b2VJcll2blJ0SVRGalBWS0oxcFZvX3hpeTFaSWMyc3FFZnRVZ1FGOF9NV1I5cEFZbE4yZUU5cFR4VkdNYTM5blE?oc=5",
-     "published": "2026-12-28T09:08:43+09:00"
-    },
-    {
-     "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…주민번호·급여 내역 포함",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tYUtFbXVFUFZIWk9TTTR6b1VybjNtWjYzYzFPOEdRb1RpMmdJNHZkOEhXSm1STG1VdWg4RDZhdkZMUFl5REIteW14cDlId3JnVUQ4Vg?oc=5",
-     "published": "2026-12-28T09:02:00+09:00"
-    },
-    {
-     "title": "백화점은 1조 잭팟, 홈플러스는 셧다운…유통가 뒤흔든 1년 [정지은의 유통킥]",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zYmlwdlI2UmN1d05pT3p5V28zcEJybGZIQUlyRWRrekNid25OUnRrQUJyZFpKRjVaa1VBRVBBTU9wRjNyOWFBQWRhLUVySXg1NUY3LWphZjJNdw?oc=5",
-     "published": "2026-12-28T09:00:02+09:00"
-    },
-    {
-     "title": "[아듀 2026] 유통업계, 성장 공식이 바뀌었다…소비 양극화 속 생존 경쟁",
-     "source": "스마트경제",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1za0JLeU5QRzdTaGpSV1E3c0hGSVdWTGRReWFLYWN6UDlDdVpKc2x1Wl9KemxMOV9ZSThRM1BUMURLVUNoTjhlaXNVODhhYXpOQVdjQldKN1VldklKaG9mbVVrRFBSVDJxT3c5S0YwREQ?oc=5",
-     "published": "2026-12-28T08:00:00+09:00"
-    },
-    {
-     "title": "대형마트 옥죄는 14년 된 유통규제…온·오프라인 공정경쟁 해법은",
-     "source": "법치뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ESVFSbHROSXk4WWFyclc5ZTVmNFE1RDU3U3FGY1hhb1NTRXJKUlQ5RFh5QkVpM1M4SDZwaE81dVFRbHdRZm54dWpLWngxR1FZVmdNUHNtaklZYUNQRFZwSDR1d0JpUdIBaEFVX3lxTE1WNGp2cUJjWTI4b1ctUDl4TzV5Ymg3QVZJZHB6S05HdGV1bXQzX0dxWkFLbEUwclJzUHdsTWVZc2NaM3ZxODhvWTlxWW9jZ2xNX2ZEalVUTWM3RGY1NE9TcUpUX2ZpM0Fu?oc=5",
-     "published": "2026-12-28T07:10:00+09:00"
-    },
-    {
-     "title": "[약관#12]유학 취업 컨설팅 계약 해지 환불 불가 약관에도 불구하고 승소",
-     "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jcWs3TFRFSTBWYTFaUWtlR0JPek5oS3k0Q0ItVmZqX2VlZDhIallqa21CY1RSU0szSUlwZDF1di1pYVdOM2dGNzhXVFVHclk?oc=5",
-     "published": "2026-12-28T05:36:27+09:00"
     }
    ]
   },
@@ -132,124 +132,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "日 세븐일레븐 복주머니, 쿠폰 빼면 350엔에 실제 작동하는 매장 모양 시계 받는다",
-     "source": "위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TY3BmanFIVmtvV3IzZ1c3dFNLZVV1eHF0SlpWQ1lRMDNBeGFQOGhEa1BEY2dRNmgxZDBjbmhyVklYY0ZoaHQxTEJwYkFySHNLMnVfNEN3?oc=5",
-     "published": "2026-12-28T19:32:00+09:00"
+     "title": "\"술 마셔 머리 아파요\"…편의점 35%가 타이레놀 권했다",
+     "source": "약사공론",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTmljMnZtZ3ZIalNiYnFSd00wbHp6M3hleFdJQjhEaEtHYWp5YlJrVGgwUjkzNzVjVFFCeG9TMUZzQ0RYbHVVS2kzWXNsRkQyNnl0eFNwdzlCTXYtblB1UkFKdmZvUTFlWXU3ag?oc=5",
+     "published": "2026-12-29T12:00:00+09:00"
     },
     {
-     "title": "CU스쿨 서버 뚫려…점주·근무자 4만8천명 개인정보 또 유출됐다",
-     "source": "공감신문",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HMHNySEVzb01SWV9FOFNEREdkUlROd3ZiaVRLTVNaTUJLMHN2aFIwbVpSdnVDY0g2Q2cxSVN4VlIwSW5jZEFWSE1RQWZaVHpMWG1FQ1p6VXpYbHYwSDE4SlRya1h3Qm8?oc=5",
-     "published": "2026-12-28T18:50:02+09:00"
+     "title": "편의점 상비약 늘리고 폐차 가격 비교 허용…규제 20건 손본다",
+     "source": "아시아경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NZEh2RTJBQmU5WXlQUldUaXZ4QVZTYlFjTnhRX1NUVFdtRUFSYkhsdW84dXhvRFZKRmNTOXNMQVZXUjM4QlhoZTJlYmNEZ0ZkdTVvV3VEczlCNEdXa3Q2ZA?oc=5",
+     "published": "2026-12-29T12:00:00+09:00"
     },
     {
-     "title": "[기획] 직원 3명·재고 ‘0원’ 벤더가 5년간 170억 납품…GS25 ‘통행세’ 의혹 쟁점은",
-     "source": "알티케이뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91X1cwQ3dfN2RwLTc0eHR1QVJxU3YzUU9XOE9ILWktY1Vfd2VRUlk2bDJ5TnFqNWRVdk9mcHRjUWx2M0hDcTVXU2lYcl9KS29xbG45X0RYY1ZYVjB6clJfUmRRZk1zcVlFRXN0Tw?oc=5",
-     "published": "2026-12-28T18:48:01+09:00"
-    },
-    {
-     "title": "간편식 늘리는 슈퍼·신선식품 키우는 편의점…1~2인 가구 장보기 시장 쟁탈전",
-     "source": "더퍼블릭",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnQzhobElNZG56Y2JQTlRLMmhpLVFrNDhDTlBfcl9mWHJpZnlXTmJWWWFnclZpS3FsSjZrRU5tUkRFY2tTeVZ1WVdqeVREUzNMOVdGV1RJUGhLSHpDZld5Sm5ISVpFRXBodGFr0gFvQVVfeXFMTmhfMTJHRmJkdmNtVjFrTE1Gb3Ezd2syN25WN1REWE1OOWxCZTZGMVpDVERJRUU4ZFJGbXE5bEFZTDRpV2RSSWRISFZfTldlQ1BLQlBfVE1QNzktMnJDRnpMd1QzVU8xSDBiN3dfTXpZ?oc=5",
-     "published": "2026-12-28T18:45:01+09:00"
-    },
-    {
-     "title": "[시크릿노트] 유통기업의 개인정보 외주화…보안 책임도 외주화했나",
-     "source": "kjtimes",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XaDVQcmJyOUJVb2NoRHl1VDRaNURnQkdEZjJaam5QUWo1U1VELUkzRmVqZHR0YkRJWWJ0MU5qM1FQVHMtOXZpaHZPRDVKdWtUNXprYVhtOEx5VHExMDlN?oc=5",
-     "published": "2026-12-28T18:43:34+09:00"
-    },
-    {
-     "title": "CU, 점포 관리앱서 점주·근무자 4만8469명 개인정보 유출",
-     "source": "파이낸셜투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03V1Exblc3eUZkY3h1LWdIeEZCa29KQ3RNYWh6RlNPcVBDdk1kakRoVUdEUGNDQ1A1ZkUzbWhMMWw4U0dnWEt3VjFQM3dqRklwMDFkaWNWUE9aNjQtWWh1dmcxMkFhUGVRa1HSAW5BVV95cUxOV0FmQjk2b0lra0xFdktSbnpIazQ3UjRFUHMwaURDdEJURVFaSXdRU0pZZF9QTWxybWhFRVp4MDNVclNQSmNZUkRzM2RuQ2hEN0ZXeEVmSzROS3U5ZHhoTHp5WngtQmI1RWVsYXNhZw?oc=5",
-     "published": "2026-12-28T18:18:30+09:00"
-    },
-    {
-     "title": "[기고] 글로벌 양돈의 새 표준, ‘웅취 예방 백신’을 말하다 (하)",
-     "source": "돼지와사람",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EaWlwUzJIanVUODkzMzBXUF8xdDdfd3dmM1NiR1pwOC1ObjBUZFZyaGJOZzd1RjFCeFYzRWxybjhnOEZSWnNpWVptT0wtSlNOZVo2eXpqZ0FMWHpWSElHQlJ3?oc=5",
-     "published": "2026-12-28T18:14:36+09:00"
-    },
-    {
-     "title": "트렌드 타고 대박 쏟아낸 GS25…기획은 '빠르게' 재고는 '가볍게'",
-     "source": "위키리크스한국",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zZktzUjNIQzkzYjRzX3NNQm5kZmtTUFBNYjh3cTBEdmQxd3UtVHI1N1VUYi1EOG9xYm1GeG1FMXNxRUM4LUcwWF90Zm1Yb2lxWU8zd1V5YU9heUdfZUFzMzZzdWlNZEZYMzVlb3FpNGM?oc=5",
-     "published": "2026-12-28T18:13:10+09:00"
-    },
-    {
-     "title": "해커들 먹잇감 된 외주 시스템… 보안 강화 시급",
-     "source": "부산일보",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuTS1MRnVGcnliNlhWeTNndjA2UklLUzZqa2Q5dHpHdDZtVkoxMHBHNDIxS3pheTM0UWF4OEFhdzVxeWNDMk1BdHhEdmRxOUI3YVk2UWZIdExyal9VU3RINDhTM1NkOE1nNmRPUjU0dnM3NVo3?oc=5",
-     "published": "2026-12-28T18:12:08+09:00"
-    },
-    {
-     "title": "GS25 이용 교육 플랫폼 운영사 해킹...점주 정보 일부 유출",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iX1BzQUVTWVZyNDNGeWZOcjRncDhyWVBLWUtuR2J6OWYyU3hXcEdGSWxKUkRGY0pkQ3ZnM2VlUnYxcWZ0ei1fUXhRVEdnSlZLRjUtX1Z3SUVJQTFZ?oc=5",
-     "published": "2026-12-28T18:10:00+09:00"
-    },
-    {
-     "title": "세븐일레븐, 얼죽스 트렌드 따라 스무디 라인업 강화…'딸기듬뿍스무디' 출시",
-     "source": "포인트데일리",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZQ0V0cEI4TVFZREdiREhDWjc2U1E1Nm5uUXQ0NVJBN1g1VHVWN001ME1mVEU1bXdGampHRnltaFpMQkZpUzBjdHZqY1NyRUxtZXdfWEt0SDhsdmV0M21FemFYRGNkT2V4WkNsME9ZS2rSAXRBVV95cUxOcDVKTGZWb0hDek9OY05hZkRyRkR5Z1ZHY2hVcXcyLXRBanF6VHRDc0x5Ul9HRW5za1RjSFIwYktzZTJhdmdaNjZ5RnFzTVNFanhmZEUwVHlyX0xpeHo1YjB5N1ZOTS00OU1oTEV3MkVqLXBJQg?oc=5",
-     "published": "2026-12-28T18:09:29+09:00"
-    },
-    {
-     "title": "CU, 이달 들어 두 번재 개인정보 유출…점주·근무자 4만8000명",
+     "title": "편의점 상비약 품목·판매처 확대…온라인 폐차 중개플랫폼 합법화 추진",
      "source": "아주경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CX1c2c1JXVmpXN0dQN21XWEtReDNWRDI4VUZaeXBBM1BDaHJkeWxqaXFqYkZFUlZzRXhjNlpYMmU4SmRvUlp0RUtVa3Jvd0hVY2ZVdDlqdkMzZw?oc=5",
-     "published": "2026-12-28T17:59:51+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXOVNyWE9IMVAtUThJR0RLQkxjWE1oQ1o3RTdzS0tjTVNGclVPV1NraktMOFBYX2Vyd3h6M09PYXU4UFo3TXNaenJrTlc2NGRDLXdPS0FaclVSQQ?oc=5",
+     "published": "2026-12-29T12:00:00+09:00"
     },
     {
-     "title": "탑·나나, 크리스마스 편의점 데이트 포착…노마스크 공개열애 계속",
-     "source": "스페셜타임스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OQ0czbWExU2lJMGcyRnVqZHJQTm1iY2lKNXY2cVdDVkxMRWdmQ1VsekpUM3Z3OGJKOU1EblBQYkNtODItYUZrMDZQdUppQnlRZjd2NXNQWVpJTlV0bUx2a1FXT3NGSUJEbHZSc2p1aTNPQQ?oc=5",
-     "published": "2026-12-28T17:59:26+09:00"
+     "title": "약국·24시간 편의점 없는곳도 상비약 판매…가상자산 LP제 도입 추진",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbWNPUGZkQlJabVRIdVNmZ0xhMFVaMkd1bkxaVTRwMVl3anVEZVYxODhwa25VSEtEY0ZDUUg3QV8tSHl6cmQ4R2lSTVMtamxJTWxWbw?oc=5",
+     "published": "2026-12-29T12:00:00+09:00"
     },
     {
-     "title": "사과문 낸 지 3일 만에…CU, 4.8만여명 개인정보 또 노출",
-     "source": "www.ebn.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1heTdMNG5vRlduS0ZTclEyeXZPNDRGWVRfMUdFSHFZazM3Q3ZnTFVJVkktaTBhZ09RTXV3blE3Tm9oSUxLY09ZeVkwQUliMTNxUHk0azdmbWJVa1lxYTNiNGZzT2VUekZN?oc=5",
-     "published": "2026-12-28T17:58:13+09:00"
+     "title": "생필품 후원 넘어…고령층 장보기 문턱 낮추는 유통업계",
+     "source": "포쓰저널",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZ29EanZFTGI4bzR5VEtkRktDNEI1b2R3VDdlSi1EQWZtNTJrQnprbk5sRDN4d0JoajVxVzJDRzR4R2daTmZYWUtZVjdMOXBkRndoWVNwSGtiamR1LXNQWE93T3g?oc=5",
+     "published": "2026-12-29T11:37:24+09:00"
     },
     {
-     "title": "CU, 이달만 두 번째 개인정보 유출…점주·근무자 등 4만8천명 피해",
-     "source": "뉴스저널리즘",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92c3I1dWVSdzNnUG91d0NZb282N3g1R05HZGlSUzVIVGcxV3o3bjJlTWE1d1EtNjMzalJ0RUY3VmhHdmZhNFVfc3NORG5tQks0OTB1TTc0RHNBanNFMTY2bnBTOThpcFF6VWM0?oc=5",
-     "published": "2026-12-28T17:56:30+09:00"
+     "title": "고향옥 얼큰순대국, '2026 KBS N 브랜드 어워즈' 국밥 프랜차이즈 부문 수상",
+     "source": "데일리톱텐",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44ZHQ2ejhIUnRqN1dPX3ZMaGo5RzJhSjlkRDN5ZXdyZVA1alhkRUpHVTBWbXRkSjlYNk1sWldHNi1LTl9pTEZrRVVhdVJuWnF0ZkRSSWJzRWJjeUtNOVVNZmR6SlloSWM?oc=5",
+     "published": "2026-12-29T11:26:25+09:00"
     },
     {
-     "title": "GS25, 밀크티·웰니스 음료 육성 본격화…\"소비 트렌드 변화 맞춤 전략\"",
-     "source": "포인트데일리",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yZ3JXUERvWmtMM0VPYWhWaWxRbXEwRy1PY3JackU3Q1YwdDAzclZwd0dyMmJ3RmczazEzTFhXRmEzdGpXWUFCWURsSnBjenpwUWFtSUozdHJNdlNLYjVwN1hEMmtFeGNQRThnamhTUzU?oc=5",
-     "published": "2026-12-28T17:49:26+09:00"
+     "title": "CU, 치트키 라면 흥행 공식 넓힌다...신제품 출시·최대 66% 할인",
+     "source": "이코노미사이언스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pazI0S21jaDFRRk1fUUVpd2FhVUkxdlZ4WXZuWnNOaWozdnZKZ1BwVlhFbFl4MHo4VFNqVlJDNWFuenROd1Q3YXZkWmNmZDB5cno0MHNVNU1MV2NHRWdUYWVtTk1jMmFWbnZlUlprMA?oc=5",
+     "published": "2026-12-29T11:23:19+09:00"
     },
     {
-     "title": "새해 외국인 특수 어디로…백화점·편의점 희비 교차",
-     "source": "MTN 머니투데이방송",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13OHgya2luNTNQZjFGODNvQTJTUVF6TnlxdnJHYWNLM0czUHNueW1jdlVWUjFTWlhXLUJWdmJIUGVDeEhWenBwREtxTVU4cUU3blJuZVpZd0FiZ3kzSG1r?oc=5",
-     "published": "2026-12-28T17:37:54+09:00"
+     "title": "이마트24, 샌드위치 매출 두 자릿수 성장...QWER 팬덤 공략 본격화",
+     "source": "이코노미사이언스",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyLWdSN0s0VGNnTHQwdk1LX0JyaFByMjRTVm9MQVp5dUpJZWZfMmhWR21zd3Vod0g0SjlFWktvem5heWxURTNYdGl4VEFDa2V6SGtneXlDVjRubmZLZlRxRGJFMk9EUTFCM0tncGFiOA?oc=5",
+     "published": "2026-12-29T11:23:14+09:00"
     },
     {
-     "title": "CU 점주·근무자 4만8천명 개인정보 유출‥이달 들어 두 번째",
-     "source": "MBC 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUjVvblBXVnptSkwwSWNOMnlldmdibzJKTlNxREJWSGF5ajlpbE1aRllpbTQ1dlRybEFsaXBfR2xlS2c2Y1JieUhMS1RJQ2R0a0RPZXU3d0JuM2h2U2hYMktwNjl2ZmtsdWVJdVBYRFZIMlFiSXfSAXZBVV95cUxQY2VkYUxtV0Nac0tWRFdzMHVPVi0xejFoYXkxUl9pWVplUzNaSzJTUXZXeXBnd0FhaFVRdFFtN3ZnUTZiRkw3SGxBTk1jTldZaUFZR3lRcUxzWms2Mi1aSkZocWdvSUdGeEprVzRPbTNmd2VrUzB3?oc=5",
-     "published": "2026-12-28T17:36:41+09:00"
+     "title": "CU 개인정보 또 털려...점주·근무자 정보 중엔 급여까지 포함",
+     "source": "뉴스워커",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IazF0ckRHY2hVTExGV1dNX2t0c01NUGQ4Mjh2S0xkaTRGbFE0R3ZLQUU3WV9nOTR5ZThvdjZPYzZIQ0pRUGFBbjhkR2NMMUVYOWdqSy01V3dMUFBLY3E0YU9zQVZ4b3pjMnh5NlZiSlTSAXRBVV95cUxPVDBScXR6VkxHTGpObE4xcVIySldqc3NudUlBY3JfZ1ZPOERNbHVXckU1TG9oWVFPcnZwSWZ4c1NDenk2UWtKVWRyUGdEWkJNNDNaTkxTdC1kcXBHeDNsRXZHTms3YURUU2ttX1RQdklEdWtiTQ?oc=5",
+     "published": "2026-12-29T11:22:47+09:00"
     },
     {
-     "title": "CU 점주·근무자 등 4만8469명 개인정보 유출…급여액까지 노출",
-     "source": "강원도민일보",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByUXdZTFpYVW0xdTZqd2RVQ3JaS1UzX2FrSzZXQ0ZEcUIzX0d1bkVpMW1mTkE0cnJxT0dWTHJHTlJFVmxESXhJdmhZc1ltVF9Ic0dLMHR2VGJLbTZlRkd3Vm4wdHZ2RlRL?oc=5",
-     "published": "2026-12-28T17:34:13+09:00"
+     "title": "소송 대신 내용증명…무신사·CJ올리브영 갈등으로 본 뷰티 유통시장",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OZm1aR0UzQW5sWnZjb19naWk2c0dkLUg5MldUR29EWWJRU2pHbUo0b1k3bXlZNm5zeDBqd0pOeDI0d3ROWkxoVFpIXzJDNGxrcW8zQzNwdkJXQWZOTlRietIBeEFVX3lxTFB3dDA0NXpKNTF4d1Z1dFUtUkxlajlyaV9OcDRfMWxuM0VNN1p1OGpXajNnSUhDY2hORU9QMk5vRHV3OHF5WnhBajhZRkJRcVhWN0ZuZTRDSHpCeHZJV2FRUnRaaUotcG5EUWluSy1MbTBsc0QxVkFINw?oc=5",
+     "published": "2026-12-29T11:21:00+09:00"
     },
     {
-     "title": "대만 진출 식품 브랜드가 편의점부터 고른 이유 - 마케팅 - 정보공유",
-     "source": "아이보스",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMa3BpU0NzZ1l2VXVtZW9JNF9zWFg2aUJKYkR6cERLVGpuRmdsNlV4UWNnU1J2dWJGd2NKcVY4UU5YUFhfcjR6UDJ1bE40LXM?oc=5",
-     "published": "2026-12-28T17:31:55+09:00"
+     "title": "\"뚜레주르 케이크는 시가?\"…판매처별 지나친 가격 차 논란",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NaGtRVHR4b0NFMzM0c1JOZ3dHWU14T1FMOFF3NHp2T2FXZ3FQVS04WUdnV3J5b2JFYU9zUi1ieGM0THdPNGVzYl9LZFpUOVp1NDZxUnBn?oc=5",
+     "published": "2026-12-29T11:17:37+09:00"
+    },
+    {
+     "title": "[핫이슈] CU 한 달 새 두 차례 해킹…BGF리테일 보안체계 도마",
+     "source": "뉴스워치",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Jc0s4akNHVmlkQUV5NXVoWmhsaDk4MW9NQkNKRzFXUEx0V0JNa2p6U0d1b1kyeVZ3ZnVnV2tNTXBmNXhmdlVBdmhPazVoOUtLLVFkQkNsaU90aWR4Mzc0c3pHa1hEMnBa?oc=5",
+     "published": "2026-12-29T11:14:48+09:00"
+    },
+    {
+     "title": "[신상 프로필] 튀김 건더기 최대 2.5배…CU '치트키 튀김우동·멸치칼국수'",
+     "source": "콕스뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwSWdzWDlDRFdSYW9ENm83VzlBa0FoQlg1Q01zUjNuUVBaUEhyaThXX1dsMmUwMzByM0JMX1Jad3hEalAtREFoRWdENnhLYTZFS0RfTEFacEhGNmRZT1B3WEduWm9UMmFQSUE?oc=5",
+     "published": "2026-12-29T11:11:32+09:00"
+    },
+    {
+     "title": "CU 점주·근무자 4만8469명 정보 유출·조회…일부는 급여액까지",
+     "source": "콕스뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52TDdLeFFDaVF6ZC1DNkdibFdxY0h6M1prNUtud1RwRVcyUmpwam14bEZ6WFVpQm9GYS1zVmZqLWQtc2VPRlNUVVYxckJyU2xLNm9TRlE5LWpzRzdhc2VXYl8wVmFCTzBubUE?oc=5",
+     "published": "2026-12-29T11:08:28+09:00"
+    },
+    {
+     "title": "소비자 7.5만명 온다…유통업계, 공공기관 이전 특수 누릴까",
+     "source": "헤럴드경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNGc1SmVONnRBazRkQzd5VWd6cmQ0OFhZZWJUUTRra0h4Zm1NUko2TDJDaHVPV2dwZC02NUc4Nk41OTROZ1BhcVVCaFZNOTVZcWdoOFBn?oc=5",
+     "published": "2026-12-29T11:07:14+09:00"
+    },
+    {
+     "title": "CU, 카레 풍미 튀김우동·멸치칼국수 출시…'치트키' 라면 4종으로",
+     "source": "서울타임즈뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pOWdNRHdmZTVBSXVwUDZNVDlwMG9Ia0w4X1JzdDBqMEVoUmgyUUxteU5xMU1zZjdBU2xxQi1WcElhcFQtOExxTTVIcXZ3eExacGFPLVo0TUFPaVp0NlpVTDVuOHBsS2ZMZHAw?oc=5",
+     "published": "2026-12-29T11:00:51+09:00"
+    },
+    {
+     "title": "CU, '치트키' 라면 누적 판매 100만개 돌파…신제품 2종 선봬",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4bzhOcU9mSV84TW1QT09vR0R0NEZXYnpZZXl6UXNsT3VJTThIeExweVBQbXlxT1lwakVEbVY1VmdtcndQRUdac21DNA?oc=5",
+     "published": "2026-12-29T11:00:25+09:00"
+    },
+    {
+     "title": "GS25 점주 정보 유출...기업 교육 플랫폼 잇단 해킹",
+     "source": "뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85Z2dqX3RzanUydEZZZDlpTjlWQkRFa3VZQ3hyMnYxUzJydXhneVpPanNTaWVfaTNuaEJ4cnNlMjVrYi1CSWxDd0VXLXlNQ1VUUHluQ2ZTRy1IY1VJTVE?oc=5",
+     "published": "2026-12-29T11:00:00+09:00"
+    },
+    {
+     "title": "잇단 'K클라우드 해킹'에…과기정통부, 오늘 오후 업계 긴급회의 소집",
+     "source": "뉴시스",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yWmFtcFJ4Q253NHl0TWd4Y2x4cFZxbWpCUjhCeEFlWXloc3NBOUZEQUVVUmFrUWpLNXV0WEhncGVGR1IzdzBmdHlzZFg5ZnJfOHNydjFYVmpvcmhjQkRuadIBeEFVX3lxTE01bm1ZTUNiNURwc05rall3MThmbzdRcU9OV3FGdDYtVXFRMUJHd0doRXp6Nm03aUY5b083cWtzaUJiQWFOUjdrOVNWRGp0dElMcnYzQkQtUFNUU1VFTFNKeUV4U0cyU191MUZNcnREaHBnRDRRbWZPXw?oc=5",
+     "published": "2026-12-29T10:53:44+09:00"
+    },
+    {
+     "title": "1만원 넘긴 점심값 부담에…편의점 샌드위치, 리뉴얼·신상 경쟁 후끈",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mMXUxT2M3RWxOWUo5XzNGcFpkRmJycVJGYUN4RGdNZFVld2x2NWIwTlNtemdiUExTSXMzdkROTUd5MEZMLXRKWGhhREFyUnVVVkNSQjJR?oc=5",
+     "published": "2026-12-29T10:53:36+09:00"
     }
    ]
   }
