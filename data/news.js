@@ -1,129 +1,129 @@
 window.NEWS = {
- "updated": "2026-12-30T10:44:39+09:00",
+ "updated": "2026-12-30T19:25:35+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
     {
-     "title": "대형유통업체 수수료 인하에도 중소기업 부담 여전… 공정한 거래환경 구축 절실",
-     "source": "충청시사신문",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjeTUyWUFLaDFmZ2dZcGNCOEI5QVdtb2Q0bUZSQzZWQjh2WWdxWkk4b1lnRXphWG1wdGp0bXFic0N0WnNiWnNwQnpwdEctTHIyeFpwUkVaZlY4YzMxMDEzNE44UU5zUzZvMTQ4?oc=5",
-     "published": "2026-12-30T10:16:05+09:00"
+     "title": "대형 유통업체 판매수수료 낮췄는데…중소·대기업 격차 확대",
+     "source": "경기일보",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlVVlySVdjVnM3VW53SThTaGpsZjMteUwtQzhZWWxqeVZsZzVoMEFOUUhXVnVLSzYwZ0w3d2N6V2piQjFVMUZCOEdSbVN6Rzh1eDBTUkZ3QmNfeFk?oc=5",
+     "published": "2026-12-30T17:52:34+09:00"
     },
     {
-     "title": "대형유통업체 판매수수료 내렸지만… 중소기업 부담 격차 더 커졌다.",
-     "source": "현대경제",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NYUd4SExHYy03ck9GYWM0V0xZWS1RZmRITnppcFVLaDFkZmZ1Zjk2WjZiU210ZVBaVTdyWndXdDFZb3N5WVlHT251ZnAyWXF2a0E2LVVoY1A1ZThuVXlJcHlPejRQWElYb1VR?oc=5",
-     "published": "2026-12-30T10:11:03+09:00"
+     "title": "“점주 5명만 뭉쳐도 본사에 협의 요구”…31일부터 거부하면 제재",
+     "source": "펜앤마이크",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MYzJEcnlYa09ORlRTc2Z3Y19qSTY4akpUN0tmYnlreG1QMFFNa1NrV1FKQWlqRWJ2X0NrS1l4Q29NcmRESU9qc2cxTndfeW9wNDhPTXpRVkJCUXN6eS1hbUVvaW9OeDhsRkFr0gFvQVVfeXFMTWd1WTJqdVBKS2dzcGppcmh4TWlQYWRsdkJjdFA1U1ZldHp5cjlTbFhXRVJMM0tiMG9VSVJ0U3VUSUJDRTB6TGdIUzZSeDNDaGlKMkFlbTZoMGF5eUl6QTRpcVYxYWZjb2RrRE1Lb2Ew?oc=5",
+     "published": "2026-12-30T17:44:40+09:00"
     },
     {
-     "title": "대형 유통업체 판매수수료율 등 실태조사 결과 발표",
-     "source": "서울Pn",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6a0JyTEt0bWhEWTI3UWh4SHlSVWVhX0lvcG1obHV2ejBFbE81RVZETXp0VUpXSEhGel9JY2hld01sdFJ1V0JhM3dRSFB5Q1lpYXFVUS1KeGRUeHgzMmlCX0h3?oc=5",
-     "published": "2026-12-30T10:08:38+09:00"
+     "title": "대형마트 의무휴업 폐지 논의 제자리…2027년 규제 완화 돌파구 찾을까",
+     "source": "푸드투데이",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4XzJBcEJ4QVlhSXZTMDMwVHBUTEduOGQwUUNVeDV6SndZNjF1UDJHemRGZ1lLN3c0a1I3a3RfNzdlTkM0cldMZWZIb2diN2VoOVRwRU5Ud1M1d0xhOV9JUElPLTRSZw?oc=5",
+     "published": "2026-12-30T17:31:52+09:00"
     },
     {
-     "title": "가맹점주 5명만 모여도 단체협상…프랜차이즈 본사 ‘줄협의’ 부담 커지나",
-     "source": "더퍼블릭",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVDlpRHpiMU84Q3haSUgtNWVCQWdVUi16M1duOUtzSkJHZHdZdmJJbXZ2N1FBSVlWa0hhdXEzTExFR05GOHlwTnhNMkdDeHVYcWoybXBLZ0lXakF6V2JuT1c3LVlKYmxla2Ew0gFvQVVfeXFMT2w2UGROckM4dVdLYnJRaFBhR0VBVFVYOTI4a19zVTZjcHRRdGU3bjU3ckF0SThxYTdWWktvalVaeFhkU3VMVW00LXhTTDBxeWp4amlDeXpaT0M3dWJWWkdsTlhEUGEyak5yVkYwZlAw?oc=5",
-     "published": "2026-12-30T10:04:27+09:00"
+     "title": "[새해 달라지는 것들-유통] 온·오프라인 경계 허문다…장보기 시장 재편",
+     "source": "팍스경제TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GSVBEeENPOW04aHREWmRiWEtUdlJxNkhKaUExQjF0SFFXbGJqYnRIR0ZKUGdTcVJUVzlwaUp3TkxreUt1WE9Sam5TLWRyaTdFcXBJb3dJaGdkOUN2eUQ1UlpEVDBZbFU?oc=5",
+     "published": "2026-12-30T17:11:31+09:00"
     },
     {
-     "title": "대형 유통업체 판매수수료율 하락…중소·대기업 격차는 확대",
-     "source": "KB Think",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NaHBheEdMS3RudjExUUQzeU5LLVRWdXRpLVRPUXdnMW85N2lyZ0JWcG8zb29uREZMMWZWUzNULVNZaVpVZnhaOFU0R2d1N2dzM2YwcVdJOW55eHg5MXNLZU5ZQlRKQkROdjhfczB3RFotQQ?oc=5",
-     "published": "2026-12-30T10:00:02+09:00"
-    },
-    {
-     "title": "수수료 내려도 중소 납품사는 더 낸다…대기업과 격차 4.05%p",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91WThYOVBLRmtJNmM1ZkRmZTJtcTZBWHJ4Z29TVDZIdjR1UmxXOThralZtUUVqVUdWd3d2OTcydDZqU0xJWkZ2T3YtbEk1dFNkRlc0a01UX2JudFM4R2lFb9IBeEFVX3lxTE9CcVRtTURyTG1NZEJWS3FxbFV3T3ZDWG1qSXZNT2o1RTlBVko2MEczLTdqcFM1NlI5bVFsd0R3d0p6SXAzWUhodUVLOFkwNnJDclFfbmpXVXBBMnB1ZjFWR2hjMzlwYjhXcUh0MURYZXhZZm5ZZ3BRUw?oc=5",
-     "published": "2026-12-30T10:00:00+09:00"
-    },
-    {
-     "title": "중소·중견 납품업체, 대기업보다 수수료 4%p 더 부담",
-     "source": "이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96REZ1aUhVYVluRUtXcWVvLVhXTGZsVVJUTkItQ2VxcExLanZzcmhTOHNmSHBDSFd5ZHgxZlhCTHJxOThwelpnV2FQNkRMa3RKeWRzTg?oc=5",
-     "published": "2026-12-30T10:00:00+09:00"
-    },
-    {
-     "title": "본사 vs. 점주 닭고기·원두 ‘공급가 갈등’ 번지나…치킨·커피 전문점 직격탄 [프랜차이즈 폭풍전야]",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVE9xMmY3UFF1dTFtRmVUNmF1c09OSDFCVHF4TkdFeVk1V2pzUzd6T09RMzhEaWFHNUdINm95N05lRUd3RmM5OGt0ZzhVSTNMVkh3cm1nOA?oc=5",
-     "published": "2026-12-30T09:57:29+09:00"
-    },
-    {
-     "title": "2027년 1월 1일 대형마트·백화점 휴무 총정리",
-     "source": "국제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxd042czNsMV93TEdSbDNhaC1LTnlGM05Ld0M1UTRyUE0yTFdqMFVrbWpQX2MxSnVHUGU0SjN2UnRSTXhEc0tLdms0MG52NWpvZTNoUVFtWVF5VVNJdjR4ang5VDBMYTJhcHpxeFh3?oc=5",
-     "published": "2026-12-30T09:21:22+09:00"
-    },
-    {
-     "title": "가맹점주 협상권 강화 앞두고…편의점 업계 \"영향 제한적\"",
-     "source": "동행일보",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83cUtvdk5vaWtraHFuZk1KTUF4eTRmZGs5ck10T2d2YTFNbWgwSGxnZ25JdnRvbmVVQ2ppcWtVVnhIeDY5a3RQT1BtYUg3X0stOEdncWxyN3dQajU0TDRRTkp2bnZwLTd1?oc=5",
-     "published": "2026-12-30T08:39:00+09:00"
-    },
-    {
-     "title": "점주 5명만 모여도 본사와 협상…31일 시행",
-     "source": "뉴스톱",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yOGpqd1NFRi1nVVpHZURqSXJKSk9RV1ZUNjV1NTU0QmdoeWZRd2lDWHY0QkRhOFlNOXdoamdZUTc4ZGtYVkFHTTNOUUVHTHZVTkZKUFFxTnpEVFM4Znc?oc=5",
-     "published": "2026-12-30T07:43:03+09:00"
-    },
-    {
-     "title": "[데스크시각] 쿠팡은 왜 법원으로 갔을까",
-     "source": "블로터",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NcUxsSzU4VjJfVlhMTmxWUk5iVU5HWEMtT29zZmVUb21IX25Oc1JjUXgwQlRpYkswQzcyaTdwQVc3WFNFaU9aUWdxWUpsQXphak05ZkpKaVYxSzZUeVRWVFBqNUZWN0la0gFsQVVfeXFMTVlQZXYyZTEwNHNxNmNSMmZONFJXOUtBR3JIVkhGV2hCd3hJLWNDM19JN3p1UFR1V2RiRHpJaEpVY2hIOFNWQ0tkbTJhSXBHb0dKNEhKSzFuMFhoWks1N3BCckVrSVlEY015dUlP?oc=5",
-     "published": "2026-12-30T07:20:00+09:00"
-    },
-    {
-     "title": "점주단체 요청 뒤 14일 안에 협의 개시…결정권자 없이 미루면 불인정",
-     "source": "사례뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xaGpEXzZHQjBXMzB1czNmMFlWbXA2MDFOOWRhVFV5M0NKZTdvMnNxZ1dhYldQdkYyUDdUTjQ2SVVoa3IyaHZsYk5Od1cwQ0cwYjJtYTY4NVA3VVJBcjdhemlkRkRiZDZwRWQ00gFvQVVfeXFMT0VBUGM2UzBkbzFsTkFpbnc2R1dPUDRpVlFjaFl4RVVDaUJSNldNZ2tUU0JxVWpDbTVSXzk4VzBlMEdWQllhWjEwanY4MGpra1lRZ3pGNmNJanplcm5pd1hXUHM0aEFLQVgzTWdqMEtn?oc=5",
-     "published": "2026-12-30T06:28:20+09:00"
-    },
-    {
-     "title": "가맹점주 협상권 강화 D-1…편의점업계 \"이미 정기 협의, 영향 제한적\"",
-     "source": "뉴스1",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BdmxwVHA1Z2V5U3VESFFlVUgwTVBaQi1sSkJPLUdJeVRVVkxsc1dOa0VLRDlyUm56ejRranV6ZGJ0bndSeDZyOGotT2xweTRJdnduVFNsU0J4ZTczYVNj?oc=5",
-     "published": "2026-12-30T06:10:00+09:00"
-    },
-    {
-     "title": "[2026 유통·식품 10대 뉴스] 멈춘 홈플, 뚫린 쿠팡, 짬짜미한 CJ·삼양·사조",
-     "source": "www.ebn.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lamVGTXdBYTdQWWhvYWMycWVGSkNEMUl2dXNZdGoyV0lmU09FZUlXeXRhT0ZwRHdHZG1YZk1tWG0wejNJbzRUTFdWN3p4THgxZnhRN19hTVdwUXcyekx6SHZTT2tKRGNJ?oc=5",
-     "published": "2026-12-30T06:00:00+09:00"
-    },
-    {
-     "title": "[2026 결산] 내수 한파에 새판 짠 주류…규제 속 영토 넓힌 담배",
-     "source": "데일리한국",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45UURMMjlWc0p5R0J0eFIxSUc4aFN5ODRRa1p1QnNwR0ZtX0swOGk1YkFrdlowMUtEQWlYU1UtS3d2bVE0TmlWZTFzbHNpWEozUEpkNVhGLXQ4bzB5NHI3ZEJ2V29rZ3RmYkVGblZDa9IBc0FVX3lxTE4xQVMwNk5GNGtyZm1uSTl1U2dTb3lad1phNnp0ZXBNTi00M25PX3ZFSjZibm5LT0pOSm92VFpyWWxra2ZaMWJJVjNNd21aQ1Ytc0hHLUsxWXFWSzdRbGV0M09zYkoxVC1nUUlPNTA2eXFjaDg?oc=5",
-     "published": "2026-12-30T06:00:00+09:00"
-    },
-    {
-     "title": "\"영업 못 했으니 관리비 안 내!\" 점포주의 항변, 통하지 않았다",
+     "title": "공정위 현장조사 집행정지, 회복 곤란과 공공복리 사이",
      "source": "로톡",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VRlhqTGJnSzh1Q1NBNFJrRk84ajVzS2lVdGFPSVJMQ3RhWXl5cnJ1RXRNcGxGZmc4VUo3MURzS1BreWZwNWtDQllOZTFHWGNQVFozYmh3NA?oc=5",
-     "published": "2026-12-30T04:46:10+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ENi0xZ2lWR0ZLM0FqMjB3M0hFSGdDMWt5WnNEUVUyaUJTdWMxaXVDbEc5NGhpeF80MWs0OWVyTHVIN0E2cDBSMC1WajlTMU0?oc=5",
+     "published": "2026-12-30T17:04:10+09:00"
     },
     {
-     "title": "5명만 있으면 '협상권'… 새해 첫날부터 대혼란 우려",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5ZDJFSkNvYW9SNVA0WVNnY3lSNU5qcmlORXkyV25EMkxValVvd2M0VThoVEU5T05jbDVidDdwd0Vma3U4UUtRYVZiSEM2OWE1X2RvWEZSWk85ZnNDY24zVUpXYnRVSy11S1HSAW9BVV95cUxQSDNBZXJOSldCbkl3ODV1ZTFlMTF6TVpvMFdyZVU1MFN6SVNoOGtBUFExZWJJMnJHbVhRblZuVmkweGlXUTVBd1F5cGxJSGFlSkFWWUhQaURRM3JfUUpzaTVkY2ZaR0s0Q1c5LW52bFU?oc=5",
-     "published": "2026-12-30T03:30:00+09:00"
+     "title": "[단독] ‘오구피자’ 피자앤컴퍼니 샌드위치 시장 진출하나…신규브랜드 등록",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaWGU1WS04YTdVbjl5ODFJbkNPZk1qNG9VQkVaLTA2OWs3QkNwaU5kU2R1MjgweE5vUEIwX0NNMTdFRGdZSUhjZnduTnFpLW9jUFF0aA?oc=5",
+     "published": "2026-12-30T16:33:30+09:00"
     },
     {
-     "title": "대구시, 구·군별 제각각 ‘담배소매인 거리측정’ 하나로 통일",
-     "source": "대구광역일보",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SaFhRYlROV2RUaWItMk54MlExZVhiX0RrT1J3T19HTWhKZk9ZaURwRVcyaDl2M0xSS0ZBaUJreWstMXpsX2tKUWhwY1Nqa2c0WXBoMUR6SV8?oc=5",
-     "published": "2026-12-30T02:20:25+09:00"
+     "title": "유통업체 수수료 낮아졌지만…대·중소기업 부담 격차 더 벌어져",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGMxRW1GcDB3VGM5d1Jhbm5SWlJab3Nxa056WFZMVDE0TVdteWFmRk8yWkNYdTdUTVNIb0Y1S08wMUdOY0txX0FFeDNtTUREMFVfc1R6SWpCeU9nVnYwSUl0M3BxVmoxRm1JeG9HOEppOHlHdzJwTWcyR3dmdFJoRQ?oc=5",
+     "published": "2026-12-30T16:06:34+09:00"
     },
     {
-     "title": "가맹사업법 시행령 개정안 국무회의 통과 : 네이버 블로그",
+     "title": "한국프랜차이즈산업협회 충청권지회, 송년의 밤 개최…2027년 사업계획 공유 : 네이버 블로그",
      "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0c0MDNydWRTOW5RZEgxUEpfVkpRVlhDb0k0VUNvUUlBdG1IQnQ5YkFHcW9sNmpXY0NjX1dYa293UVFaekw3dEx3ZGs0T0tIUE9mcWc3ZGxVU1l0WFRoblhNQmFBcENlRFZra2lrclc2d3hMb0hDZGNabjlnTmRlMzBjNEJhNFEycDllanJB?oc=5",
-     "published": "2026-12-30T01:36:02+09:00"
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlQ0VU9NekFiaUtmZFFZVTRPOC1GQlRWbUpHaHp3Z2Ewdk9oTWxXZ0dWWGxqNS1selFwdGxLVU00eGRvVUp1SFFSb3pudXQ1N1otanJsSklVUGVhV2F0QWJ1a3llUlF4QVJjOTViY01fZjhWd1dJQm5jSWNBV3FMRHE4RHJPTFNMY1NRNjF3?oc=5",
+     "published": "2026-12-30T15:48:39+09:00"
+    },
+    {
+     "title": "공정위, 가맹점주단체 등록제 31일 시행…본부 협의 의무화",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwZ0NMMmE2SlU3V2F6ZTUwNDdGS255cDdTV0NWWlpZMDM3eFFlNUFTZlQtaEI0UU9INjk4UGlRRjJVcUR1d3VzSzJxWjVHRFJBSGZXMEFlNWhVM1JvdldJYmQ0UHFvS2x4WWliS244TklIT2c?oc=5",
+     "published": "2026-12-30T15:46:01+09:00"
+    },
+    {
+     "title": "공정위, 유통업계 납품업체 비용 부담 공개…신라면세점 수수료율 50.23%",
+     "source": "뉴시안",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BckQxcGJrVklfNEJodHZrdWYzNmJzTW1NU3hIZEJXWTNrVE9ZQmNjb3JvX0p0TVF3bF8zdGpvcjdjcTVEYmxFQnF3S2E0czVsRHFtaXNycWJESE5KY0ZBMHdnSmVXRXotNHMyag?oc=5",
+     "published": "2026-12-30T15:39:24+09:00"
+    },
+    {
+     "title": "백화점·면세점 수수료 내렸지만···중소·대기업 부담 격차 확대",
+     "source": "서울파이낸스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uU1l6WmhsckRpWG9SeER1R2NXbTh6NUdicnBRVEh2bDczUktndHdXTmdOdTVyd0VYMTE0WUtoUlRYRy1yVXNsemx1M3Jpd3MzLWRVMmw3YXhqVHNWSVp1dFZ1Z0x4YTFoZkE?oc=5",
+     "published": "2026-12-30T15:30:25+09:00"
+    },
+    {
+     "title": "가맹점주 단체협상 시대 열린다…복수 단체·정보 공개 쟁점",
+     "source": "메트로신문",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPck9ITWZ1aldCREdCdUpkWVlmRkFVdDdCNWxtRjZhUnFmRmo4Vmljc2gtZTFnUkNMeHZja1VSOHE0a2xCVEIxb1p2Wi1CaDQwRGEwMHZyd0NiNGIzby1RLQ?oc=5",
+     "published": "2026-12-30T15:26:54+09:00"
+    },
+    {
+     "title": "“가맹본부, 협의 거부하면 제재”...개정 가맹사업법 31일 시행",
+     "source": "글로벌경제신문",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15WnR3aW1WeEMzSEt2Y0VNbGJOMDVMaGJZSThfc3lBaWs3TmhUdURMM2MyN3JHa2RGTV8tVmRtdW9aeW9NQ1cxZnVqR0lRdVRyVjIwRnotbVdvWjFSYXJpb3hzY2lzdXhsM3V4ddIBcEFVX3lxTFBuRENPZGJhal83R0JBWmZUN2F0T2hmRXVxNDlnQTFIQVh5RzA3U1FrVjhmNW4wbHFTSzhwWFFLZ0ZFRVNjelNIZkR3dTR5UVlDZi1XOWVCMDQ5WjBVTzY5WVV3Z2h6ME5BYkJYQUgtcmE?oc=5",
+     "published": "2026-12-30T15:21:15+09:00"
+    },
+    {
+     "title": "임금·시간·노사 삼박자 압박…산업계 드리운 ‘고비용’ 그림자",
+     "source": "미디어펜",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5VHBWenFaTG1GR1B1MHN5V183c2tHaVVDVFhIeXFxbW5rWjJPUW02X3FVTUJHTnRWaFBOUTRSTEZNV1d1ellNVGwwRjhlM2g0RTBZctIBWEFVX3lxTE0ybVRxck9aTm5WYzU3amw5YUJmWG9ZZXBfVnJyZzFfUHB6OFVFajBTNXh6bVlucGpFTXJwWG5QbXZOd3BsUGVUSU1KRXBsdDhRUmRwUHJxWms?oc=5",
+     "published": "2026-12-30T14:48:25+09:00"
+    },
+    {
+     "title": "유통브랜드 판매수수료율, TOP3는 면세점-홈쇼핑-백화점",
+     "source": "브레이크뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtRjMyNS0wMFhiNmc3OU8tY1ZqVUtlRmgzMTBrRlB4V0U3bnBKUGNDWmxkNmZTbTk1aGJFNDhobjhFZw?oc=5",
+     "published": "2026-12-30T14:10:00+09:00"
+    },
+    {
+     "title": "대형 유통업체 판매수수료 낮아졌지만…대·중소 납품업체 격차 더 벌어져",
+     "source": "더파워",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WdUozbmkzUm4ydUo2MmpVbVlTSXhlbnhrTUxkZklhNU1tZTlqQ2U5SHBTbmJDMlI1WVhBUnh3aTI0MUpZT2pJYUxuenM4OGxkYWsxZlFWTG5QTWFqQW1Tb0dwUzBQb21UVWxkWjlFbC0yc2pjSy03SnE2Nkp1Zw?oc=5",
+     "published": "2026-12-30T14:08:23+09:00"
+    },
+    {
+     "title": "유통 수수료 인하에도 납품업체 양극화…중소기업 부담 더 컸다",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XOEk4b3FVZy1jYWpKQjVONWYwcDBOVkhWd0FxUFcyUC13Rl9xS05EV1A1U3lCamJkcFNrLXRnYTEyVGNmNE9Cb2hUNzNTOTFWYTdITUJoUFVGUlZhY1FKbW5uOWU?oc=5",
+     "published": "2026-12-30T14:03:37+09:00"
+    },
+    {
+     "title": "편의점주 5만명 숙원 풀린다…“형식적 협의 넘어 실질적 상생 나서야”",
+     "source": "AP신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zN3FBVjFvNUpLNWtXeTJoN204VWJNYkF2N21oQzE2QTZtTnZteERudmVBRXp3dkluTzhBUzEyeGJDZnZQeUxEZ09nNktfSDdYYlI4eTBLc1h3N21TVi1kSmdYQlpsT1B00gFsQVVfeXFMTmVnamVYUkFiNXlYMVRNb1VlZ2lpa3VLRm0teC1VYnUyRF9WN3lrbXUxUWoyaXNDQW9Eakk0MUFaemw5aHdxTzZ6alJQaUE3R0hGVENpWUI0MWpzU0JvbGJHcHZlTkszMThfZkxB?oc=5",
+     "published": "2026-12-30T14:00:00+09:00"
+    },
+    {
+     "title": "편의점주 숙원 풀렸다, 가맹본부 협의의무제 시행...“기울어진 운동장 바로잡아야”",
+     "source": "더퍼블릭",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JXzZGaVJVbFRELWx6akpxczNIQkZqZVJ6c1pXRlozRE9xWEx1UERobUhEdTUyLXdRNjl4MFVpVEdTd1pIdFVzNmVpYjM5V2tpUWZEQktIalNVdTlad2pDT0ZLb0lQbml6MGNn0gFvQVVfeXFMTUE3WWtjTmRvX2pqcEZNUTJsckU0elRrOWhuZUlwNGtPMGQzX0JRdnk2SmQyS0RpQWc5LUhEcWhubTYyaW40X1U0X1M2M0ZFbldGQm5ycmhqRWI2NE9FZUR0bTFJTDVmWjh1S003Vy1Z?oc=5",
+     "published": "2026-12-30T13:25:59+09:00"
+    },
+    {
+     "title": "새해 최저임금 1만700원…자영업자들 “직원 줄이고 직접 일할 수밖에”",
+     "source": "코리아이글뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PWFBKYmUyRndfYnhyUktSQ1c3QjMydGlwbFNkRmViRmpCVll4R2MzM1Q0bElINmR5RTFta0Y1cDUyS19tdFdBbERzT0pDY1lXb1lnVWtQaTJrRnpfa1JDbVdsNDlkTHVBUlNRYml6VXp6SEk?oc=5",
+     "published": "2026-12-30T13:24:00+09:00"
     }
    ]
   },
@@ -132,124 +132,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "[유통] 쿠팡 로켓페이, 편의점 3사서 QR결제 시범 운영",
-     "source": "리뷰타임스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aOTJUaHBEZEkwbVloY256TTg4eDRwUld0UVFicDJrcFNfZUIwZGdna291anZVLWVFR3J4Slo5RWxIUUJyRFpMdmVCSWFKT256cFUwOVFsZHlQNVVVZnJJaERXTjZvRld1dVg5U0xBcTA?oc=5",
-     "published": "2026-12-30T10:28:41+09:00"
+     "title": "세븐일레븐, 점주 협의 ‘전산 장애’ 보상안 마련",
+     "source": "이코노미스트",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94QjlnYjlGVC04Wml6bzlpdHBhY0NSQ0dhMjVjdUE3Z1R4QVJVVUQ1Sm1JdEVWUkh4UXhyRlRvUEZZSGZtSTlQdEtwdWZJWk9kZlhERmliTGQ2aWxaTEU5dVFR?oc=5",
+     "published": "2026-12-30T18:23:00+09:00"
     },
     {
-     "title": "[유통] 백화점선 최대 70%·마트선 한우 반값…유통업계, 새해 할인전",
-     "source": "리뷰타임스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90NzczMUFrcEUyRXVpS1dxZHZpelhaX1lkTGZOYVBzVTJISnlncVRNR2dmSjlDVnNNN3BCVGVhRTgwUEV4WUZmNmFoejQxTFF5UTR3QjFNbUlMWnlfYjJ1ZUdqWW9GYUpaREV1WTFrbkQ?oc=5",
-     "published": "2026-12-30T10:28:41+09:00"
+     "title": "‘외국인 특수’ 백화점 신기록… ‘홈플사태’ 마트는 2강 체제로",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82dkQ4U3JTZTRZYVMzOEQxTF9wZXJpRDg0TG5LRjdvQ25SWUNTaWUwMGZWUnNnV2FZUFVzd3Qwd3ZCLTZfbWQ5SVlKRk5ZTWhDZ2tFeUFZdDBSZw?oc=5",
+     "published": "2026-12-30T18:14:49+09:00"
     },
     {
-     "title": "세븐일레븐, 신년맞이 가성비·대용량 '의기양양 비빔밥' 출시",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsZlJzVG5qOEJpdVItYWprVjhCSC1WQWp3Y1d0bmdhbExLalVaYlFacTVIX09CVkJLU0VIcHA1b0s3Ymw1bS01RXhzdmVXZw?oc=5",
-     "published": "2026-12-30T10:27:18+09:00"
+     "title": "즉석 스무디·라면… 편의점, 잘나가는 상품 더 키운다",
+     "source": "파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0TDJrQXFzbDRvaTMwQlN0S3lZLVdyamVBX1loa3A4NlgwNjBpQk9RSk1RQ1RBV0dSMnM2RUx6X2JvRnlSUk5ZQlc0SWJIWGFUdTZ5czBubEJVQQ?oc=5",
+     "published": "2026-12-30T18:12:00+09:00"
     },
     {
-     "title": "세븐일레븐, 중량 30% 늘린 ‘의기양양’ 비빔밥 출시",
-     "source": "인더뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BVlRGcnBOU0g1a3RBZWczQ3ppVW9qSGF1RlJ5Z0ZKZHhWRnhXcFFxSkJ6SjZaMVlzbE5icGVlS1phQVl6eUFBWi1hcWV6UEV6cEhiYlllYVkteXJ5RzRQYmU4elE?oc=5",
-     "published": "2026-12-30T10:24:45+09:00"
+     "title": "백화점, 17개월 만에 매출 감소…편의점은 17개월 연속 증가",
+     "source": "뉴스후플러스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4VGEyTThPMTZoODNHYkVTeWdzbnFCM0pZX0lFUHpVa29nVFJNR0txN1Q2ZkdFMEdxYWZtdkdwRnVubkNWVkZKMU5pOHZCb1o5NnFNdENxRkQ3QnBUdTROZUhSVFZoTWFrNjNnNm5n?oc=5",
+     "published": "2026-12-30T18:01:00+09:00"
     },
     {
-     "title": "'이병헌♥' 이민정, 11살 아들 향해 'PD 빙의'…\"기회 준다\" 눈빛 발사",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV01XR21CWGlSR3Z3Z1p5VjRLMlZDOWJDbTk3MHlCSFd4cnctTC00NVhIeHJqQ0tRVDdMdmRYNVBldmV0aUZqeEZiT0ZONzJKdWtmVm84QXRFbzVwY21SYld6RF9HWVcxclJUU3NGQUg5dnVDZ2p0eUJ5ek5IZ2pOeFRfS19ON2cwUVVsenk0cl9lbkVi?oc=5",
-     "published": "2026-12-30T10:22:00+09:00"
+     "title": "대형마트 매출 15.9% 급감, 온라인 식품은 13% 급증…장보기의 대이동",
+     "source": "미디어원",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0plV2pvdUVKWFEwd1UzQTFDQTdiM1d1eXc4ZmZWSGhIVlBaSW55dHFHMnF6eGhZbE5nUDE1VTU5RXJFTnRwblhBNWdZUTI5a1RaMjBuY1JxOWJORktGM2dwWFhibzBtcWZYdjZFVm1rRm56WTVPclFrVnE3MkJaLUQwWDJfQQ?oc=5",
+     "published": "2026-12-30T17:55:00+09:00"
     },
     {
-     "title": "강서구, ‘서울마음편의점 강서점’ 본격 운영",
-     "source": "신아일보",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyLUxWXzg0UGtCbE93LTBQWFgyU1ptOUdjOW5kOVdJaFVGTDU4LTNKR2xOZlFadmM5bExvZkF4TlVlTVoyWEY0RWNDcGVCX3RkQmRXQWJ0NW9pNzZCV2lHQW5VbjIyc2NOWGtzTC1PdFk?oc=5",
-     "published": "2026-12-30T10:19:01+09:00"
+     "title": "[유통 브리프] 삼성웰스토리, 세븐일레븐, 이마트24, 퍼시스그룹",
+     "source": "ER 이코노믹리뷰",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kdXgyVU5CUlVIS2RTekNwTUJEamVHZGVaMlYxNlh4SHZuZHFrWS11bFpTcGZ0MjdlTmdST3lLZDM0QmlkVVJHNGJQeGpEMTBvX296dy1EN1pPbmhxMk5xSVhfSW45c2p0WEVJbQ?oc=5",
+     "published": "2026-12-30T17:54:05+09:00"
     },
     {
-     "title": "11월 소비 두 달 연속 뒷걸음질…대형마트·백화점 ‘한파’",
-     "source": "뉴시안",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYUkyRlhuclNnZmRMbmd0YTdnekdPaE9yOVBBTnUyQndQZFZ2MDJ5VVRyb09Ka2Y4NUZOWXFQRE94TEFqQy0yc0w5T0VfM0RQQmFFeV9LcXVWdmFGR0tuZ3dDLWkxejczSnFELQ?oc=5",
-     "published": "2026-12-30T10:17:32+09:00"
+     "title": "편의점 간편식 경쟁…점주 폐기 부담 연 600만원까지 지원",
+     "source": "포쓰저널",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95VVpzcktLQkVQbXJaMTFnMnhPNEFnS3RTTmhvS3NENVBDTml6Nm5YQWdVS29XaDBBcmNaeTIwSThGTnotRE5aYk92a3oxTnVvbUxaZXFUdks5RXRpRFYtdUZ2R3M?oc=5",
+     "published": "2026-12-30T17:53:39+09:00"
     },
     {
-     "title": "세븐일레븐, 새해 맞아 ‘의기양양’ 간편식 출시",
-     "source": "BBS불교방송",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRUy12cWFiQTd0NmRMeVltalY4WXlVN0dVU2JDWnM4TlQzRU5DZ2l5MGN2VXFpTnBFTDR5ZlBHejJ0d0ZnR2hSazRSbi1NdjVSRVZiZU5nMHJyX3YzaFpwQ1JoemtLcDR4VWVv?oc=5",
-     "published": "2026-12-30T10:17:05+09:00"
+     "title": "편의점 CU, 제주 기름유출 방제 현장에 ‘구호물품’ 지원",
+     "source": "파이낸셜리뷰",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrVFhnd0VjaEhmMVJnNWJmTW0wY3VmcHVxZkJ6eVpmLWF1aVY4elpoSnVUWV82RGFpa0dNanpkUmVQZklWcDFlVkJBMXk0SWNOOUs3bWtmVWtOUUZCMzJCQmxGdkdzOFZPdXd6bk1JcWVaOUdXT3c?oc=5",
+     "published": "2026-12-30T17:46:21+09:00"
     },
     {
-     "title": "\"라면 끓이며 속마음 나눠요\"…서울 강서구, '마음편의점' 문 열어",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OenBVY3MtNmdZTm1BSU5KaEJvTEZORGhTNV9QOEIxZ3FLZFo4X0pIa0duQlJmRU13T3VleTYzcEZUT3RRd3c2TlEyVXl3bkQ5WGlYN3JEdk1tcWc?oc=5",
-     "published": "2026-12-30T10:15:52+09:00"
+     "title": "“점주 5명만 뭉쳐도 본사에 협의 요구”…31일부터 거부하면 제재",
+     "source": "펜앤마이크",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MYzJEcnlYa09ORlRTc2Z3Y19qSTY4akpUN0tmYnlreG1QMFFNa1NrV1FKQWlqRWJ2X0NrS1l4Q29NcmRESU9qc2cxTndfeW9wNDhPTXpRVkJCUXN6eS1hbUVvaW9OeDhsRkFr0gFvQVVfeXFMTWd1WTJqdVBKS2dzcGppcmh4TWlQYWRsdkJjdFA1U1ZldHp5cjlTbFhXRVJMM0tiMG9VSVJ0U3VUSUJDRTB6TGdIUzZSeDNDaGlKMkFlbTZoMGF5eUl6QTRpcVYxYWZjb2RrRE1Lb2Ew?oc=5",
+     "published": "2026-12-30T17:44:40+09:00"
     },
     {
-     "title": "강서구, '서울마음편의점' 개소…외로움 진단·상담 지원",
-     "source": "국제뉴스",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUcGZGTjVUZXdUbUFILURrZGcxaTQtYlRNNGhTYXB0dU9ZNGlfaGVfREgxdk53U0ZHVXhkT1B0dkpwSWpxVXR2c0NpaWlCZ0ZzM3hfWVlUVC0xaWJxYXdFaHJ6dEF5eDlXRGI3WENR?oc=5",
-     "published": "2026-12-30T10:13:39+09:00"
+     "title": "대형마트 의무휴업 폐지 논의 제자리…2027년 규제 완화 돌파구 찾을까",
+     "source": "푸드투데이",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4XzJBcEJ4QVlhSXZTMDMwVHBUTEduOGQwUUNVeDV6SndZNjF1UDJHemRGZ1lLN3c0a1I3a3RfNzdlTkM0cldMZWZIb2diN2VoOVRwRU5Ud1M1d0xhOV9JUElPLTRSZw?oc=5",
+     "published": "2026-12-30T17:31:52+09:00"
     },
     {
-     "title": "GS25, 아이브 리즈와 협업한 국내산 디저트 ‘빅스노우초코’ 선보여",
-     "source": "경상일보",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90aWRSc2oyTDZYV1B4al9ycEVJT1NXeVJtZnI4c09KODZQc0ktbGlvTG1YTWxnZkNibHBVYVJBcHZWV1dyWjIxRkdmYXJtUVU2S3FSVHhpX2ZCN1ZPMHZPaUotR083RkRMNUMtMA?oc=5",
-     "published": "2026-12-30T10:12:51+09:00"
+     "title": "[재무리뷰] 잘나가는 CU의 '출점 다음'…물류 키우고 해외로",
+     "source": "파이낸셜리뷰",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FSWFoNWVQREJBYUFDUmhidFZDNWttTUw3QTBDQldMNFhGTmNYeVI4bDZTQVVudXJ4QVlxaWxJMU94QlNJM0Q1VzJ1bXdJakhCeTFuRjlicnczT1hnaEFSTGxCdDhvYllucS1FWFYxZDh6eEox?oc=5",
+     "published": "2026-12-30T17:28:25+09:00"
     },
     {
-     "title": "세븐일레븐, 붉은 양의 해 맞아 '의기양양 비빔밥' 출시...중량 30%↑",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQkFzMzgtbDBWbEM0aUJwcGxTNkpKY0hyTTFOYmZNTnZ6am1EbUpvUFBnZ0FQRTEyRVhab1d2Q1NYZ2plWVJnTjhOd2tTeExjVUYwVEFhbmNRVmZpNlplbVRscWZCaEFFVXfSAW9BVV95cUxNbnh1OVk1Yl9SUXJucEE2UFRveVo4N3FHN3l1MlBEU3dKcFZOWjJpeU8ySkhFSE9NcnBhN3NHalZRVDZodk1sYVdnd2IxSklBMmpTQkFiODJxTkExY2lWbWtoZVp4dFVNdkRrRTN1Y0U?oc=5",
-     "published": "2026-12-30T10:12:17+09:00"
+     "title": "2026년 마지막 밤을 팝니다…유통가 '카운트다운' 쟁탈전",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaU1PX2NMRTRvNGRIdDRQOEVmQ3BYSEU3c2tQeVl2ak03Skh2STlQWHNldVg2WVZrcHQxa2NKYkt2R0dIR21ENG1JcVNqMldJczZ1S1ViaGxJdw?oc=5",
+     "published": "2026-12-30T17:25:34+09:00"
     },
     {
-     "title": "가맹점주 5명만 모여도 단체협상…프랜차이즈 본사 ‘줄협의’ 부담 커지나",
-     "source": "더퍼블릭",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVDlpRHpiMU84Q3haSUgtNWVCQWdVUi16M1duOUtzSkJHZHdZdmJJbXZ2N1FBSVlWa0hhdXEzTExFR05GOHlwTnhNMkdDeHVYcWoybXBLZ0lXakF6V2JuT1c3LVlKYmxla2Ew0gFvQVVfeXFMT2w2UGROckM4dVdLYnJRaFBhR0VBVFVYOTI4a19zVTZjcHRRdGU3bjU3ckF0SThxYTdWWktvalVaeFhkU3VMVW00LXhTTDBxeWp4amlDeXpaT0M3dWJWWkdsTlhEUGEyak5yVkYwZlAw?oc=5",
-     "published": "2026-12-30T10:04:27+09:00"
+     "title": "GS25 햄버거에 우마무스메 출현!",
+     "source": "게임와이",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzMWNWWnJVSzducmlxWm5CSUttX241YXI3WVlMeU5NbmtlX3FCYzYyYU45Sm10WmVLOTNxMl9sWmV4a3VsdkZkYjNFUUZMZFAxSHV1clFvS3hFckRNTTdvUWx6b1kyLWPSAWtBVV95cUxPbmNSRVA4ZTgzenBuOVlsdkdNUm51SGx2djIzMnBMYl9kNmMyVnpYbnZ5Rmk0V1JVVHBYbUIxMXRkeVdzWGt2SVBIN3lLc2pkeF9qeGhGS3VtWDVSczM1Qzd6c0VSMjRSTXBuaw?oc=5",
+     "published": "2026-12-30T17:20:38+09:00"
     },
     {
-     "title": "매출 4조 찍은 강남 신세계…부산 롯데 직원은 “일이 손에 안 잡혀” [2026 유통업계 결산③]",
-     "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TeUpGcDFtZkl3SWZPdTFiY2gwRTU2OVZfTFZRdDZ6cFFOd1hEbG12TTNwTy1pQVIyZHhPUUszZldUQmNKTHU3aHlfb1draVlrbGFmRWVB?oc=5",
-     "published": "2026-12-30T10:03:09+09:00"
+     "title": "포토카드 34종·한정 굿즈까지…‘우마무스메’ GS25 상륙",
+     "source": "한스경제",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BQnR4N0lXd1dYOUpfek1WR3ZUYWs3bE9PZ3dXZzd4TTBzeG1Celc2bkxKeEczR2Z2SWNudEZEZjhZOVM5WUpyV1Rid2E4bFF5RUVyYW9jSVdqa3hCYmg2bWZHa1hCWE1yeDlZ?oc=5",
+     "published": "2026-12-30T17:20:00+09:00"
     },
     {
-     "title": "유통업계, 새해 할인 행사 ‘풍성’…백화점 정기세일·마트 한우 반값",
+     "title": "카카오게임즈, ‘우마무스메’ IP 앞세워 편의점 공략… GS25와 첫 국내 단독 대형 협업",
+     "source": "비즈트리뷴",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5idWVjT0VPNkJTcVlnRG9aeVhsZmdwOTlwNzZiYks0QWNIajY1SGZfbmlhQ2FkazI2a01YYVB4dmRxYUo0NFQ3M0FzUDB6NkpicDEwLXZ2T1FSM0RmVDFBQUJfa2FDR2g1Ukx3UTBLcHE?oc=5",
+     "published": "2026-12-30T17:18:00+09:00"
+    },
+    {
+     "title": "우마무스메 프리티 더비, GS25 협업 시작",
+     "source": "게임메카",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1RXE0bHVFYXpuSm5hQkhOQVJkZUNjVlVuZXpxOWhseDZnNFpneUVvWTNWaExqYV9HS196WmJ6SjB3bVlwZ0x3elhkN1k3ZEJzOE96aEFkZWHSAVtBVV95cUxPTVNJak8yZlVheVZYVE5sWkdDdGZLYjQybXJPSXd1VXJMT2pJNkxLYl9SeTVhTWh3UHRLNDFzdHVmU1NyM2FxQzZTdnVvXzQ5WGR1S1BTX1VlbFdV?oc=5",
+     "published": "2026-12-30T17:14:48+09:00"
+    },
+    {
+     "title": "[인터뷰] 김영환 한국프랜차이즈산업협회 부울경지회장 “좋은 재료와 철저한 위생 관리, 자영업 성공의 첫걸음”",
+     "source": "부산일보",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xX3lRUkZldlJQZkxLdzh6QUpKZkhwT2E5WWRQdUo0QS1oX3JzY0tHbjdwa1VCMk9JcDlMRDMxWlhBdzVWazlRYk5RWUotSlJ3QVpEdVpzWjVKR0RoaGhQUEowVWV0NUthaGtfQlA0bVlFb3JW?oc=5",
+     "published": "2026-12-30T17:13:48+09:00"
+    },
+    {
+     "title": "유통업계, 연말 온정 나누기···기부부터 맞춤형 돌봄까지",
+     "source": "스마트비즈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oa1lVT196RERRQVNOZXVLOUQySl9jS3daUlBOblMwMnNpaGNCRVBxWmtGVXhFaG1JNGlRSXp5X0VqWG5ZdlFTRXp4Uy04UkRscElad18zeDVDMGthaGZjeExONmdlSndlOHpiNA?oc=5",
+     "published": "2026-12-30T17:12:11+09:00"
+    },
+    {
+     "title": "CU, 제주 기름 유출 피해 현장에 긴급 구호물품 지원",
      "source": "파이낸셜투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfTE5LU1ctZVUyY0p4N3BnVGtZTlZ3NFJfTV9UUWs3dVl1RUFXMmhLM1Y3RDZQelRxYnpQdjA2R3plR1JNNHZNQVE4ZmZXVWIxaEFCRVFpVXdrUnhYU3NxZDJXVFQ2aGZ3Y0HSAW5BVV95cUxOYy1VTXBBWG1sbFBPOHlBM0lLVjhYMGNiRm1uWFpVNVhHMXFYT3JXR0tRNEFBcGVFNG5NLVk5X1hTX2tQRkVmU3pCdHVMNnhnT2ZjRWR2d3d0Z2Zja0NzWEwzRUVZd2RXM3I5Ylo2QQ?oc=5",
-     "published": "2026-12-30T10:02:39+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16V1ZodWxhUzNHUDE0OEdhdkhwYWg4dEp3WHdmdnJpTmwyVjFaaHEzVXlxVGdJbldtdUNoZGhzVTZQRlRUd1llZTlzOC1vbE8wMldXclk1QjRzUHpSTWgtSUJnbTB1azJIX0HSAW5BVV95cUxNdHEtNTVmRHF3d3hSZmxSRUxoVi1fYndIRXV5Y1ZVZzFnU2V4RHFfUzdzNXF4aEt1WFdIRlMxR0JvRGo0QUF1azNUeUtwZmVzRzUwR21mNEJ1RHpFdnA5a0NBODB0eTBwZV9tLWxrZw?oc=5",
+     "published": "2026-12-30T17:01:24+09:00"
     },
     {
-     "title": "\"양띠 해엔 양도 늘린다”…세븐일레븐, 대용량 비빔밥 출시",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90RW5MOVJfLTg0UFpHY2NqT09udFdEV1UySE42RmhJcXVXbjZlQjZhbDJWQTdSXzBrcWFPczRXU0g3aXVpWWpHMllRdHRVTUpjMWJwVlZ3?oc=5",
-     "published": "2026-12-30T09:59:14+09:00"
-    },
-    {
-     "title": "본사 vs. 점주 닭고기·원두 ‘공급가 갈등’ 번지나…치킨·커피 전문점 직격탄 [프랜차이즈 폭풍전야]",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVE9xMmY3UFF1dTFtRmVUNmF1c09OSDFCVHF4TkdFeVk1V2pzUzd6T09RMzhEaWFHNUdINm95N05lRUd3RmM5OGt0ZzhVSTNMVkh3cm1nOA?oc=5",
-     "published": "2026-12-30T09:57:29+09:00"
-    },
-    {
-     "title": "유통업계, 정미년 새해 할인전…백화점 최대 70%·마트 한우 반값",
-     "source": "서울경제TV",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UZXMxTllmVVduVUtRdHZNX1I2WWtNREdYQXJfVlBBcE92bnpoY0lDZml4SjMyNjJsc3JsUUpxRlQ5UXE4a0F1SEdIRWwwYUo3WkRIc1M4LXZNU1dvVHdWcGlsenY?oc=5",
-     "published": "2026-12-30T09:55:43+09:00"
-    },
-    {
-     "title": "쿠팡에서 쓰던 간편결제 이제 편의점에서도 쓴다... 쿠팡이 꺼내 든 새 카드 ‘로켓페이’",
-     "source": "m.insight.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84blgtT2t4Vlc5c3lQVkQyZ09kdlRZbGVCOF9qanFCNFpLQXhnOE1xQjlkTjlwd2ZYTmkwS1g2bUJZN2tWVTNRekx4dWllZw?oc=5",
-     "published": "2026-12-30T09:39:28+09:00"
-    },
-    {
-     "title": "쿠팡 로켓페이, 외부 간편결제 시장 진출…편의점 3사부터",
-     "source": "디지털투데이",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FWWNtWEozT2I4WGNqdHFsYldtMnQ2WHBNM1ZmdmstRk02bExmZ010LVhrNDFiYktQY3hhd3gzMFd6NU5kQTVJRE9VcFlnQUNqU0JfZXJIMEFJT3VLMk1YRXNRUi1BWFpSbE9wa1BRZDVzM3c?oc=5",
-     "published": "2026-12-30T09:30:48+09:00"
+     "title": "[조기자의 잇템 췍] 팥죽인 줄…본죽 통에 담긴 케이크 맛은?",
+     "source": "1코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kTmlxQXhGaUNVVjJncGd4eXhRWWN5QjRpc3pkblF4XzVqNndKWlI5VWk2cDd3Z1ViajBEd1VGZTcxdzZkcWVrUUpIMkZNNi1OQlF6d3FFbll4MkI1NEotcEZDQmFFU2FzVERqWXRCWi0?oc=5",
+     "published": "2026-12-30T17:01:05+09:00"
     }
    ]
   }
