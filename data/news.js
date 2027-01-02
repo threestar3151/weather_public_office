@@ -1,10 +1,16 @@
 window.NEWS = {
- "updated": "2027-01-02T10:46:46+09:00",
+ "updated": "2027-01-02T18:59:40+09:00",
  "sections": [
   {
    "id": "law",
    "title": "법·제도",
    "items": [
+    {
+     "title": "주병기 \"민생분야 공정한 시장질서 확립 통해 민생회복 뒷받침\"",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KZVZyYjl6WHdGMTFoeDZRYTJtb25yeHZDSFFXTHA2UXAtRzBhRHFKWWsxNjdGUGZvWjQ4eXlScjk3YnlWdWV5aExsRkJJaTljYlFQckJyTTlsR2hUR1ZnU3loaHh4dlJOdjVZ0gFwQVVfeXFMTk15WEFpanNiMDlIYzJzZkZfdWVlaE9OTmtKVTVjRno3ZTlvMlFLMFltWFc2TVgycFN2b3p6WGNFNkh5eDJFYWwzbVpBYktZLWF0VURpY3ZUZEVhNkRBN2xlRDkxS0tucnNVRFktU1Ftdg?oc=5",
+     "published": "2027-01-02T10:24:29+09:00"
+    },
     {
      "title": "온라인 납품업체 불공정 경험률 최고, 대금 지연 7.4%",
      "source": "뉴스N연합",
@@ -46,78 +52,6 @@ window.NEWS = {
      "source": "법치뉴스",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vczBrU09OUG1OWVFxM0JwLTM0WGhpTERrXzRsZjNNS20wcWh4ZUV2OUotd3NRSGJMMnlSYXA4TWhuUEp2eVMweUdpd0N1emV3cXY0LXhvQU0tQkR2dkxJR3B4dVXSAWhBVV95cUxQdlVtbHhJT1pnMW9QbFNjX1FOYl9jeW55R0JwQlZjejVDUG4wdVB2aDhTRGg2cVZxcEtDWTBWU2lXNlV4djNUZnFhT3NvVDNyYldNRDJPd1RPc3B3MGhibF9UeG1OS2VyRQ?oc=5",
      "published": "2027-01-01T19:19:49+09:00"
-    },
-    {
-     "title": "단체협의권 시행 앞두고…나명석 “상생·윤리경영 정착”",
-     "source": "뉴스톱",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWjJrYXdPWUpOZ2NlWlE3Tm5zTHRGZFp4VjN0VktEN1hFX19STDNXOGlDUkFqU2VGVVN6OGszN1JqaE5CWEx2WEplQlRBTjNpSzZnS3ktUzl6eWJtdGc?oc=5",
-     "published": "2027-01-01T18:52:44+09:00"
-    },
-    {
-     "title": "[ 2027년 1월 1일(금) 프랜차이즈 뉴스 ] : 네이버 블로그",
-     "source": "Naver Blog",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1BHNmpKVThYOUJDVElWM296SmJtS0FPV2ZFLVdmOW5qbGNyNll1dTVFMGNhU2RqdVVROFJmWXZ4OGlMSmtjZklpZndBTzVURUhVb2ZNSE9nc3QwdFlmbHFpUXBEU0tyREdveEVkcnBFdEVZVHN4NmJocXN6UlFhTjdOOV9mdEhrY1F6YUZRTUlWNjVIUkdCZ0YxeGpkTmtnQVpqQURhd2VpeEN0RXRmcElOaXAzUm1PcV9DV0xqd3AwcExualB6WW96M0V4alZSUVJZVWd0TThlQW5LVEdVQ2Z3NVhmcGJfaHp1UDZiTm5DR3lpXzdRQw?oc=5",
-     "published": "2027-01-01T18:25:31+09:00"
-    },
-    {
-     "title": "공정위 정원 1천명 넘었지만…4명 중 1명은 '빈자리'",
-     "source": "연합뉴스 한민족센터",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zeWhtcDlEM0prSEVYOEk2bEZ4dE1feEktX0Yzcm9WOVNDa0VmRGZYVXZBUVJXQ0REX2dxUnA5NHNXZUxlaDJBNDlySGJqRnQtZDd5bklMWlQ2aWc5VDNYYWI5T3lNbkl5WWloSDJkZDJjci0w?oc=5",
-     "published": "2027-01-01T17:16:44+09:00"
-    },
-    {
-     "title": "주병기 공정위원장, 경쟁법으로 노동자 이직 제약 막는다",
-     "source": "스페셜경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41QU16Yjl2TUR5c2pyUVE3VGw0RFlrMHNyNmtCbXVubDlMYUpMMmFPMUFMTTJHcVRQZWgybklRMnlKcmQxSWtyOGVQdDVzci1FTUxzcTQ2MWxhMUc0QzBUYk9Qd2NvZTJIRkFSUQ?oc=5",
-     "published": "2027-01-01T17:12:40+09:00"
-    },
-    {
-     "title": "영국, 2009년생부터 담배 판매 금지…한국 기준은",
-     "source": "팸타임스 FAM Times",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5WndmazRRUkQ0VFhBWlliWHNub1B4WHNqVG50aDM4Q3dINWM1a1dUQzVxR19uQVBvd2xYbHlQYXJOeGhYaXhocjBpWEdtR1piNU80dy1LSl9rQnpuN2ZaTzkxX1ZTbDFnUWRTQkln?oc=5",
-     "published": "2027-01-01T16:42:51+09:00"
-    },
-    {
-     "title": "주병기 공정위원장 \"민생 불공정행위·독과점 구조 손본다\"",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvQ01MQzRfckRQUUNKYmRfeWVCaENHeUV0alFEVmJ5SVlVYzJpbVp5VlhPdGNrU1p1TWtNUkxHUE5xWWpUSVY3N01SMTlHOUxjd3JLelRkYWtDTFBxM21ON0plMHdTaTBY?oc=5",
-     "published": "2027-01-01T16:00:00+09:00"
-    },
-    {
-     "title": "프랜차이즈 차액가맹금, 계약 전 확인할 것",
-     "source": "브런치",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92WVJMWWZpWDNlbDZaZXJ3YnRfV2RGOE00Nlh2bnJOd0t0dDFnUDNFcXVXTk1YeUdQSzB3b1FfamxwYmdnVWFqV2RFN1pqQQ?oc=5",
-     "published": "2027-01-01T12:54:40+09:00"
-    },
-    {
-     "title": "새해부터 전국 편의점 발칵 뒤집혔다…12년 전 무슨 일이 [권용훈의 유통史]",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BQkg1VzhTM0RvRHQyTS1sRk1HUDgwajhjWkpBWVdDakNhU1VyS1JqOUdxN1pKdlNwTzFobEhScV9rbW9kY0dXaXlKR1VzLWRCMW5DakZDVmZXZw?oc=5",
-     "published": "2027-01-01T12:00:02+09:00"
-    },
-    {
-     "title": "[고용·노동] 최저임금 1만700원 시대 개막…근로자 소득 개선 기대 속 소상공인 부담 가중",
-     "source": "전국뉴스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vd01xdGlid1hsTEhCamRraEdkNVlFN3JUUmdhZGFGTUNiWUtEY0dQZDVGSW9teGsyeWVtcnllX0pJeVFiNEJCTWpHN1pGQlNWdGkxSXE1TmdvUUVKMFZHMEFpYjdCcjlSMWMyNGthWWs?oc=5",
-     "published": "2027-01-01T11:36:29+09:00"
-    },
-    {
-     "title": "공정위원장 \"과징금 상한 선진국 수준으로\" \"담합, 독과점 집중 감시\"",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1JKMDkzZDZOTlBralFkdGt1TEJTWTY1X1RPNi12RS1kem5Zd1Z2a3ItVkkxaEhIMGNqTkN3ZEdhYXBXWGt0dDh5LWlpczNDNjREWFJCQkhTbWxuaW4xQURsNTZETUZWbFJ5aEJqaXB5N2ZYTnVFRkt2RmRBMVR6TGVvMnA0d0xhUlZJTHl3?oc=5",
-     "published": "2027-01-01T11:22:00+09:00"
-    },
-    {
-     "title": "합성니코틴 담배 유해성분 공개, 2027년 추진",
-     "source": "제주교통복지신문",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DZUhkbGhPS180MGZ5WnJKODFFTGtZbDFpYnpBazlGd2xoa0Z0OFVkWEJHMWt6XzNQcnd1TWZqN045eVhWclB5N25ROXFmU1VKbnJoTEg0TDB6MWZJeFkyVQ?oc=5",
-     "published": "2027-01-01T11:16:40+09:00"
-    },
-    {
-     "title": "주병기 공정위원장 \"식품·에너지·교육·주거…민생 밀접 불공정 집중 감시\"",
-     "source": "한국일보",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpVHVRYU52dmpFMGNVb1VZaEItMVVLWHVoQTY4X2ZQc204aUF1eWplYk9sSjFKRVp2STMyQ0FZWl9ZX1RMQUxOMjFrblFvck1mQklZMEhwYnRFMEpaa3ZDTXhUX0pQVmctUmRUbWZn0gFzQVVfeXFMUG9aV2RDcEhGVDVja0R4SGhpWUxtWEhXSXVQSkFoajcxWFRJVERLb1ppZndNUHJnazVoM3J1Mk8zYzdDTWZJcVBWSnBWSlBDaW1DYVUwaTdMWE91RzFBM2Itc2pPTEVEQ1JYeWc4LWpYejk4dw?oc=5",
-     "published": "2027-01-01T10:54:00+09:00"
     }
    ]
   },
@@ -126,124 +60,124 @@ window.NEWS = {
    "title": "유통 뉴스",
    "items": [
     {
-     "title": "새해 편의점 먹거리 가격 인상…투게더 600원·붕어싸만코 200원 올라",
-     "source": "www.diarypoint.com",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4cmU0ZHFpMWtPVlJSWHp5YnlaVGRaUGVSdW93TFFNNFBoVE5JNkxpQ3lQd01BVTAwVEp0Qms3TjA3Vzc2REhBWWdIY09lX0s5MUhMVUFBa0p3TlZ0cGM0blBQWkxtTjBpYVhZ?oc=5",
-     "published": "2027-01-02T10:36:00+09:00"
-    },
-    {
-     "title": "“사형 선고나 마찬가지”…‘나솔사계’ 장미, 거절 뒤에도 30기 상철 1순위 꼽아",
-     "source": "www.diarypoint.com",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FWjRIQmNDMVN2OTk0TjB6YXRXak5wU2FsZjR2U2hrLWVFOFd5aHY3QnNYNjM4d2V6clBpX1l4Q0pQc3c0LWdNVUVDZ25VMmFTNXhDcFdidmN0ckJwZ3NWakJvdWloU09ubDVn?oc=5",
-     "published": "2027-01-02T10:25:34+09:00"
-    },
-    {
-     "title": "KB Pay 리브메이트 오늘의 퀴즈 정답 1월 2일",
-     "source": "bnt뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxWHNkRFc4VVdzeTlIbkJ2UlJYVTNhaGd3T29zRmdraHZLSzFvclBvLV9hc29tQ1l1UEhlN0xpY3BDY3JoYlVJcU94TFZ0M1dHWEZwaVVKY2ptMEMwNGJxSVZHU2c?oc=5",
-     "published": "2027-01-02T10:00:31+09:00"
-    },
-    {
-     "title": "온라인 납품업체 불공정 경험률 최고, 대금 지연 7.4%",
-     "source": "뉴스N연합",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpUURLRUkxX1REbUd3MEhYcnVjdTFsZ05QeXFJT1VVeFBsVXVFSzhXQTcybXhyTl9qYjFwcUUzbTlDY19GSG01Z2VB?oc=5",
-     "published": "2027-01-02T09:54:18+09:00"
-    },
-    {
-     "title": "무역 및 서비스 분야의 강점을 활용합니다.",
+     "title": "영국: 영국 해협을 건너는 이민자 수가 6년 만에 최저 수준으로 떨어졌습니다.",
      "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHN2FyV18zSUdZLVJQQ2Z1bnAya3dXNHpsYV94SzZPOXFhc041SXNFQVN5Ynd5cEdnUWRBWWxYZDRfY1FLYlBEN3BIYTZzXzFHS2k1OVlfMnJnM201M1VxSmQ0VjQyTDRKcll6VGFESUxCbXlaN0FlTlBB?oc=5",
-     "published": "2027-01-02T09:36:40+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazdfQXlRdHl3cjMzRkp4cU9DRXN2VUJQVjctV2JuVm5fd1FmdThFM09jbkluRHRhRUdoYWVfSWhORm92OXNwbzhNRGpjR1NLRHRmTXJsUGlRV1EyQVJVM29PYnVVLVI1VWZnUGFJRllVNHM3MkQ4QkJ5ZDBnMzZHcTM2Z3BscE0tY2JPZ1VZbG9IXzI0ZHVuRk8xaVpUSnJNLVUw?oc=5",
+     "published": "2027-01-02T18:20:35+09:00"
     },
     {
-     "title": "당신의 새해 첫 커피도 ‘사모펀드’가 내렸습니다",
-     "source": "이데일리",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYTJYVVA4S0ZFaWo0LUJVWHF0cW8yLVd1TVV3ZXh0NGhwQ1RfX1RFbXFBVUdqQW9OZ2Q1Qm0xcGhlM2M3WUtOQncwd0ZZdGlvQ0FBNG1CZXIxb2p3bDN3MzVYNWZ3ZWUxWFhHY2tQRWZLMTRhSWw4dTE0WFd1OW5Sdg?oc=5",
-     "published": "2027-01-02T09:30:06+09:00"
+     "title": "[G밸리 핫뉴스①] “무신사가 온다”…W몰 자리에 내달 25일 ‘무신사 스튜디오’ 개점",
+     "source": "G밸리타임스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tYnlTdmp3aUJrdUp2aFNhTVk2UUtENGdGaF9NdG8ydFlFaFRBaGdIc3lLTXlEbDN6SkVhdlR0Z1VLbWhpQTZSZkdkTEZmTVZpYUpYSnAyMVJ4blJLNGlGaGNVVVBpWGdka2tGSmxn?oc=5",
+     "published": "2027-01-02T18:20:00+09:00"
     },
     {
-     "title": "햄버거 세트 반값에 숙박 1박 3만원대…새해 첫 주말, 지갑 여는 할인전",
-     "source": "세계일보",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByZ25YN05JMkJRdmNKMFFpN3N6bUpfOEdaZmpOWDBvQXZJbkc3MFRyMXNMc3FaMHE2enJ4bEt1b1Z5RXhYbmF6VVgtVDFldWJ4RWJfQ3p3UFTSAVdBVV95cUxNemplMWVINnZPY3VDeTdXOVBiOHhKNnVDdTZQdEY4ZGFVUzBKU0p5Smdjc2RHd2ZBdWF0eDVDSmNDVG1yREVSMlIwelpZbWcwUVJ6NEQ4QVE?oc=5",
-     "published": "2027-01-02T09:30:00+09:00"
-    },
-    {
-     "title": "꿈꾸던 의사가 되었나요…은둔청년은 어떻게 밖으로 나왔나[씨리얼]",
-     "source": "노컷뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZYzF3dkxBZjQzeVotLUlwNTZtMXFtV3FLcGxnVF9TdlY2dTdIZkJyMEZIOVZyMGtBZnpkSzZvMGFuQ3hIbWIwd0lzd3FXZHBLZ0E?oc=5",
-     "published": "2027-01-02T09:18:02+09:00"
-    },
-    {
-     "title": "中 큰손 매출 7% 줄어든 日 백화점…韓 백화점은 2.6배로 [권용훈의 트렌드워치]",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xRmFrYzctTzFnSzY4RTVqZFVEWnAydk51NENCRGVRZlZrMVFFTmxwRjhiVUNuX2JzdURiaXVYbDJnRHZuYWo3OTkyZEZ1ODI4ZXJpbDRNZTl5dw?oc=5",
-     "published": "2027-01-02T09:00:06+09:00"
-    },
-    {
-     "title": "30년 터줏대감도 못 버텼다…사라지는 '밤의 랜드마크' [벼랑 끝 자영업②]",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fS29aWGJiVFJ1a0FEZFJROVNEbjB6V0djbDdqU1oyQ2NuS2JyZUVuSmV2ODhjWGFxclVURkdxV3dtNHdUdUhjM25RVGYzZFNISE1GQUo3dUxVQQ?oc=5",
-     "published": "2027-01-02T09:00:04+09:00"
-    },
-    {
-     "title": "[2027 유통 전망] 소비 회복만 기다릴 수 없다…유통업계, 차별화 승부수",
-     "source": "스포츠한국",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByQlJyQ3lPQmgxYk4zYlhKN1RZTkw0SklpcE5RNWlrODNhOEx1REtCWnlRT0hFWThJZ09wWmlQeUNKX2IyaFFlcGxrQ05TcmlXTWlneEljVTFiVTlYaUNpVDkzM1VPRVhjZE9ROW9wNy3SAXRBVV95cUxNaExHMkpzeFRKMF9LOVA5WTRMaTlPX3U3WnE2MHpRTUxaVENyeEtuVnE4U1dhd2Nlc1NYRWZiVUhzRHp3R0F1bFRkNjVBdmItcFp3Z2JJbEc4N0NDNHE4eF9KcjBmSEhtdnIxQWg4T1hPWktFYQ?oc=5",
-     "published": "2027-01-02T09:00:00+09:00"
-    },
-    {
-     "title": "개인정보 위탁 운영의 허점···하도급 탓 떠넘긴 유통가 ‘민낯’",
-     "source": "이뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sVC1ISkp0ajFhTFk0bVF5U1NfRFdGVUJ3cW9YMklHLTRPSUV3QUh1bVJOSWNBSDJHRF9ST0lNekhDdk9LcUhxSzFldlpac0g1VTI3NHEzcVhHeXRzd0RTTUxVZy1OUWt3S1pJX3Rpa1fSAXRBVV95cUxNelE0Vm0yc2RXc0g0anNHVEI0NXlUMjd0bEF4eGhIOC1IcXM2RHczQjR6NW5HTi1zY1Npa1BwNUpwb0N3d2R5NUlGMG9NUnY0cy1BMzdfaUdwRGdCRVVGMUZ4UVFLblUzYnNpeXRPc2JRc2Joag?oc=5",
-     "published": "2027-01-02T09:00:00+09:00"
-    },
-    {
-     "title": "[리테일 위클리] 새해 디저트는 쫀득·바삭…캐릭터 협업 상품도 줄이어",
-     "source": "서울타임즈뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55dGxTM1lmUnlJLUVZcEZnSnpwVHJQeHNFazhLenVPRC1GWGJLVVdSbnlTUXRQeG1JU21MSzAzeXMwcTRLSDRHRUVvTE9tcnA1TWRuMHN1RXNwRWZobWMzWmVDaHBsV244b1Fv?oc=5",
-     "published": "2027-01-02T09:00:00+09:00"
-    },
-    {
-     "title": "무옹탄 재정착 지역 주민들을 돕고 있습니다.",
+     "title": "유조차가 편의점과 커뮤니티 센터에 돌진했습니다.",
      "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jX3BaWFg3SUJvZndfMmtuZUVxakcyT1RuaElYS3lOUlNIWGE0S0RlT1FobUhZQU1yUVJXcUZWd2Q0bTA4QWY1Nm5nUFpWc2JiYmhiQ0x6blFMUXRSOVgzaVhIdlF2M0JFbk56bUFWSjY?oc=5",
-     "published": "2027-01-02T08:41:47+09:00"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeC1PaXFqWFNJdmo0aWNtS3RTT3ZHVTBOR2RBcC01WXRKNFgzVFIwMTdKTlgtcnVVYnJVMDllWU5rN01kU3duV1pFYVhVQjR1UkdSMEx4RmJ0V2U3ODlVeHhJeGZ5dTA4ZVNhRGIwNENxOWJneFlWV1d5ODFiUWs2d3hrbnhJTzFKTjFUckNidw?oc=5",
+     "published": "2027-01-02T18:06:05+09:00"
     },
     {
-     "title": "[새해 달라지는 장보기③] 로컬푸드 직매장 30% 할인…농식품 바우처 확대",
-     "source": "조세금융신문",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5Mk9nUmFocnBNNXNJU1d3M2p4Rm5LNGNPTXJhVlpkaTM5U2dlZlhLTWtrdHlYS1lMLWtSTHV6c2RYRjZkS1JRcnJYZlhpY2dMdzNPQ0plMTZsNTRidzduTnd0Yw?oc=5",
-     "published": "2027-01-02T08:31:46+09:00"
+     "title": "선거와 정상회담이 2027년 세계 의제를 형성하고 있다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjU2LVBIQmdhWVA0Q3g0dTdTZTZMbXJvR1B4X2VnWm1QU09uaTdqSDFHaWRFZzl5b2tva2NubnJJb1p2ZWoyT0VueHdiYnhWaGpIX1RGUW01NnhSTVhiZHFrQzY0cVA0aGNmUXJEMVJmVEJGRm9oblBkMGxNVTJfYkRwaTVaTk1hQmRRZm9EZzVEZGJuZVN4TXVlRnl2SHZZRWxnS3dseEc4bUxlamc?oc=5",
+     "published": "2027-01-02T18:03:14+09:00"
     },
     {
-     "title": "8000만원 중고 롤렉스도 거래…유통업계, 중고시장 진출 '러시'",
-     "source": "아시아경제",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44dVhWNWs5T0xfMU1OQkNsbUY5OW1zSzFJeUhCdU5RZU4yM1E3eG9OdlU5NUlCdjVhSFhCU1VyN2xRcnhQMkdLdVAwdjc0cHJjd1dTVkZPcmpYdXhQN2k5Zw?oc=5",
-     "published": "2027-01-02T08:04:00+09:00"
+     "title": "카페24, AI로 온라인 창업 문턱 낮춘다…소상공인 지원 확대 : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkdEcVFZbk9CZHZVbHdqa0hrRWk1MmVVN3UzZXU0a28xb1J5TmluVUdlS2doWjNfcmpwMG9YREs0X25fcWItMXhTdEtOZ2oyUk9PWlNZZXZpRDNsVW5WYXNpajJEYzdtVTZ3M3o3enVxUEtPUi1JRTBCVmhvdHM4bTVpNnp4SzJ0ZlJnbVVR?oc=5",
+     "published": "2027-01-02T17:36:05+09:00"
     },
     {
-     "title": "GMO부터 해외 직구까지…새해 달라지는 유통·식품정책 By EBN",
-     "source": "Investing.com 한국어",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPS1BTc0RiOG9hTXRDdEFxOTNnV0hleUJaTS1tNV8wYm00OGs1N0JvdGdzUlRGQ2IxeWxXR0dQR000ZHd4d1hwR2xycGhEbEkxcHNjNExtUzEwRy0yUmR1YzgxUHdOVklfdW9nektXN2o?oc=5",
-     "published": "2027-01-02T08:04:00+09:00"
+     "title": "\"설 선물세트 고르기 전 꼭 확인해야 할 기준 생겼다\"",
+     "source": "국제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tUWFXbXowVElwdzFNeFJVdmNxWlRDTFJtTDRIZmhCRGRCSm91MDlOLUJQcndhUmlNQWVPX2QySGlNcVRabjNjbm4wdzJOdjZ1bmlzNm9hcEZHWGVJQ0huTlR6X2tVZjdmNjVBOUtR?oc=5",
+     "published": "2027-01-02T17:21:30+09:00"
     },
     {
-     "title": "공장 사고 광고사 품고…뷰티 업계, 성장 동력 확보 경쟁 '치열' [뷰티풀위크]",
-     "source": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03ZXlPdkYzTU9wMEtUd3hka0dFQ2x1eW9BQ1lJck5pNHU2NFB0N0pNLVB4T281YTJoY3A4ODl3SnlsSURVWjZFeGNkZXE1ZGE3cHM5VkhCRUhLaW1TUlNB?oc=5",
-     "published": "2027-01-02T08:00:00+09:00"
-    },
-    {
-     "title": "영국 ‘흡연 없는 세대’ 법 시행…2009년생 이후 평생 담배 못 산다",
-     "source": "공감신문",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMjdtOHAtMXM3VEluZ3hlcjdSQmxhZDRLUzcwLXlCNUpMb0o4ZEg2NUJJb3lnNnRCUzZJVWo4Z0xsdWZxQUFDeEJVbGR6OTEzc2Jtd01ZZ2FNSmhsY2tPXzZjdldEbjRT?oc=5",
-     "published": "2027-01-02T07:59:32+09:00"
-    },
-    {
-     "title": "‘학폭 응징’하던 김무열, 이번엔 밤거리 빌런 청소한다(미스터 바코드)",
+     "title": "[Consumer News] “새해엔 제발 다 잘 풀리길” 2030 홀린 ‘개운 아이템’ 액막이 키링에 해운 거북이까지",
      "source": "매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sMVNvTF9OMi1QcUNCOGF2MVI4TGpEVDJkSFdCUGdlRFMyNUJPSU8xVkYybXREc3otaHkyVmY3dFphVTctM3dUQTlobUpveDl3ckkwcS1uSQ?oc=5",
-     "published": "2027-01-02T07:46:47+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtUk9LUGJnYmotOFhQOUZPRmY0N09Dc1ZiODJ2OUQwV3ZJRlB6cG05ZVNqWVpLQ3IzODEzeHRWaTgyOWZRWTBBcE55YjM4SDZqeTNkdjRn?oc=5",
+     "published": "2027-01-02T17:05:19+09:00"
+    },
+    {
+     "title": "호황에도 주춤, 불황에도 선전···희비 엇갈린 유통가",
+     "source": "이뉴스투데이",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xdUo5R3BXajZ5Q3g3Znl2RHhTRHVicUpPT05SOHQ5bTRLRnFSUWJXUzV5c1hVWGxDNS02WEN4R2dnRV9HV3dPVnRWTDE2bWpRNlFJd2ZCZ2cyc01vRDYzRFM3alpjRlFXYUZYQjd2c2zSAXRBVV95cUxQUHl0SVg2QlE2S0pudEdpa2pQS1I5VlY0UU5vZHQtSWFhVGxMYnQ3NEVpM1o5M2VSVmhwOTAzUGhDT1UyXzVmUjk4eDNMZTF0NkhINm81ODJzei1uUmtIWjlpMnZXekRsY2hza1U2c2k5VE81Vg?oc=5",
+     "published": "2027-01-02T16:38:49+09:00"
+    },
+    {
+     "title": "[속보] 정부 국제유가 급등시 휘발유 최고가격제 재도입 검토",
+     "source": "SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJRnpYSlpkN2RSWXRoZUhTbDZvRjFURHF5R1VIeHlLUV9uYlJPZThaa0EwSnFhclUzNE53dmVCS2pfRFBIMTlGYWlTc0w0b0VsVlBYQ3JRZXfSAVhBVV95cUxQSUZ6WEpaZDdkUll0aGVIU2w2b0YxVERxeUdVSHh5S1FfbmJST2U4WmtBMEpxYXJVMzROd3ZlQktqX0RQSDE5RmFpU3NMNG9FbFZQWENyUWV3?oc=5",
+     "published": "2027-01-02T16:21:00+09:00"
+    },
+    {
+     "title": "응오 지아 투 아파트 단지 재건축: 주민들은 안정적인 주거와 생계를 기대한다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTEx1NE5xSzZUTjV0UExINWZkNEpwd0dPcEgtR2kyNVFxdzl0WDVva3IzSldQdkl6aUJnZmVQUjFuSG1PR0QtTi1RZFlZMDFlblJ2ajdmc2RjN0c1Y2NuNkxjdTJfVEhuOWstRUNIbDlqMVUxNlU2U2h6TmpIbm5jU1YwTEZTcDVvelN1WThpQWk?oc=5",
+     "published": "2027-01-02T16:20:29+09:00"
+    },
+    {
+     "title": "\"그런 곳엔 돈 안 쓸래요\"...한국인 소비 형태, 이렇게 바뀌었다 [자막뉴스]",
+     "source": "YTN",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tYlRHLWRHS3hSRDY3eW1MVHlnaEpTemVmRUIxRHVCaHZaVTVZX3BFN216V0Q4aDFFRXZMeV80ejh0WmNxazJhRkEzNlEwWU9vaE5KVFZtNDkwX3pnOGc?oc=5",
+     "published": "2027-01-02T16:09:00+09:00"
+    },
+    {
+     "title": "롯데쇼핑 영업이익 35% 급감 전망…증권사는 왜 매수 유지했나",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rLXlQNkx0eVN6WDIzaHhuWGV5ems5UFloN19CWnlJajJRd1ozcHRZTzY1RFVJN01lLVBSazRRenZXbW5LSTVvSUhIN3g4b3ZOWlpSUmllNjVWYlBzOXh3OXFvOGNhTVU5WnhZQm5OQm12c2c?oc=5",
+     "published": "2027-01-02T16:08:38+09:00"
+    },
+    {
+     "title": "비타민D, 공복에 먹으면 흡수 뚝…지방 든 식사 직후 챙겨야",
+     "source": "https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KYWFmcHFpUjBobGMyblJHZHprbEZyYnNrTTJqUlVIMTB0d3ptaTFXRWVxZHpRdEtXbnl5eU9aTEtBS2l4WkkxZm9FVU1UcjNERXZqYnJwTmxnMldqcm9maVNTX25HTkhOSFUw?oc=5",
+     "published": "2027-01-02T16:06:00+09:00"
+    },
+    {
+     "title": "혼인 지원금 100만 원부터 전세사기 분석까지…‘2027 달라지는 서울생활’ 67가지",
+     "source": "한국공공정책신문",
+     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9jZzBhSWN3TG90eUtlTER2dnUyVXBramd3ZUViWnQ2UzhZTHF5RGRRb050RTZyeEU5U0duOHdSeUFHU0U?oc=5",
+     "published": "2027-01-02T16:03:32+09:00"
+    },
+    {
+     "title": "이천 로또 2등 6719만원 미수령…2월 22일까지 NH농협은행 찾아야",
+     "source": "https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8ybU5tSVhRR0wtaEFHRVlqRUVCM0ViWjk4eEZRcE81NEVVV2xqd1RmN0ZvaEVlNzViRGt4Q09tOTBVRmhoVzhIVXpDNTNqQUMtNXhHZWgxR1NNTzV6YVhQOVV2R3Q4WTltMnRR?oc=5",
+     "published": "2027-01-02T16:01:00+09:00"
+    },
+    {
+     "title": "‘투게더’ 한 통마저 1만원 넘었다…새해 먹거리 줄인상",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmhvM2R1cERqdzVPUjhRQVZ0QnF1eVpSMFc4Mm1KR2tTOUhCekc5RjgwMVVPR2xKYUVEQm5ZUmpNU0dqR0ZLT0xLQzltdExTdXU0eVByWXZ4QjZWUi1xbW5RaTl0bFdBcjdWR3R5dk9zWDhsRU50bDRrVEE2b0Myag?oc=5",
+     "published": "2027-01-02T15:56:07+09:00"
+    },
+    {
+     "title": "배스킨라빈스 1월 이달의 맛 ‘초코 빠삭 츄러스’ 출시…토핑컵 1500원",
+     "source": "www.diarypoint.com",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zSFJER1Q1Qnl1QXNvT0dwNW5Ddy1OaTlHY0ZSV2xkSy1VamliaG9iczVGbC1oaGgySkhZVmJFNmEtNzZSbUNUR01ROUVRZGpyTGxhY01jcFhUSGx6YURnMzNFZ0JuYktaZ29V?oc=5",
+     "published": "2027-01-02T15:56:00+09:00"
+    },
+    {
+     "title": "CU 라면 50% 할인과 GS25 1,500원 커피, 1월 이용 조건은",
+     "source": "https://www.diarypoint.com/",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TWGY0eVRhWWloXzRkc3FXNmRKaDREemtKZFprNzVHOWZNNUF1ZE1NOWU0N0ktUnFhVkprRXdpbmIwelprUUVFODRYTHkzcFRpYVZGVHZsVGxsMmg5bHloMndhckU0b1p6VDhV?oc=5",
+     "published": "2027-01-02T15:51:00+09:00"
+    },
+    {
+     "title": "족발야시장, 남궁혁과 협업 세트 출시…족발 주문하면 한정 굿즈 제공 : 네이버 블로그",
+     "source": "Naver Blog",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkJ1NFh2d2l4eFAzWFdMRWxMZ1hFREtpclJWb0NvNXYyZm43aGh2UlQ0Q0h1OEJSNEpoRlJpbHpaaV9iWlZrSXp6aHNMOEVIRW1IS19vZjlXR0ljNV8yZWMxLTFQYWlLakhuQmJ3TFJPRXdkWUktVDdWdkRkLWQ4UWZaYzFzRXFYbzMzdTBn?oc=5",
+     "published": "2027-01-02T15:35:22+09:00"
+    },
+    {
+     "title": "‘오징어 게임’ 시즌2 전 세계 공개…유통업계도 ‘참가’ 마케팅 분주",
+     "source": "JTBC",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15dUg0dlNHdjdkNExSV1ZrNnlwem5iY1pRdUFjTWstaGVTMHpfbnVGS193Qk4zRkhtNFhWRTNUVDdvaEY5TlNwYVB1ZzkzVWRMWUE?oc=5",
+     "published": "2027-01-02T15:25:45+09:00"
     }
    ]
   }
